@@ -19,6 +19,9 @@ h1{font-size:32px;margin:0 0 6px}
 .history{background:#fff;border:1px solid #e2e5ea;border-radius:16px;padding:24px;margin-top:28px}
 .history h2{margin:0 0 8px;font-size:20px}
 .history li{margin:10px 0}
+details{margin:8px 0}
+summary{cursor:pointer;font-weight:700;padding:6px 0}
+details details{margin-left:18px}
 a{color:#2563eb}
 @media(max-width:560px){.cards{grid-template-columns:1fr}}
 </style>
@@ -51,10 +54,16 @@ a{color:#2563eb}
 
 <div class="history">
 <h2>歷史紀錄</h2>
+<details open>
+<summary>2026年</summary>
+<details open>
+<summary>12月</summary>
 <ul>
 <li><a href="2026/12/11/">2026-12-11</a> — <a href="2026/12/11/ai.html">AI</a> · <a href="2026/12/11/3c.html">3C</a></li>
 </ul>
-<p class="sub">舊的內容會按日期留在這裡，不會被隔天蓋掉。</p>
+</details>
+</details>
+<p class="sub">點年份展開月份，點月份展開那個月每一天。舊的內容會按日期留在這裡，不會被隔天蓋掉。</p>
 </div>
 </div>
 </body>
