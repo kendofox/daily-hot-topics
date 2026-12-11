@@ -108,8 +108,17 @@ footer{padding:28px 0 40px;color:var(--muted);font-size:13px;text-align:center}
 .top-btn{position:fixed;right:16px;bottom:calc(max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)) + 16px);width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:var(--surface);color:var(--ink);box-shadow:var(--shadow);cursor:pointer;font-size:18px;z-index:60}
 .hidden{display:none!important}
 </style>
+
+<style>
+.daily-nav{position:sticky;top:0;z-index:100;background:#101828;color:#fff;padding:10px 16px;display:flex;gap:8px;flex-wrap:wrap;align-items:center;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans TC",sans-serif}
+.daily-nav a{color:#fff;text-decoration:none;font-weight:700;font-size:14px;padding:8px 12px;border-radius:999px;background:rgba(255,255,255,.12)}
+.daily-nav a.active{background:#fff;color:#101828}
+.daily-nav a.disabled{opacity:.45;pointer-events:none}
+.daily-nav .home{margin-right:4px}
+</style>
 </head>
 <body>
+<nav class="daily-nav"><a class="home" href="../../">← 首頁</a><a href="ai.html" class="active">AI</a><a href="3c.html" class="">3C</a><a class="disabled">加密貨幣</a><a class="disabled">遊戲</a></nav>
 
 <header class="hero"><div class="wrap">
   <div class="hero-top"><span class="date-badge">2026 · 12 · 11 &nbsp;THURSDAY</span><span class="live-badge"><span class="live-dot"></span>時間窗 12/10 22:00 — 12/11 09:00 台北時間</span></div>
