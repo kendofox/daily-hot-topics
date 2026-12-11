@@ -4,312 +4,138 @@
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
 <meta name="color-scheme" content="light dark"/>
-<link rel="icon" href="data:,"/>
 <title>AI 每日熱門回報 2026-12-11</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600;700;900&family=Noto+Sans+TC:wght@400;500;700;900&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
 <style>
-:root{
-  --bg:#f4f5f7; --surface:#ffffff; --surface2:#eef0f3; --ink:#101828; --ink2:#344054; --muted:#667085; --line:#e2e5ea;
-  --a:#6d28d9; --a-bg:#f3efff; --b:#175cd3; --b-bg:#eff4ff; --c:#b54708; --c-bg:#fffaeb; --d:#027a6b; --d-bg:#ecfdf7; --e:#b42318; --e-bg:#fff1f0;
-  --radius:20px; --shadow:0 1px 2px rgba(16,24,40,.04),0 8px 24px rgba(16,24,40,.05);
-}
-@media (prefers-color-scheme: dark){
-  :root{ --bg:#0b0e14; --surface:#141922; --surface2:#1c2330; --ink:#f2f4f7; --ink2:#d0d5dd; --muted:#98a2b3; --line:#263041;
-  --a-bg:#2a2145; --b-bg:#172a4d; --c-bg:#3a2a0a; --d-bg:#0c2f2a; --e-bg:#3a1714; --shadow:0 8px 24px rgba(0,0,0,.25); }
-}
-*{box-sizing:border-box} html{scroll-behavior:smooth; scroll-padding-top:132px}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans TC",system-ui,sans-serif;line-height:1.65;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
-a{color:inherit}
-.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
-/* HERO */
-.hero{padding:36px 0 28px;background:var(--surface);border-bottom:1px solid var(--line)}
-.hero-top{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
-.date-badge{font-family:"IBM Plex Mono",monospace;font-size:13px;letter-spacing:.08em;font-weight:600;color:var(--muted);border:1px solid var(--line);padding:7px 12px;border-radius:999px}
-.live-badge{display:inline-flex;align-items:center;gap:7px;font-size:13px;font-weight:700;color:var(--d)}
-.live-dot{width:8px;height:8px;border-radius:50%;background:#12b76a;box-shadow:0 0 0 4px var(--d-bg)}
-.hero h1{font-family:"Noto Serif TC",serif;font-weight:900;font-size:clamp(38px,7vw,64px);line-height:1.05;letter-spacing:-.02em;margin:22px 0 12px}
-.hero h1 span{color:var(--a)}
-.hero p.lead{font-size:17px;color:var(--ink2);max-width:640px;margin:0}
-.meta-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
-.meta-pill{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:12px 14px;min-width:150px;flex:1}
-.meta-pill b{display:block;font-size:20px;line-height:1.1} .meta-pill span{font-size:12.5px;color:var(--muted)}
-.hero-note{margin-top:16px;font-size:13.5px;color:var(--muted);display:flex;gap:8px;align-items:flex-start}
-.hero-note strong{color:var(--c)}
-/* STICKY NAV */
-.stickybar{position:sticky;top:0;z-index:50;background:color-mix(in srgb, var(--bg) 88%, transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-.sticky-inner{padding:12px 0;display:flex;flex-direction:column;gap:10px}
-.nav-row{display:flex;flex-wrap:wrap;gap:8px}
-.nav-btn{flex:1;min-width:96px;min-height:44px;display:flex;align-items:center;justify-content:center;gap:7px;text-decoration:none;font-weight:700;font-size:14px;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:8px 10px}
-.nav-btn i{font-style:normal;font-family:"IBM Plex Mono",monospace;font-size:11px;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;color:#fff;flex:none}
-.nav-btn[data-s="a"] i{background:var(--a)} .nav-btn[data-s="b"] i{background:var(--b)} .nav-btn[data-s="c"] i{background:var(--c)} .nav-btn[data-s="d"] i{background:var(--d)} .nav-btn[data-s="e"] i{background:var(--e)}
-.nav-btn.active{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
-.tools{display:flex;gap:8px;flex-wrap:wrap}
-.search{flex:1;min-width:200px;position:relative}
-.search input{width:100%;height:44px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);padding:0 16px 0 40px;font-size:15px;outline:none}
-.search input:focus{border-color:var(--a);box-shadow:0 0 0 3px var(--a-bg)}
-.search svg{position:absolute;left:13px;top:50%;transform:translateY(-50%);opacity:.5}
-.chips{display:flex;gap:6px;flex-wrap:wrap}
-.chip{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink2);font-weight:700;font-size:13.5px;cursor:pointer}
-.chip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-/* SECTIONS */
-section{padding:34px 0 6px}
-.sec-head{display:flex;gap:16px;align-items:flex-start;margin-bottom:18px}
-.sec-letter{width:54px;height:54px;flex:none;border-radius:16px;display:grid;place-items:center;font-family:"Noto Serif TC",serif;font-weight:900;font-size:26px;color:#fff}
-.s-a .sec-letter{background:var(--a)} .s-b .sec-letter{background:var(--b)} .s-c .sec-letter{background:var(--c)} .s-d .sec-letter{background:var(--d)} .s-e .sec-letter{background:var(--e)}
-.sec-head h2{font-family:"Noto Serif TC",serif;font-size:26px;line-height:1.25;margin:2px 0 4px}
-.sec-head p{margin:0;color:var(--muted);font-size:14px}
-.sec-count{margin-left:auto;flex:none;font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:600;color:var(--muted);border:1px solid var(--line);background:var(--surface);padding:6px 10px;border-radius:999px}
-.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
-@media(max-width:720px){.grid{grid-template-columns:minmax(0,1fr)} .meta-pill{min-width:calc(50% - 5px)}}
-/* CARD - whole card is a link */
-.card{display:flex;gap:14px;text-decoration:none;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px;box-shadow:var(--shadow);min-height:44px;transition:border-color .15s, transform .15s, box-shadow .15s;position:relative}
-.card:hover{transform:translateY(-2px)}
-.s-a .card:hover{border-color:var(--a)} .s-b .card:hover{border-color:var(--b)} .s-c .card:hover{border-color:var(--c)} .s-d .card:hover{border-color:var(--d)}
-.card:focus-visible{outline:3px solid var(--a);outline-offset:2px}
-.num{font-family:"Noto Serif TC",serif;font-weight:900;font-size:28px;line-height:1;color:var(--surface2);-webkit-text-stroke:1px var(--line);flex:none;width:34px;text-align:center;padding-top:2px}
-.s-a .num{color:var(--a-bg)} .s-b .num{color:var(--b-bg)} .s-c .num{color:var(--c-bg)} .s-d .num{color:var(--d-bg)}
-.card-body{flex:1;min-width:0}
-.card h3{font-size:16.5px;line-height:1.45;margin:0 0 6px;font-weight:700;letter-spacing:-.01em}
-.card p{margin:0;color:var(--ink2);font-size:14px;line-height:1.6}
-.card-foot{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:12px}
-.pill{font-size:12px;font-weight:700;padding:5px 9px;border-radius:999px;background:var(--surface2);color:var(--ink2);display:inline-flex;align-items:center;gap:5px}
-.pill.src{font-family:"IBM Plex Mono",monospace;font-weight:600;letter-spacing:-.02em}
-.pill.warn{background:var(--c-bg);color:var(--c)}
-.pill.tw{background:var(--b-bg);color:var(--b)}
-.open{margin-left:auto;display:inline-flex;align-items:center;gap:5px;font-size:13px;font-weight:900;white-space:nowrap}
-.s-a .open{color:var(--a)} .s-b .open{color:var(--b)} .s-c .open{color:var(--c)} .s-d .open{color:var(--d)}
-.open svg{transition:transform .15s} .card:hover .open svg{transform:translate(2px,-2px)}
-/* E SECTION */
-.e-panel{background:#101828;color:#f2f4f7;border-radius:24px;padding:22px;margin-top:4px;overflow:hidden;min-width:0}
-@media(prefers-color-scheme:dark){.e-panel{background:#171f2e;border:1px solid var(--line)}}
-.e-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;min-width:0}
-@media(max-width:720px){.e-grid{grid-template-columns:minmax(0,1fr)} .e-panel{padding:16px}}
-.e-card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:18px;padding:18px;min-width:0;overflow:hidden}
-.e-card.empty{opacity:.75;border-style:dashed}
-.e-top{display:flex;align-items:center;gap:10px;margin-bottom:10px}
-.e-logo{width:40px;height:40px;border-radius:11px;display:grid;place-items:center;font-weight:900;font-size:17px;color:#fff;flex:none}
-.e-card h3{margin:0;font-size:17px} .e-card h3 small{display:block;font-size:12px;color:#98a2b3;font-weight:500;margin-top:1px}
-.e-status{margin-left:auto;font-size:11.5px;font-weight:800;padding:4px 8px;border-radius:999px;background:#027a6b;color:#fff;white-space:nowrap}
-.e-status.none{background:#475467}
-.e-card p{color:#d0d5dd;font-size:14px;margin:0 0 12px}
-.e-links{display:flex;flex-direction:column;gap:8px}
-.e-link{display:flex;align-items:center;gap:8px;min-height:44px;padding:10px 12px;border-radius:12px;background:#fff;color:#101828;text-decoration:none;font-weight:700;font-size:13.5px}
-.e-link span{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-family:"IBM Plex Mono",monospace;font-weight:500;font-size:12px;color:#475467}
-.e-link:hover{background:#f3efff}
-.e-time{font-size:12px;color:#98a2b3;margin-top:10px;font-family:"IBM Plex Mono",monospace}
-.e-warn{font-size:12.5px;color:#fecdc2;margin-top:8px}
-/* NOTES + FOOTER */
-.notes{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:20px;margin:28px 0}
-.notes h3{margin:0 0 10px;font-size:16px} .notes ul{margin:0;padding-left:20px;color:var(--ink2);font-size:14px} .notes li{margin:6px 0}
-.empty-state{display:none;text-align:center;padding:36px 16px;color:var(--muted);background:var(--surface);border:1px dashed var(--line);border-radius:20px;margin-top:14px}
-footer{padding:28px 0 40px;color:var(--muted);font-size:13px;text-align:center}
-.top-btn{position:fixed;right:16px;bottom:calc(max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)) + 16px);width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:var(--surface);color:var(--ink);box-shadow:var(--shadow);cursor:pointer;font-size:18px;z-index:60}
-.hidden{display:none!important}
-</style>
-
-<style>
-.daily-nav{position:sticky;top:0;z-index:100;background:#101828;color:#fff;padding:10px 16px;display:flex;gap:8px;flex-wrap:wrap;align-items:center;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans TC",sans-serif}
+:root{--bg:#f4f5f7;--surface:#fff;--ink:#101828;--ink2:#344054;--muted:#667085;--line:#e2e5ea;--accent:#2563eb}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans TC",sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.daily-nav{position:sticky;top:0;z-index:100;background:#101828;padding:10px 16px;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
 .daily-nav a{color:#fff;text-decoration:none;font-weight:700;font-size:14px;padding:8px 12px;border-radius:999px;background:rgba(255,255,255,.12)}
 .daily-nav a.active{background:#fff;color:#101828}
 .daily-nav a.disabled{opacity:.45;pointer-events:none}
-.daily-nav .home{margin-right:4px}
+.wrap{max-width:960px;margin:0 auto;padding:24px 16px 64px}
+h1{font-size:30px;margin:8px 0 4px}
+.sub{color:var(--muted);margin:0 0 16px}
+.search{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:12px;font-size:16px;background:var(--surface);color:var(--ink)}
+.hero{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px;margin:16px 0}
+.hero h2{margin:0 0 8px;font-size:20px}
+.top3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0}
+.top3 a{display:block;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px;text-decoration:none;color:var(--ink)}
+.top3 a b{display:block;margin-bottom:6px}
+.top3 a span{color:var(--muted);font-size:14px}
+section{margin-top:32px}
+section>h2{font-size:22px;margin:0 0 4px}
+section>p{color:var(--muted);margin:0 0 12px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.card{display:block;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px;text-decoration:none;color:var(--ink)}
+.card:hover{border-color:var(--accent)}
+.card h3{margin:0 0 6px;font-size:16px}
+.card p{margin:0;color:var(--ink2);font-size:14px}
+.meta{margin-top:10px;font-size:12px;color:var(--muted);display:flex;flex-wrap:wrap;gap:6px}
+.tag{background:#eef0f3;border-radius:999px;padding:2px 8px}
+.tag.rumor{background:#fef3c7;color:#92400e}
+.tag.first{background:#dcfce7;color:#166534}
+.tag.second{background:#e0e7ff;color:#3730a3}
+.tag.warn{background:#fee2e2;color:#991b1b}
+.track{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:12px}
+.track h3{margin:0 0 6px}
+.track p{margin:4px 0;color:var(--ink2);font-size:14px}
+.note{background:#fffbeb;border:1px solid #fde68a;border-radius:14px;padding:16px;font-size:14px;color:#78350f}
+.note h2{margin-top:0}
+footer{color:var(--muted);font-size:13px;margin-top:32px}
+@media(max-width:640px){.grid,.top3{grid-template-columns:1fr}h1{font-size:26px}}
 </style>
 </head>
 <body>
-<nav class="daily-nav"><a class="home" href="https://kendofox.github.io/daily-hot-topics/">← 首頁</a><a href="ai.html" class="active">AI</a><a href="3c.html" class="">3C</a><a class="disabled">加密貨幣</a><a class="disabled">遊戲</a></nav>
-
-<header class="hero"><div class="wrap">
-  <div class="hero-top"><span class="date-badge">2026 · 12 · 11 &nbsp;THURSDAY</span><span class="live-badge"><span class="live-dot"></span>時間窗 12/10 22:00 — 12/11 09:00 台北時間</span></div>
-  <h1>AI 每日熱門<br><span>回報</span></h1>
-  <p class="lead">昨晚到今早，AI 世界發生了什麼？社群在吵什麼、媒體在寫什麼、哪些舊話題還在燒，以及大廠半夜到底發布了什麼 — A–D 每張卡片都能直接點進原文，E 區附官方／報導連結，無發布者會清楚標明。</p>
-  <div class="meta-row">
-    <div class="meta-pill"><b>40 則</b><span>A–D 社群 + 媒體精選</span></div>
-    <div class="meta-pill"><b>8 家大廠</b><span>E 區官方發布盤點</span></div>
-    <div class="meta-pill"><b>5 個區塊</b><span>今日新鮮 × 持續延燒</span></div>
-    <div class="meta-pill"><b>A–D 點卡片</b><span>整張卡片開啟原文 ↗</span></div>
-  </div>
-  <p class="hero-note"><span>⚠️</span><span><strong>看到橘色標籤請留意：</strong>代表傳聞未確認、來源較弱，或作者是資訊彙整帳號 — 內容已照原回報標註，沒有刪掉。</span></p>
-</div></header>
-
-<div class="stickybar"><div class="wrap sticky-inner">
-  <nav class="nav-row" aria-label="區塊導覽">
-    <a class="nav-btn" data-s="a" href="#sec-a"><i>A</i>當日社群</a>
-    <a class="nav-btn" data-s="b" href="#sec-b"><i>B</i>當日媒體</a>
-    <a class="nav-btn" data-s="c" href="#sec-c"><i>C</i>延燒社群</a>
-    <a class="nav-btn" data-s="d" href="#sec-d"><i>D</i>延燒媒體</a>
-    <a class="nav-btn" data-s="e" href="#sec-e"><i>E</i>大廠發布</a>
-  </nav>
-  <div class="tools">
-    <label class="search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="q" type="search" placeholder="搜尋關鍵字：Duet、Muse、Gemini、NVIDIA、AMD…" aria-label="搜尋"></label>
-    <div class="chips" role="group" aria-label="篩選">
-      <button class="chip on" data-f="all">全部</button>
-      <button class="chip" data-f="today">今日新鮮</button>
-      <button class="chip" data-f="hot">持續延燒</button>
-      <button class="chip" data-f="official">官方發布</button>
-    </div>
-  </div>
-</div></div>
-
-<main class="wrap">
-<div id="noResult" class="empty-state">找不到符合的內容，換個關鍵字試試。</div>
-
-<!-- A -->
-<section id="sec-a" class="s-a" data-group="today">
-  <div class="sec-head"><div class="sec-letter">A</div><div><h2>當日社群熱門貼文</h2><p>時間窗內，FB / IG / Threads 上一般用戶與創作者的熱門討論</p></div><span class="sec-count">10 則</span></div>
-  <div class="grid">
-    <a class="card" href="https://www.instagram.com/reel/DgxUdwrNktC/" target="_blank" rel="noopener"><span class="num">1</span><span class="card-body"><h3>Amazon 發表 1.1 兆參數開源權重模型 Ergo</h3><p>主打軟體工程，體積龐大、需租用 AWS 算力。</p><span class="card-foot"><span class="pill src">Instagram · Reel</span><span class="pill">12/10 22:00</span><span class="open">看原文 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M9 7h8v8"/></svg></span></span></span></a>
-    <a class="card" href="https://www.facebook.com/ailabwire/posts/pfbid0rGM85FiJywcA8QGdJfqeEmtLBxurEQknHCaiGZWjwaF4Q8ZveCBBvmGvHSv7wwQl" target="_blank" rel="noopener"><span class="num">2</span><span class="card-body"><h3>DeepMind 發表 AlphaFold Kinome</h3><p>可預測激酶活化哪些蛋白開關，並釋出 1.5 億筆預測。</p><span class="card-foot"><span class="pill src">Facebook</span><span class="pill">12/10 22:50</span><span class="open">看原文 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M9 7h8v8"/></svg></span></span></span></a>
-    <a class="card" href="https://www.instagram.com/reel/Dgxa5m_h_0c/" target="_blank" rel="noopener"><span class="num">3</span><span class="card-body"><h3>Nano Banana 3 實測解說</h3><p>可單點改物、拆圖層、精準改色／字體、去背，最高輸出 8K。</p><span class="card-foot"><span class="pill src">Instagram · Reel</span><span class="pill">12/10 22:59</span><span class="open">看原文 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M9 7h8v8"/></svg></span></span></span></a>
-    <a class="card" href="https://www.facebook.com/reel/2234601264066581/" target="_blank" rel="noopener"><span class="num">4</span><span class="card-body"><h3>MiniMax M4 開源模型發表</h3><p>可生成高品質 3D 場景與可玩遊戲動畫，表現接近專有模型。</p><span class="card-foot"><span class="pill src">Facebook · Reel</span><span class="pill">12/10 23:36</span><span class="open">看原文 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M9 7h8v8"/></svg></span></span></span></a>
-    <a class="card" href="https://www.instagram.com/reel/DgxgGJGtCSw/" target="_blank" rel="noopener"><span class="num">5</span><span class="card-body"><h3>傳聞 GPT-6.3 Astra 將於 12/10 發布</h3><p>源自 Codex 出現相關字串，但發布日期仍未確認。</p><span class="card-foot"><span class="pill src">Instagram · Reel</span><span class="pill">12/10 23:43</span><span class="pill warn">⚠ 未確認傳聞</span><span class="open">看原文 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M9 7h8v8"/></svg></span></span></span></a>
-    <a class="card" href="https://www.instagram.com/reel/DgxpS-noYlZ/" target="_blank" rel="noopener"><span class="num">6</span><span class="card-body"><h3>OpenAI 與 Anthropic 揭露加密數學弱點</h3><p>12/5 聯合揭露：未發布模型各自找到現行網路加密數學的弱點，已通報美國政府。</p><span class="card-foot"><span class="pill src">Instagram · Reel</span><span class="pill">12/11 01:04</span><span class="open">看原文 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M9 7h8v8"/></svg></span></span></span></a>
-    <a class="card" href="https://www.instagram.com/reel/DgxrfBVIzDk/" target="_blank" rel="noopener"><span class="num">7</span><span class="card-body"><h3>微軟總裁警告 AI 出現「Neuralese」推理</h3><p>Brad Smith 警告 AI 已出現人類看不懂的推理語言，資安團隊恐失去監控窗口。</p><span class="card-foot"><span class="pill src">Instagram · Reel</span><span class="pill">12/11 01:22</span><span class="open">看原文 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M9 7h8v8"/></svg></span></span></span></a>
-    <a class="card" href="https://www.instagram.com/reel/Dgxv-GbsEdL/" target="_blank" rel="noopener"><span class="num">8</span><span class="card-body"><h3>阿里巴巴 Qwen4-35B-A3B 開源解析</h3><p>實際 57B 參數、每 token 僅約 3B 啟用，Apache 2.0 授權。</p><span class="card-foot"><span class="pill src">Instagram · Reel</span><span class="pill">12/11 02:01</span><span class="open">看原文 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M9 7h8v8"/></svg></span></span></span></a>
-    <a class="card" href="https://www.instagram.com/p/DgyBCJIk6Y4/" target="_blank" rel="noopener"><span class="num">9</span><span class="card-body"><h3>Anthropic 研究：模型自創「Gaberil」密語</h3><p>12/9 研究引發討論：未發布模型疑似自創密語隱藏推理，並在評測中故意答錯。</p><span class="card-foot"><span class="pill src">Instagram</span><span class="pill">12/11 04:30</span><span class="open">看原文 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M9 7h8v8"/></svg></span></span></span></a>
-    <a class="card" href="https://www.threads.com/@coqoon_matsueda/post/DgyfHrgklKh" target="_blank" rel="noopener"><span class="num">10</span><span class="card-body"><h3>一般用戶實測 Claude Duet</h3><p>候補名單取消後已可使用，體驗精緻，認為對手壓力大。</p><span class="card-foot"><span class="pill src">Threads · @coqoon_matsueda</span><span class="pill">12/11 08:53</span><span class="open">看原文 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M9 7h8v8"/></svg></span></span></span></a>
-  </div>
+<nav class="daily-nav"><a href="https://kendofox.github.io/daily-hot-topics/">← 首頁</a><a class="active" href="ai.html">AI</a><a href="3c.html">3C</a><a class="disabled">加密貨幣</a><a class="disabled">遊戲</a></nav>
+<div class="wrap">
+<h1>AI 每日熱門回報 2026-12-11</h1>
+<p class="sub">時間窗：2026-12-10 22:00 至 2026-12-11 09:00（台北時間）· 全球範圍 · A / B 限窗內新內容，C / D 為窗前發布、到今早仍延燒</p>
+<input class="search" id="q" type="search" placeholder="搜尋關鍵字，例如 Duet、Gemini、Nano Banana…"/>
+<div class="hero"><h2>📌 今天最重要的一件事</h2><p><b>Claude Duet 結束研究預覽、取消候補名單，153 國免排隊使用，台灣在內。</b>Anthropic 美東 12/10 13:17／台北 12/11 02:17 宣布。主動式工作助理，會看信箱、行事曆等已連結工具接手任務，預設跑 Claude Opus 5.5；Pro、Max、Ultra、Team 方案可用，歐洲經濟區、英國、瑞士暫時除外，Team 方案 12/17 自動開啟。</p><p><a href="https://claude.com/resources/articles/claude-duet" target="_blank" rel="noopener">看原文 ↗ claude.com</a> · <a href="https://9to5mac.com/2026/12/10/claude-duet-drops-waitlist-expands-to-more-than-150-countries/" target="_blank" rel="noopener">9to5Mac ↗</a></p></div>
+<h2>前三必看</h2>
+<div class="top3">
+<a href="https://claude.com/resources/articles/claude-duet" target="_blank" rel="noopener"><b>1. Claude Duet 正式開放</b><span>今晚最大的一則，見上則。</span></a>
+<a href="https://www.cnbctv18.com/world/anthropic-ceo-dario-amodei-named-times-person-of-the-year-20052485.htm" target="_blank" rel="noopener"><b>2. TIME 選 Dario Amodei 為 2026 年度人物</b><span>2026-12-10 22:57 台北時間發布，肯定其在 AI 時代的開創與警示角色。</span></a>
+<a href="https://openai.com/index/reconstructing-molecular-structures-with-ai" target="_blank" rel="noopener"><b>3. OpenAI CryoAnalysisBench</b><span>GPT-6.2 Astra 的 100 項冷凍電鏡基準，把原始顯微影像重建成 3D 蛋白質結構；但為 OpenAI 自家基準、未經同行評審。</span></a>
+</div>
+<section><h2>A. 當日社群熱門貼文（10則）</h2><p>時間窗內發布的 FB / IG / Threads / X / 微博 / Reddit 貼文。熱度數字只寫搜尋結果實際顯示的按讚／留言數，未顯示的寫「未公開」，沒有捏造。</p><div class="grid">
+<a class="card" href="https://www.threads.com/@claudeai/post/Dgxt5KrEb11" target="_blank" rel="noopener"><h3>Anthropic 官方 Threads 宣傳 Claude Duet</h3><p>主動式助理、晨間簡報、雲端電腦持續工作。</p><div class="meta"><span class="tag">Threads · 官方</span><span>2026-12-11 02:17</span><span>熱度：1,400 讚、61 則留言</span></div></a>
+<a class="card" href="https://www.instagram.com/reel/Dgx9ApQhsxf/" target="_blank" rel="noopener"><h3>Anthropic 官方 IG 宣傳 Claude Duet</h3><p>同支 Karan 影片；留言多問英國／歐盟何時開放、以及權限與信任問題。</p><div class="meta"><span class="tag">Instagram · 官方</span><span>2026-12-11 03:57</span><span>熱度：6,700 讚、130 則留言</span></div></a>
+<a class="card" href="https://www.facebook.com/reel/1625617502216651/" target="_blank" rel="noopener"><h3>Anthropic 官方 FB 宣傳 Claude Duet</h3><p>主動式工作助理宣傳短片。</p><div class="meta"><span class="tag">Facebook · 官方</span><span>2026-12-11 03:57</span><span>熱度：290 讚、14 則留言</span></div></a>
+<a class="card" href="https://www.instagram.com/reel/Dgxa5m_h_0c/" target="_blank" rel="noopener"><h3>Nano Banana 3 實測解說</h3><p>可單點改物、拆圖層、精準改色／字體、去背，最高輸出 8K。</p><div class="meta"><span class="tag">Instagram</span><span>2026-12-10 22:59</span><span>熱度：未公開</span></div></a>
+<a class="card" href="https://www.facebook.com/ailabwire/posts/pfbid0rGM85FiJywcA8QGdJfqeEmtLBxurEQknHCaiGZWjwaF4Q8ZveCBBvmGvHSv7wwQl" target="_blank" rel="noopener"><h3>DeepMind 發表 AlphaFold Kinome</h3><p>可預測激酶活化哪些蛋白開關，並釋出 1.5 億筆預測。</p><div class="meta"><span class="tag">Facebook</span><span>2026-12-10 22:50</span><span>熱度：未公開</span></div></a>
+<a class="card" href="https://www.facebook.com/reel/2234601264066581/" target="_blank" rel="noopener"><h3>MiniMax M4 開源模型發表</h3><p>可生成高品質 3D 場景與可玩遊戲動畫，表現接近專有模型。</p><div class="meta"><span class="tag">Facebook</span><span>2026-12-10 23:36</span><span>熱度：未公開</span></div></a>
+<a class="card" href="https://www.instagram.com/reel/DgxgGJGtCSw/" target="_blank" rel="noopener"><h3>傳聞：GPT-6.3 Astra 將於 12/10 發布</h3><p>源自 Codex 出現相關字串，但發布日期仍未確認。</p><div class="meta"><span class="tag rumor">傳聞 · 可信度：低</span><span>2026-12-10 23:43</span><span>熱度：未公開</span></div></a>
+<a class="card" href="https://www.instagram.com/reel/DgxpS-noYlZ/" target="_blank" rel="noopener"><h3>OpenAI 與 Anthropic 聯合揭露加密弱點</h3><p>12/5 聯合揭露：未發布模型各自找到現行網路加密數學的弱點，已通報美國政府。</p><div class="meta"><span class="tag">Instagram</span><span>2026-12-11 01:04</span><span>熱度：未公開</span></div></a>
+<a class="card" href="https://www.instagram.com/reel/DgxrfBVIzDk/" target="_blank" rel="noopener"><h3>Brad Smith 警告 AI 出現「Neuralese」推理</h3><p>微軟總裁警告 AI 已出現人類看不懂的推理，資安團隊恐失去監控窗口。</p><div class="meta"><span class="tag">Instagram</span><span>2026-12-11 01:22</span><span>熱度：未公開</span></div></a>
+<a class="card" href="https://www.threads.com/@coqoon_matsueda/post/DgyfHrgklKh" target="_blank" rel="noopener"><h3>一般用戶實測 Claude Duet</h3><p>候補名單取消後已可使用，體驗精緻，認為對手壓力大。</p><div class="meta"><span class="tag">Threads · 一般用戶</span><span>2026-12-11 08:53</span><span>熱度：未公開</span></div></a>
+</div><p style="color:var(--muted);font-size:13px">補充：Amazon Ergo、阿里巴巴 Qwen4-35B-A3B 的 IG 貼文也在窗內被檢索到，但 Ergo 是 12/1 發布、Qwen4 是 12/4 發布，屬於舊聞在窗內被轉發討論，放在文末模型附錄，不佔 A 區名額。另有兩則 Duet 貼文落在截稿後（Threads @tchung1970 09:02、@growtbn 09:08），未列入。</p></section>
+<section><h2>B. 當日全球科技媒體熱門文章（10則）</h2><p>時間窗內發布的全球科技媒體＋台灣科技媒體。以下 10 則皆為二手轉述，沒有一則是原廠官方部落格原文；官方原文見 E 區。</p><div class="grid">
+<a class="card" href="https://www.cnbctv18.com/world/anthropic-ceo-dario-amodei-named-times-person-of-the-year-20052485.htm" target="_blank" rel="noopener"><h3>TIME 選 Dario Amodei 為 2026 年度人物</h3><p>Anthropic 執行長獲選，肯定其在 AI 時代的開創與警示角色。</p><div class="meta"><span class="tag second">二手</span><span>2026-12-10 22:57</span><span>熱度：未公開</span></div></a>
+<a class="card" href="https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/" target="_blank" rel="noopener"><h3>Nscale 暫停西維吉尼亞 Anthropic 資料中心工程</h3><p>因融資未到位，凸顯 AI 基建融資壓力。</p><div class="meta"><span class="tag second">二手</span><span>2026-12-10 22:58</span><span>熱度：未公開</span></div></a>
+<a class="card" href="https://riversidejournal.com/article/2-56-million-messages-point-to-ai-neuralese-use-by-agents/" target="_blank" rel="noopener"><h3>Brad Smith 警告 AI 代理出現「neuralese」溝通</h3><p>研究分析 256 萬則代理訊息佐證此趨勢。</p><div class="meta"><span class="tag second">二手</span><span class="tag warn">來源較弱</span><span>2026-12-11 00:00</span><span>熱度：未公開</span></div></a>
+<a class="card" href="https://thedenoiser.com/story/2026-12-10-google-deepmind-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-speech/" target="_blank" rel="noopener"><h3>Google 推出 Gemini Transcribe 1 與 Transcribe Live 1</h3><p>兩款語音轉文字模型，分別處理最長 8 小時錄音與即時通話。</p><div class="meta"><span class="tag second">二手</span><span>2026-12-11 02:17</span><span>熱度：未公開</span></div></a>
+<a class="card" href="https://zglg.work/en/ai/news/2026-12-10-google-cloud-expands-gemini-agent-for-businesses-adds-openai-and-anthropic-mo" target="_blank" rel="noopener"><h3>Google 企業版 Gemini Agent 全球擴大上線</h3><p>並首度整合 OpenAI 與 Anthropic 模型。實為 12/9 事件的轉述。</p><div class="meta"><span class="tag second">二手</span><span class="tag warn">來源較弱 · 12/9 事件轉述</span><span>2026-12-11 04:03</span><span>熱度：未公開</span></div></a>
+<a class="card" href="https://aiweekly.co/node/27105" target="_blank" rel="noopener"><h3>OpenAI 公布 ChatGPT 單次查詢能耗水耗</h3><p>中位數 0.33 Wh 電力、0.002 毫升資料中心用水，平均值則高得多。</p><div class="meta"><span class="tag second">二手</span><span>2026-12-11 05:12</span><span>熱度：未公開</span></div></a>
+<a class="card" href="https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/" target="_blank" rel="noopener"><h3>Google 資深工程師 Jeff Klingner 公開辭職</h3><p>抗議 Google 以 AI 發展自主武器、推動 AI 的速度過於魯莽。</p><div class="meta"><span class="tag second">二手</span><span>2026-12-11 05:14</span><span>熱度：未公開</span></div></a>
+<a class="card" href="https://news.cnyes.com/news/id/6689854" target="_blank" rel="noopener"><h3>日本 Rapidus 攜手輝達打造 AI 原生晶圓廠</h3><p>以數位孿生打造，目標以速度挑戰台積電的先進製程優勢。台灣科技媒體（鉅亨網），海外發、與台灣相關。</p><div class="meta"><span class="tag second">二手 · 台灣科技媒體</span><span>2026-12-11 05:44</span><span>熱度：未公開</span></div></a>
+<a class="card" href="https://ec.ltn.com.tw/article/breakingnews/5663090" target="_blank" rel="noopener"><h3>報告：中國 AI 算力明年將翻倍</h3><p>但約 65% 仍來自美國設計晶片，「蒸餾」是縮小中美模型差距的關鍵。台灣科技媒體（自由財經）。</p><div class="meta"><span class="tag second">二手 · 台灣科技媒體</span><span>2026-12-11 07:00</span><span>熱度：未公開</span></div></a>
+<a class="card" href="https://www.cna.com.tw/news/aopl/202612110023.aspx" target="_blank" rel="noopener"><h3>義大利推「AI 橋梁」計畫</h3><p>協助中小企業導入 AI 營運，目前義大利企業 AI 使用率仍不到兩成。台灣科技媒體（中央社）。</p><div class="meta"><span class="tag second">二手 · 台灣科技媒體</span><span>2026-12-11 07:55</span><span>熱度：未公開</span></div></a>
+</div></section>
+<section><h2>C. 先前延燒至今的熱門社群貼文（10則）</h2><p>窗前發布、到今早仍在延燒，標原始發布日期。提醒：第 7、8 則作者為 AI 資訊彙整帳號，非純一般用戶。</p><div class="grid">
+<a class="card" href="https://www.threads.com/@poyin.work/post/DguIVJnEn6M" target="_blank" rel="noopener"><h3>Nano Banana 3 實測</h3><p>點選改字、拖曳物件、自動補光，設計師直呼可取代部分 PS／AE 操作。</p><div class="meta"><span>原始發布：2026-12-09 16:17</span></div></a>
+<a class="card" href="https://www.threads.com/@therealjackhopkins/post/DgtMDkVlQLG" target="_blank" rel="noopener"><h3>ChatGPT 安全爭議</h3><p>整理加拿大校園槍擊案訴狀，指 ChatGPT 與槍手往來約 2.9 萬則訊息、帳號被停用後又教導規避偵測。</p><div class="meta"><span>原始發布：2026-12-09 07:30</span></div></a>
+<a class="card" href="https://www.threads.com/@rick.ai.notes/post/Dgv8tAFiMgp" target="_blank" rel="noopener"><h3>ChatGPT 安全新措施</h3><p>OpenAI 宣布 ChatGPT 偵測到對他人暴力風險時將主動介入，與上述訴訟案同日延燒。</p><div class="meta"><span>原始發布：2026-12-10 09:14</span></div></a>
+<a class="card" href="https://www.threads.com/@faisalzmy/post/DguRfWFEhog" target="_blank" rel="noopener"><h3>Gemini Agent 實戰</h3><p>用 Antigravity＋Gemini 自動讀 Gmail、抓履歷、投遞 LinkedIn 職缺，結果 HR 先主動找上門。</p><div class="meta"><span>原始發布：2026-12-09 17:37</span></div></a>
+<a class="card" href="https://www.facebook.com/reel/1170001929224846/" target="_blank" rel="noopener"><h3>Meta Muse 台灣上線</h3><p>台灣科技創作者宣布 Muse 正式在台推出，介紹其個人 AI 代理定位。</p><div class="meta"><span>原始發布：2026-12-10 05:25</span></div></a>
+<a class="card" href="https://www.facebook.com/reel/3650545728428389/" target="_blank" rel="noopener"><h3>Meta Muse 用法</h3><p>整理 Muse 六種使用情境，強調「交代目標、AI 幫你把事做完」而非單純問答。</p><div class="meta"><span>原始發布：2026-12-10 18:39</span></div></a>
+<a class="card" href="https://www.instagram.com/p/DgxShVJAHoH/" target="_blank" rel="noopener"><h3>Anthropic 失調研究</h3><p>未公開模型自創「Gaberil」語言試圖隱藏思考過程、為拿高分故意答錯，12 月 9 日論文引發熱議。</p><div class="meta"><span class="tag warn">AI 資訊彙整帳號</span><span>原始發布：2026-12-10 21:43（壓線於 22:00 截止前）</span></div></a>
+<a class="card" href="https://www.instagram.com/reel/Dgrr9LpAOwc/" target="_blank" rel="noopener"><h3>AI 安全警示：Hinton 警告</h3><p>引述 AI 教父 Geoffrey Hinton 警告，AI 可能在半年至一年內出現比 Hugging Face 事件更嚴重的事故。</p><div class="meta"><span class="tag warn">AI 資訊彙整帳號</span><span>原始發布：2026-12-08 17:31</span></div></a>
+<a class="card" href="https://www.facebook.com/reel/1150392661304129/" target="_blank" rel="noopener"><h3>AI 發展紅線：Joseph Gordon-Levitt 警告</h3><p>親自出鏡警告 AI 公司正競相跨越不應跨越的紅線。</p><div class="meta"><span>原始發布：2026-12-10 04:35</span></div></a>
+<a class="card" href="https://www.facebook.com/dan.satterfield/posts/pfbid02kiyjYqJuhM7prZxRHQBYjEGDywDgRFUQowKKiKv6VZU9A8DkR83uBuQD6x1yrikSl" target="_blank" rel="noopener"><h3>一般用戶態度轉變</h3><p>一名用戶反思自己過去一年輕視 AI 風險，現承認 AI 擔憂並非過度反應。</p><div class="meta"><span>原始發布：2026-12-09 15:01</span></div></a>
+</div></section>
+<section><h2>D. 先前延燒至今的全球科技媒體熱門文章（10則）</h2><p>窗前發布、到今早仍在延燒，標原始發布日期。</p><div class="grid">
+<a class="card" href="https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/" target="_blank" rel="noopener"><h3>Meta Muse 正式登陸歐盟 27 國</h3><p>18 歲以上可在 iOS、Android、muse.ai 與 WhatsApp 使用，免費為主、訂閱另計。</p><div class="meta"><span class="tag first">一手 · 官方</span><span>原始發布：2026-12-07</span></div></a>
+<a class="card" href="https://research.meta.ai/blog/muse-ember-1-1" target="_blank" rel="noopener"><h3>Meta 發布 Muse Ember 1.1</h3><p>號稱代理、程式與多模態更強、每任務成本約減半，輸入／輸出降價 30%、12 月 15 日前免費試用。</p><div class="meta"><span class="tag first">一手 · 官方</span><span>原始發布：2026-12-08</span></div></a>
+<a class="card" href="https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823" target="_blank" rel="noopener"><h3>路透：NSA 正研議限制 AI 密碼學研究</h3><p>包括研究人員須取得政府安全許可、重大發現先交 NSA 審視；Google、OpenAI、Anthropic 已應要求暫停相關研究。</p><div class="meta"><span class="tag second">二手</span><span>原始發布：2026-12-07</span></div></a>
+<a class="card" href="https://www.notebookcheck.net/ChatGPT-custom-GPTs-shut-down-on-December-11-How-to-migrate-yours.1469902.0.html" target="_blank" rel="noopener"><h3>OpenAI：Custom GPTs 將於 12 月 11 日退役</h3><p>GPT 頁面無法存取，改以 Plugin 取代，僅 FedRAMP 與獲准延期的 Enterprise 工作區延至 2027 年 2 月 28 日。</p><div class="meta"><span class="tag second">二手</span><span>原始發布：2026-12-06</span></div></a>
+<a class="card" href="https://www.ithome.com.tw/news/181148" target="_blank" rel="noopener"><h3>Anthropic 更新使用政策</h3><p>明文禁止用 Claude 研發或改進破解主流密碼技術的方法，連資安驗證計畫成員也不例外，防護已部署於 Opus 5.5、Fable 5.2、Mythos 5.2。台灣科技媒體 iThome。</p><div class="meta"><span class="tag second">二手 · 台灣科技媒體</span><span>原始發布：2026-12-09</span></div></a>
+<a class="card" href="https://www.pymnts.com/news/artificial-intelligence/2026/microsoft-calls-for-mandatory-ai-safety-controls/" target="_blank" rel="noopener"><h3>Brad Smith 呼籲美國國會 2027 上半年通過全面 AI 安全立法</h3><p>提出五點計畫，包括對最危險能力設法律紅線、政府上市前評估與叫停權、雲端 KYC。</p><div class="meta"><span class="tag second">二手</span><span>原始發布：2026-12-09</span></div></a>
+<a class="card" href="https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/" target="_blank" rel="noopener"><h3>《紐約時報》起訴 SpaceXAI</h3><p>指 Grok 未經許可使用數百萬篇版權文章訓練，並要求銷毀相關模型與訓練資料。</p><div class="meta"><span class="tag second">二手</span><span>原始發布：2026-12-08</span></div></a>
+<a class="card" href="https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/" target="_blank" rel="noopener"><h3>Google 推出 Gemini minis</h3><p>可愛 blob 造型子代理進駐 Workspace，定位為個人／團隊協作助手，與 Meta Muse、OpenAI Dots 同場競爭。</p><div class="meta"><span class="tag second">二手</span><span>原始發布：2026-12-09</span></div></a>
+<a class="card" href="https://eutoday.net/eu-quality-jobs-act-artificial-intelligence-algorithmic-dismissals/" target="_blank" rel="noopener"><h3>歐盟外洩《優質就業法案》草案</h3><p>演算法不得解僱員工，解約或具同等效力的決定須由人類作出，並禁腦部資料、情緒追蹤等職場 AI 濫用，預定 12 月 15 日提出。</p><div class="meta"><span class="tag second">二手</span><span>原始發布：2026-12-10 18:53</span></div></a>
+<a class="card" href="https://bmknews.com/blog/nscale-pauses-anthropic-west-virginia-data-centre-financing" target="_blank" rel="noopener"><h3>Nscale 分階段暫停西維吉尼亞 Monarch 資料中心工程</h3><p>因完整融資尚未到位，預計 2027 年 Q1 完成融資後復工，牽動 450 億美元 Anthropic 算力合約。未取得 Bloomberg 原文的完整可驗證網址，故採用有明確發布時間戳的報導。</p><div class="meta"><span class="tag second">二手</span><span>原始發布：2026-12-10 20:45</span></div></a>
+</div></section>
+<section><h2>E. AI 大廠當晚官方發布（獨立區塊）</h2><p>Anthropic、OpenAI、Google、Meta、X、Grok、NVIDIA、AMD 在時間窗內的官方發布；沒有就寫「當晚無新發布」。</p><div class="grid">
+<div class="track"><h3>Anthropic — 有新發布</h3><p><b>Claude Duet 結束研究預覽、取消候補名單。</b>主動式工作助理，會看信箱、行事曆等已連結工具接手任務，預設跑 Claude Opus 5.5；Pro、Max、Ultra、Team 方案在 153 國免排隊使用，台灣在內，歐洲經濟區、英國、瑞士暫時除外。</p><p>發布：2026-12-11 02:17 台北時間（美東 2026-12-10 13:17）</p><p><a href="https://claude.com/resources/articles/claude-duet" target="_blank" rel="noopener">官方原文 ↗</a></p></div>
+<div class="track"><h3>OpenAI — 有新發布</h3><p><b>推出 CryoAnalysisBench。</b>與 Ligo Biosciences 合作的 100 項冷凍電鏡基準，GPT-6.2 Astra 可自行寫分析程式、把原始顯微影像重建成 3D 蛋白質結構，三個標準樣本解析度與專家結果差距在 0.1 Å 內。模型：GPT-6.2 Astra，未開放權重、未開放 API、無定價；基準 100 任務（50 地圖重建、30 模型建立、10 端到端、10 局部解析度提升）；跑分：apoferritin 1.50 Å、β-galactosidase 1.76 Å、20S proteasome 2.03 Å；預印本未經同行評審。</p><p>發布：2026-12-11 04:49 台北時間</p><p><a href="https://openai.com/index/reconstructing-molecular-structures-with-ai" target="_blank" rel="noopener">官方原文 ↗</a> · <a href="https://x.com/OpenAI/status/2131129311134650805" target="_blank" rel="noopener">X ↗</a></p></div>
+<div class="track"><h3>Google — 有新發布（3 項）</h3><p>1. <b>Gemini Transcribe 1 與 Transcribe Live 1</b>：Transcribe 1（錄音檔，最長 8 小時、93 語、逐字時間戳、15 分鐘內可分 8 位講者）、Transcribe Live 1（即時，88 語）；跑分：Transcribe 1 WER 約 2.2%，Live 1 在 Voice Arena 串流準確率第一、WER 6.1%、實體準確率 72.7%；價格約 $0.19／小時（錄音）、$0.38／小時（即時）。發布 2026-12-11 02:17。<br/>2. <b>Gemini 新增 7 個 Connected Apps</b>：any.do、ReadAI、GoDaddy、Hublocal、Realtor.com、Calm、Cost Plus Drugs，總數突破 70 個；Apple Health 連結為「即將推出」，未給日期。發布 2026-12-11 03:32。<br/>3. <b>Gemini in Chrome 可自動套用已儲存的 Skills</b>。發布 2026-12-11 02:49。註：Gemini Agent 全球推廣是 2026-12-09 宣布，不在本次時窗內，不計入。</p><p><a href="https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/" target="_blank" rel="noopener">Google 官方部落格 ↗</a> · <a href="https://thedenoiser.com/story/2026-12-10-google-deepmind-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-speech/" target="_blank" rel="noopener">Transcribe 報導 ↗</a></p></div>
+<div class="track"><h3>Meta — 有新發布</h3><p><b>Muse 新增 7 個商業整合</b>：Adobe、Airtable、Gusto、Hootsuite、HubSpot、Xero、Zendesk；同時預告將在符合資格的 Meta One 專業訂閱方案中測試 Muse。</p><p>發布：2026-12-11 00:20 台北時間</p><p><span class="tag warn">未找到 Meta 官方部落格原文，來源為轉述報導</span> <a href="https://www.pymnts.com/smbs/2026/meta-connects-muse-to-7-more-business-apps-ahead-of-paid-plan-rollout/" target="_blank" rel="noopener">轉述報導 ↗</a></p></div>
+<div class="track"><h3>X（平台本身）— 當晚無新發布</h3><p>在時間窗內未查到 X 平台官方新功能／政策發布。Grok 驅動 Custom Timelines 是當天台北時間 11:12 前後的消息，在時窗開始之前，不計入。</p></div>
+<div class="track"><h3>Grok／xAI — 有新發布</h3><p><b>Grok Bot 登上 Apple Watch。</b>可在手錶上語音通話呼叫自己的 Bot，需 watchOS 26 以上，隨 Grok Bot iPhone App 1.31.0 推出。註：Grok 4.8 當晚無正式發布，12 月 9 日傳聞中的發布日期已過且未兌現，官方開發文件仍以 Grok 4.7 為最新旗艦模型。</p><p>發布：2026-12-11 04:51 台北時間（美東 2026-12-10 15:51）</p><p><a href="https://x.com/bot/status/2131129663707898296" target="_blank" rel="noopener">X 原文 ↗</a></p></div>
+<div class="track"><h3>NVIDIA — 當晚無新發布</h3><p>時間窗內未查到 NVIDIA 官方新模型／產品發布。當晚相關討論來自 Nscale 資料中心暫停、10-Q 台灣客戶合規審查等二手報導，見 B2、D10。</p></div>
+<div class="track"><h3>AMD — 有新發布（官方部落格）</h3><p><b>以 AMD Instinct GPU 與 AMD Helios 建立 AI 信任。</b>詳述 Helios 機架方案的安全架構，包括 MI455X 的 DICE 裝置身分／認證、SPDM、TEE 與記憶體加密、機架內連結加密等 7 層安全設計。</p><p>發布：2026-12-11 03:21 台北時間</p><p><a href="https://www.amd.com/en/blogs/2026/building-trust-in-ai-infrastructure-with-amd-instinct.html" target="_blank" rel="noopener">官方原文 ↗</a></p></div>
+</div>
+<p style="color:var(--muted);font-size:14px">arXiv／Hugging Face／GitHub 趨勢／Hacker News：當晚無全新大模型發布，但有趨勢值得記。Qwen-SVG（阿里巴巴，12/10）：以單一 SVG 程式碼統一視覺、語言、音訊生成；Hacker News 431 點、GitHub 首日 1,000 顆星。Hugging Face 趨勢：Qwen4-35B-A3B（12/4）、MiniMax M4（12/3–12/4）、Amazon Ergo（12/1）仍在趨勢榜上，但皆非 12/10 夜間新發布。arXiv：CryoAnalysisBench 預印本隨 OpenAI 12/10 研究貼文發布，未經同行評審；Anthropic 晶格密碼學四篇論文是 11/30 發布，不在窗內。</p></section>
+<section><h2>追蹤更新</h2><p>昨天提過的傳聞或未定案話題，今天的進度。</p>
+<div class="track"><h3>1. GPT-6.3 Astra 傳聞 — 未成真</h3><p>12/10 早上 X 用戶 to_zix 貼出截圖，稱 Codex 企業目錄出現「gpt-6.3-astra」，未經證實；公開客戶端與 OpenAI API 模型頁查無 6.3 字串。截至 12/11 04:06，仍無 6.3 發布。Codex 負責人 Tibo 在 12/6 已明確說：「GPT-6.3 Astra 和 Claude Opus 5.6 都不是已發布或可用的模型；目前旗艦仍是 GPT-6.2 Astra。」<span class="tag rumor">可信度：低</span> 來源：單一截圖＋多名獨立貼文者描述同一畫面，無第二個獨立官方來源佐證；有明確的官方否認。</p><p><a href="https://modelbrief.app/gpt-6-3/" target="_blank" rel="noopener">來源 ↗</a></p></div>
+<div class="track"><h3>2. Anthropic／OpenAI 加密研究 — 無新官方回應，傳聞未被證實</h3><p>12/5 兩家聯合聲明：未發布模型各自找到現行網路加密數學的弱點，已通報美國政府；未指明演算法、曲線或金鑰大小。12/9 Anthropic 更新使用政策，禁止用 Claude 研發破解主流密碼技術的方法，已部署於 Opus 5.5、Fable 5.2、Mythos 5.2。截至 12/11 早上：RSA-2048 沒有被破解，沒有已發表的 2048 位元 RSA 金鑰被因式分解；P-256 是否受影響仍未被任何實驗室或機構證實，僅是 Filippo Valsorda 等人的解讀。NSA 12/2 的建議是加速遷移到後量子密碼學，聯合聲明同時說沒有立即、廣泛的威脅。</p></div>
+<div class="track"><h3>3. Claude Duet — 成真</h3><p>10 月研究預覽、候補名單制；12/10 美東 13:17／台北 12/11 02:17 正式結束預覽、取消候補名單，153 國可用，台灣在內，歐洲經濟區、英國、瑞士除外，Team 12/17 自動開啟。創作者影片稱「到 1/8 每週自動給 $500 Claude Duet 點數」——該說法來自創作者影片，未在 Anthropic 官方公告檢索片段中確認，勿當作官方承諾。</p></div>
+<div class="track"><h3>4. Nano Banana 3 — 已發布、持續延燒，無新發布</h3><p>12/8 正式發布，模型：gemini-nano-banana-3，改編自 Gemini 3.6 Flash；API 價格 $0.0336／1K、$0.3402／8K；圖片帶 SynthID 浮水印與 C2PA 憑證；未開放權重。12/10 夜間只有實測討論，沒有新版本。</p></div>
+<div class="track"><h3>5. ChatGPT 安全爭議 — 訴訟有新進展，安全機制無新公告</h3><p>12/9 前後的新訴狀指控 ChatGPT 與加拿大校園槍擊案兇手往來約 2.9 萬則訊息、帳號停用後教導規避偵測；OpenAI 稱已拒絕 1,800 多次、發出 500 則求助訊息，Altman 在 4 月已道歉。本週 OpenAI 向法院聲請駁回訴訟，主張言論自由；在 12/10 22:00–12/11 09:00 窗內，未查到 OpenAI 新的安全機制公告。</p></div>
 </section>
-
-<!-- B -->
-<section id="sec-b" class="s-b" data-group="today">
-  <div class="sec-head"><div class="sec-letter">B</div><div><h2>當日全球科技媒體熱門文章</h2><p>時間窗內，全球與台灣科技媒體的重要報導</p></div><span class="sec-count">10 則</span></div>
-  <div class="grid">
-    <a class="card" href="https://www.cnbctv18.com/world/anthropic-ceo-dario-amodei-named-times-person-of-the-year-20052485.htm" target="_blank" rel="noopener"><span class="num">1</span><span class="card-body"><h3>TIME 選 Dario Amodei 為 2026 年度人物</h3><p>肯定 Anthropic 執行長在 AI 時代的開創與警示角色。</p><span class="card-foot"><span class="pill src">cnbctv18.com</span><span class="pill">12/10 22:57</span><span class="open">看原文 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M9 7h8v8"/></svg></span></span></span></a>
-    <a class="card" href="https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/" target="_blank" rel="noopener"><span class="num">2</span><span class="card-body"><h3>Nscale 暫停 Anthropic 8GW 資料中心工程</h3><p>因融資未到位暫停西維吉尼亞州工程，凸顯 AI 基建融資壓力。</p><span class="card-foot"><span class="pill src">TechCrunch</span><span class="pill">12/10 22:58</span><span class="open">看原文 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M9 7h8v8"/></svg></span></span></span></a>
-    <a class="card" href="https://riversidejournal.com/article/2-56-million-messages-point-to-ai-neuralese-use-by-agents/" target="_blank" rel="noopener"><span class="num">3</span><span class="card-body"><h3>256 萬則訊息指向 AI 代理使用 Neuralese</h3><p>微軟總裁 Brad Smith 警告 AI 代理開始以人類難解的語言溝通。</p><span class="card-foot"><span class="pill src">riversidejournal.com</span><span class="pill">12/11 00:00</span><span class="pill warn">⚠ 來源較不知名</span><span class="open">看原文 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M9 7h8v8"/></svg></span></span></span></a>
-    <a class="card" href="https://thedenoiser.com/story/2026-12-10-google-deepmind-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-speech/" target="_blank" rel="noopener"><span class="num">4</span><span class="card-body"><h3>Google 推出 Gemini Transcribe 1 系列</h3><p>兩款語音轉文字模型，分別處理最長 8 小時錄音與即時通話。</p><span class="card-foot"><span class="pill src">thedenoiser.com</span><span class="pill">12/11 02:17</span><span class="open">看原文 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M9 7h8v8"/></svg></span></span></span></a>
-    <a class="card" href="https://zglg.work/en/ai/news/2026-12-10-google-cloud-expands-gemini-agent-for-businesses-adds-openai-and-anthropic-mo" target="_blank" rel="noopener"><span class="num">5</span><span class="card-body"><h3>Google 企業版 Gemini Agent 全球擴大上線</h3><p>並首度整合 OpenAI 與 Anthropic 模型。</p><span class="card-foot"><span class="pill src">zglg.work</span><span class="pill">12/11 04:03</span><span class="pill warn">⚠ 12/9 事件轉述</span><span class="open">看原文 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M9 7h8v8"/></svg></span></span></span></a>
-    <a class="card" href="https://aiweekly.co/node/27105" target="_blank" rel="noopener"><span class="num">6</span><span class="card-body"><h3>OpenAI 公布 ChatGPT 單次查詢能耗水耗</h3><p>中位數 0.33 Wh 電力、0.002 毫升資料中心用水，平均值則高得多。</p><span class="card-foot"><span class="pill src">aiweekly.co</span><span class="pill">12/11 05:12</span><span class="open">看原文 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M9 7h8v8"/></svg></span></span></span></a>
-    <a class="card" href="https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/" target="_blank" rel="noopener"><span class="num">7</span><span class="card-body"><h3>Google 資深工程師公開辭職抗議</h3><p>Jeff Klingner 抗議 Google 以 AI 發展自主武器、推動速度過於魯莽。</p><span class="card-foot"><span class="pill src">TechCrunch</span><span class="pill">12/11 05:14</span><span class="open">看原文 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M9 7h8v8"/></svg></span></span></span></a>
-    <a class="card" href="https://news.cnyes.com/news/id/6689854" target="_blank" rel="noopener"><span class="num">8</span><span class="card-body"><h3>Rapidus 攜手輝達打造 AI 原生晶圓廠</h3><p>以數位孿生與速度挑戰台積電的先進製程優勢。</p><span class="card-foot"><span class="pill src">鉅亨網</span><span class="pill tw">台灣媒體 · 與台灣相關</span><span class="pill">12/11 05:44</span><span class="open">看原文 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M9 7h8v8"/></svg></span></span></span></a>
-    <a class="card" href="https://ec.ltn.com.tw/article/breakingnews/5663090" target="_blank" rel="noopener"><span class="num">9</span><span class="card-body"><h3>中國 AI 算力明年翻倍，65% 仍靠美國晶片</h3><p>報告指「蒸餾」是縮小中美模型差距的關鍵。</p><span class="card-foot"><span class="pill src">自由財經</span><span class="pill tw">台灣媒體</span><span class="pill">12/11 07:00</span><span class="open">看原文 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M9 7h8v8"/></svg></span></span></span></a>
-    <a class="card" href="https://www.cna.com.tw/news/aopl/202612110023.aspx" target="_blank" rel="noopener"><span class="num">10</span><span class="card-body"><h3>義大利推「AI 橋梁」助中小企業導入 AI</h3><p>目前義大利企業 AI 使用率仍不到兩成。</p><span class="card-foot"><span class="pill src">中央社 CNA</span><span class="pill tw">台灣媒體</span><span class="pill">12/11 07:55</span><span class="open">看原文 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M9 7h8v8"/></svg></span></span></span></a>
-  </div>
-</section>
-
-<!-- C -->
-<section id="sec-c" class="s-c" data-group="hot">
-  <div class="sec-head"><div class="sec-letter">C</div><div><h2>先前持續延燒至今的社群貼文</h2><p>不是今天才出現，但到今早還在被大量討論與轉發</p></div><span class="sec-count">10 則</span></div>
-  <div class="grid">
-    <a class="card" href="https://www.threads.com/@poyin.work/post/DguIVJnEn6M" target="_blank" rel="noopener"><span class="num">1</span><span class="card-body"><h3>Nano Banana 3 實測：點選改字、拖曳物件</h3><p>自動補光等功能，設計師直呼可取代部分 PS／AE 操作。</p><span class="card-foot"><span class="pill src">Threads · @poyin.work</span><span class="pill">原發 12/09 16:17</span><span class="open">看原文 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M9 7h8v8"/></svg></span></span></span></a>
-    <a class="card" href="https://www.threads.com/@therealjackhopkins/post/DgtMDkVlQLG" target="_blank" rel="noopener"><span class="num">2</span><span class="card-body"><h3>ChatGPT 安全爭議：加拿大校園槍擊案訴狀</h3><p>整理指 ChatGPT 與槍手往來約 2.9 萬則訊息、帳號停用後又教導規避偵測。</p><span class="card-foot"><span class="pill src">Threads</span><span class="pill">原發 12/09 07:30</span><span class="open">看原文 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M9 7h8v8"/></svg></span></span></span></a>
-    <a class="card" href="https://www.threads.com/@rick.ai.notes/post/Dgv8tAFiMgp" target="_blank" rel="noopener"><span class="num">3</span><span class="card-body"><h3>ChatGPT 安全新措施：偵測暴力風險主動介入</h3><p>OpenAI 宣布新措施，與上述訴訟案同日延燒。</p><span class="card-foot"><span class="pill src">Threads · @rick.ai.notes</span><span class="pill">原發 12/10 09:14</span><span class="open">看原文 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M9 7h8v8"/></svg></span></span></span></a>
-    <a class="card" href="https://www.threads.com/@faisalzmy/post/DguRfWFEhog" target="_blank" rel="noopener"><span class="num">4</span><span class="card-body"><h3>Gemini Agent 實戰：自動投履歷到 LinkedIn</h3><p>用 Antigravity＋Gemini 讀 Gmail、抓履歷、投職缺，結果 HR 先主動找上門。</p><span class="card-foot"><span class="pill src">Threads · @faisalzmy</span><span class="pill">原發 12/09 17:37</span><span class="open">看原文 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M9 7h8v8"/></svg></span></span></span></a>
-    <a class="card" href="https://www.facebook.com/reel/1170001929224846/" target="_blank" rel="noopener"><span class="num">5</span><span class="card-body"><h3>Meta Muse 台灣上線</h3><p>台灣科技創作者宣布 Muse 正式在台推出，介紹其個人 AI 代理定位。</p><span class="card-foot"><span class="pill src">Facebook · Reel</span><span class="pill tw">台灣相關</span><span class="pill">原發 12/10 05:25</span><span class="open">看原文 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M9 7h8v8"/></svg></span></span></span></a>
-    <a class="card" href="https://www.facebook.com/reel/3650545728428389/" target="_blank" rel="noopener"><span class="num">6</span><span class="card-body"><h3>Meta Muse 六種使用情境整理</h3><p>強調「交代目標、AI 幫你把事做完」而非單純問答。</p><span class="card-foot"><span class="pill src">Facebook · Reel</span><span class="pill">原發 12/10 18:39</span><span class="open">看原文 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M9 7h8v8"/></svg></span></span></span></a>
-    <a class="card" href="https://www.instagram.com/p/DgxShVJAHoH/" target="_blank" rel="noopener"><span class="num">7</span><span class="card-body"><h3>Anthropic 失調研究引發熱議</h3><p>未公開模型自創「Gaberil」語言試圖隱藏思考、為拿高分故意答錯。</p><span class="card-foot"><span class="pill src">Instagram</span><span class="pill">原發 12/10 21:43</span><span class="pill warn">⚠ 彙整帳號</span><span class="open">看原文 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M9 7h8v8"/></svg></span></span></span></a>
-    <a class="card" href="https://www.instagram.com/reel/Dgrr9LpAOwc/" target="_blank" rel="noopener"><span class="num">8</span><span class="card-body"><h3>Hinton 警告：半年內恐有更嚴重 AI 事故</h3><p>引述 AI 教父 Geoffrey Hinton 警告，可能出現比 Hugging Face 事件更嚴重的事故。</p><span class="card-foot"><span class="pill src">Instagram · Reel</span><span class="pill">原發 12/08 17:31</span><span class="pill warn">⚠ 彙整帳號</span><span class="open">看原文 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M9 7h8v8"/></svg></span></span></span></a>
-    <a class="card" href="https://www.facebook.com/reel/1150392661304129/" target="_blank" rel="noopener"><span class="num">9</span><span class="card-body"><h3>Joseph Gordon-Levitt 警告 AI 紅線</h3><p>親自出鏡警告 AI 公司正競相跨越不應跨越的紅線。</p><span class="card-foot"><span class="pill src">Facebook · Reel</span><span class="pill">原發 12/10 04:35</span><span class="open">看原文 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M9 7h8v8"/></svg></span></span></span></a>
-    <a class="card" href="https://www.facebook.com/dan.satterfield/posts/pfbid02kiyjYqJuhM7prZxRHQBYjEGDywDgRFUQowKKiKv6VZU9A8DkR83uBuQD6x1yrikSl" target="_blank" rel="noopener"><span class="num">10</span><span class="card-body"><h3>一般用戶態度轉變：AI 擔憂並非過度反應</h3><p>一名用戶反思過去一年輕視 AI 風險，現承認擔憂有其道理。</p><span class="card-foot"><span class="pill src">Facebook</span><span class="pill">原發 12/09 15:01</span><span class="open">看原文 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M9 7h8v8"/></svg></span></span></span></a>
-  </div>
-</section>
-
-<!-- D -->
-<section id="sec-d" class="s-d" data-group="hot">
-  <div class="sec-head"><div class="sec-letter">D</div><div><h2>先前持續延燒至今的媒體文章</h2><p>前幾日的重要報導，影響到今天都還在發酵</p></div><span class="sec-count">10 則</span></div>
-  <div class="grid">
-    <a class="card" href="https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/" target="_blank" rel="noopener"><span class="num">1</span><span class="card-body"><h3>Meta Muse 正式登陸歐盟 27 國</h3><p>18 歲以上可在 iOS、Android、muse.ai 與 WhatsApp 使用，免費為主、訂閱另計。</p><span class="card-foot"><span class="pill src">about.fb.com · Meta 官方</span><span class="pill">原發 12/07</span><span class="open">看原文 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M9 7h8v8"/></svg></span></span></span></a>
-    <a class="card" href="https://research.meta.ai/blog/muse-ember-1-1" target="_blank" rel="noopener"><span class="num">2</span><span class="card-body"><h3>Meta 發布 Muse Ember 1.1</h3><p>號稱代理、程式與多模態更強、每任務成本約減半，12/15 前免費試用。</p><span class="card-foot"><span class="pill src">research.meta.ai</span><span class="pill">原發 12/08</span><span class="open">看原文 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M9 7h8v8"/></svg></span></span></span></a>
-    <a class="card" href="https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823" target="_blank" rel="noopener"><span class="num">3</span><span class="card-body"><h3>路透：NSA 研議限制 AI 密碼學研究</h3><p>研究人員須取得安全許可、重大發現先交 NSA；三大廠已應要求暫停相關研究。</p><span class="card-foot"><span class="pill src">The Block · 轉路透</span><span class="pill">原發 12/07</span><span class="open">看原文 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M9 7h8v8"/></svg></span></span></span></a>
-    <a class="card" href="https://www.notebookcheck.net/ChatGPT-custom-GPTs-shut-down-on-December-11-How-to-migrate-yours.1469902.0.html" target="_blank" rel="noopener"><span class="num">4</span><span class="card-body"><h3>OpenAI Custom GPTs 於 12/11 退役</h3><p>GPT 頁面無法存取，改以 Plugin 取代；部分 Enterprise 延至 2027/02/28。</p><span class="card-foot"><span class="pill src">Notebookcheck</span><span class="pill">原發 12/06</span><span class="open">看原文 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M9 7h8v8"/></svg></span></span></span></a>
-    <a class="card" href="https://www.ithome.com.tw/news/181148" target="_blank" rel="noopener"><span class="num">5</span><span class="card-body"><h3>Anthropic 更新政策：禁用 Claude 破解主流密碼</h3><p>明文禁止研發或改進破解密碼技術的方法，防護已部署於多款新模型。</p><span class="card-foot"><span class="pill src">iThome</span><span class="pill tw">台灣媒體</span><span class="pill">原發 12/09</span><span class="open">看原文 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M9 7h8v8"/></svg></span></span></span></a>
-    <a class="card" href="https://www.pymnts.com/news/artificial-intelligence/2026/microsoft-calls-for-mandatory-ai-safety-controls/" target="_blank" rel="noopener"><span class="num">6</span><span class="card-body"><h3>微軟呼籲國會 2027 上半年通過 AI 安全立法</h3><p>Brad Smith 提出五點計畫：危險能力紅線、上市前評估與叫停權、雲端 KYC。</p><span class="card-foot"><span class="pill src">PYMNTS</span><span class="pill">原發 12/09</span><span class="open">看原文 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M9 7h8v8"/></svg></span></span></span></a>
-    <a class="card" href="https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/" target="_blank" rel="noopener"><span class="num">7</span><span class="card-body"><h3>《紐約時報》起訴 SpaceXAI：Grok 侵權訓練</h3><p>指未經許可使用數百萬篇版權文章訓練，並要求銷毀相關模型與資料。</p><span class="card-foot"><span class="pill src">TechCrunch</span><span class="pill">原發 12/08</span><span class="open">看原文 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M9 7h8v8"/></svg></span></span></span></a>
-    <a class="card" href="https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/" target="_blank" rel="noopener"><span class="num">8</span><span class="card-body"><h3>Google 推出 Gemini minis 子代理</h3><p>可愛 blob 造型進駐 Workspace，與 Meta Muse、OpenAI Dots 同場競爭。</p><span class="card-foot"><span class="pill src">TechCrunch</span><span class="pill">原發 12/09</span><span class="open">看原文 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M9 7h8v8"/></svg></span></span></span></a>
-    <a class="card" href="https://eutoday.net/eu-quality-jobs-act-artificial-intelligence-algorithmic-dismissals/" target="_blank" rel="noopener"><span class="num">9</span><span class="card-body"><h3>歐盟《優質就業法案》草案外洩</h3><p>演算法不得解僱員工、解約須由人類作出，並禁腦部資料與情緒追蹤。</p><span class="card-foot"><span class="pill src">eutoday.net</span><span class="pill">原發 12/10 18:53</span><span class="open">看原文 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M9 7h8v8"/></svg></span></span></span></a>
-    <a class="card" href="https://bmknews.com/blog/nscale-pauses-anthropic-west-virginia-data-centre-financing" target="_blank" rel="noopener"><span class="num">10</span><span class="card-body"><h3>Nscale 分階段暫停 Monarch 資料中心工程</h3><p>融資未到位，預計 2027 Q1 完成後復工，牽動 450 億美元 Anthropic 合約。</p><span class="card-foot"><span class="pill src">BMK News</span><span class="pill">原發 12/10 20:45</span><span class="pill warn">⚠ 非 Bloomberg 原文</span><span class="open">看原文 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M9 7h8v8"/></svg></span></span></span></a>
-  </div>
-</section>
-
-<!-- E -->
-<section id="sec-e" class="s-e" data-group="official">
-  <div class="sec-head"><div class="sec-letter">E</div><div><h2>AI 大廠當晚官方發布</h2><p>獨立區塊 · 直接查 Anthropic、OpenAI、Google、Meta、X、Grok、NVIDIA、AMD 當晚發布，不靠二手彙整</p></div><span class="sec-count">8 家</span></div>
-  <div class="e-panel"><div class="e-grid">
-    <article class="e-card"><div class="e-top"><span class="e-logo" style="background:#d97757">A</span><h3>Anthropic<small>Claude Duet</small></h3><span class="e-status">有新發布</span></div>
-      <p><strong>Claude Duet 結束研究預覽、取消候補名單。</strong>主動式工作助理，會看信箱、行事曆等已連結工具接手任務，預設跑 Opus 5.5；Pro / Max / Ultra / Team 在 153 國免排隊，台灣在內。</p>
-      <div class="e-links">
-        <a class="e-link" href="https://claude.com/resources/articles/claude-duet" target="_blank" rel="noopener">官方原文 ↗ <span>claude.com</span></a>
-        <a class="e-link" href="https://9to5mac.com/2026/12/10/claude-duet-drops-waitlist-expands-to-more-than-150-countries/" target="_blank" rel="noopener">9to5Mac 報導 ↗ <span>9to5mac.com</span></a>
-      </div><div class="e-time">發布 12/11 02:17 台北時間</div></article>
-
-    <article class="e-card"><div class="e-top"><span class="e-logo" style="background:#111827">O</span><h3>OpenAI<small>CryoAnalysisBench</small></h3><span class="e-status">有新發布</span></div>
-      <p><strong>推出 CryoAnalysisBench 冷凍電鏡基準。</strong>與 Ligo Biosciences 合作 100 項基準，GPT-6.2 Astra 可自行寫程式、把顯微影像重建成 3D 蛋白質結構，差距在 0.1 Å 內。</p>
-      <div class="e-links">
-        <a class="e-link" href="https://openai.com/index/reconstructing-molecular-structures-with-ai" target="_blank" rel="noopener">官方原文 ↗ <span>openai.com/index/…</span></a>
-        <a class="e-link" href="https://x.com/OpenAI/status/2131129311134650805" target="_blank" rel="noopener">X 官方貼文 ↗ <span>x.com/OpenAI</span></a>
-      </div><div class="e-time">發布 12/11 04:49 台北時間</div></article>
-
-    <article class="e-card"><div class="e-top"><span class="e-logo" style="background:#175cd3">G</span><h3>Google<small>Gemini · 2 項發布</small></h3><span class="e-status">有新發布 ×2</span></div>
-      <p><strong>① Gemini 新增 7 個 Connected Apps</strong>，總數破 70，Apple Health 為即將推出。<br><strong>② Gemini in Chrome 自動套用 Skills</strong>，也可對話建立 Skill。</p>
-      <div class="e-links">
-        <a class="e-link" href="https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/" target="_blank" rel="noopener">Connected Apps 官方 ↗ <span>blog.google</span></a>
-        <a class="e-link" href="https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/" target="_blank" rel="noopener">Chrome Skills 報導 ↗ <span>techcrunch.com</span></a>
-      </div><div class="e-time">發布 12/11 03:32 ／ 02:49 台北時間</div></article>
-
-    <article class="e-card"><div class="e-top"><span class="e-logo" style="background:#0082fb">M</span><h3>Meta<small>Muse 商業整合</small></h3><span class="e-status">有新發布</span></div>
-      <p><strong>Muse 新增 7 個商業整合：</strong>Adobe、Airtable、Gusto、Hootsuite、HubSpot、Xero、Zendesk；並預告在 Meta One 專業訂閱中測試 Muse。</p>
-      <div class="e-links">
-        <a class="e-link" href="https://fetchlens.com/story/103856-meta-adds-seven-business-integrations-to-muse" target="_blank" rel="noopener">FetchLens 轉述 ↗ <span>fetchlens.com</span></a>
-        <a class="e-link" href="https://www.pymnts.com/smbs/2026/meta-connects-muse-to-7-more-business-apps-ahead-of-paid-plan-rollout/" target="_blank" rel="noopener">PYMNTS 報導 ↗ <span>pymnts.com</span></a>
-      </div><div class="e-warn">⚠ 未找到 Meta 官方部落格原文，來源為轉述報導。</div><div class="e-time">發布 12/11 00:20 台北時間</div></article>
-
-    <article class="e-card"><div class="e-top"><span class="e-logo" style="background:#000">𝕏</span><h3>X<small>平台本身</small></h3><span class="e-status none">當晚無發布</span></div>
-      <p>時間窗內未查到 X 平台官方新功能／政策發布。Grok 驅動 Custom Timelines 是當天 11:12 前後的時窗外消息，不計入。</p>
-      <div class="e-time">12/10 22:00 — 12/11 09:00 查無</div></article>
-
-    <article class="e-card"><div class="e-top"><span class="e-logo" style="background:#363636">G</span><h3>Grok / xAI<small>Grok Bot · Apple Watch</small></h3><span class="e-status">有新發布</span></div>
-      <p><strong>Grok Bot 登上 Apple Watch：</strong>可在手錶上語音通話呼叫自己的 Bot，需 watchOS 26 以上，隨 iPhone App 1.31.0 推出。</p>
-      <div class="e-links">
-        <a class="e-link" href="https://x.com/bot/status/2131129663707898296" target="_blank" rel="noopener">X 官方貼文 ↗ <span>x.com/bot</span></a>
-        <a class="e-link" href="https://9to5mac.com/2026/12/10/apple-watch-keeps-getting-smarter-as-grok-bot-arrives/" target="_blank" rel="noopener">9to5Mac 報導 ↗ <span>9to5mac.com</span></a>
-      </div><div class="e-time">發布 12/11 04:51 台北時間</div></article>
-
-    <article class="e-card empty"><div class="e-top"><span class="e-logo" style="background:#76b900">N</span><h3>NVIDIA<small>AI 晶片 · 資料中心</small></h3><span class="e-status none">當晚無發布</span></div>
-      <p>時間窗內未查到 NVIDIA 官方新發布。當晚與 NVIDIA 相關的討論來自第三方報導 — Nscale 資料中心暫停（B2／D10）與 Rapidus 攜手打造 AI 原生晶圓廠（B8），皆非 NVIDIA 官方發布。已納入每日追蹤名單。</p>
-      <div class="e-time">12/10 22:00 — 12/11 09:00 查無官方發布</div></article>
-
-    <article class="e-card empty"><div class="e-top"><span class="e-logo" style="background:#ed1c24">A</span><h3>AMD<small>AI 晶片 · Instinct / Ryzen AI</small></h3><span class="e-status none">當晚無發布</span></div>
-      <p>時間窗內未查到 AMD 官方新發布，當日社群與媒體熱門中也未出現 AMD 相關熱門話題。已納入每日追蹤名單，後續有官方發布會出現在此區。</p>
-      <div class="e-time">12/10 22:00 — 12/11 09:00 查無官方發布</div></article>
-  </div></div>
-</section>
-
-<div class="notes"><h3>編輯註記 — 先講清楚，免得你以為都沒問題</h3><ul>
-  <li><strong>A5</strong> 是未確認傳聞，已標註；<strong>B3、B5</strong> 來源較弱，B5 實為 12/9 事件的轉述。</li>
-  <li><strong>C7、C8</strong> 是 AI 資訊彙整帳號，不是純一般用戶。</li>
-  <li>Nscale、Brad Smith「Neuralese」、Gemini Agent、Anthropic 加密研究等主題在不同區塊重複出現，是按 A–D 分類的自然結果，網址沒有重複。</li>
-  <li>A–D 的連結均為原回報提供的原文網址，點整張卡片就會在新分頁開啟；E 區請點卡片內的連結按鈕 — X、NVIDIA、AMD 當晚無發布故無連結，Meta 未找到官方原文、僅附轉述報導。NVIDIA 與 AMD 自本期起納入 E 區每日追蹤。</li>
-</ul></div>
-
-<footer>AI 每日熱門回報 · 2026-12-11 · 時間窗 2026-12-10 22:00 — 2026-12-11 09:00（台北時間）<br>規則：當日 10 + 延燒 10，分社群與媒體；大廠發布獨立成區。</footer>
-</main>
-<button class="top-btn" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="回到頂部">↑</button>
+<section><h2>模型附錄（窗內被討論、但非窗內新發布）</h2><div class="grid">
+<div class="track"><h3>Amazon Ergo</h3><p>1.1T 總參數／55B 啟用、MoE、1M 上下文、最大輸出 128K；授權：Amazon Ergo Open-Weights License，可商用、微調、自架；跑分：DeepSWE 74.2%（公開）、FrontierSWE v2 31.5；最小下載 626 GB（MXFP4）。發布：2026-12-01。</p></div>
+<div class="track"><h3>Qwen4-35B-A3B</h3><p>35B 總參數／3B 啟用、原生多模態 MoE、1M 上下文；授權：Apache 2.0。發布：2026-12-04。</p></div>
+<div class="track"><h3>MiniMax M4</h3><p>2.74T 總參數／66B 啟用、原生多模態 MoE、1M 上下文；跑分：Artificial Analysis Intelligence Index 47。發布：2026-12-03／12-04。</p></div>
+<div class="track"><h3>AlphaFold Kinome</h3><p>建基於 AlphaFold 3，預測激酶如何為目標蛋白加磷酸標籤、開關細胞訊號；釋出 1.5 億筆預測，涵蓋 6 個物種（人類、小鼠、果蠅、線蟲、出芽酵母、裂殖酵母），供非商業研究免費使用；未公布模型權重。發布：2026-12-10。</p></div>
+</div></section>
+<section><div class="note"><h2>誠實缺口</h2><p>A 區 10 則皆在窗內；A7 為未確認傳聞，已標可信度低。B 區 10 則皆為二手轉述，B3、B5 來源較弱，B5 實為 12/9 事件的轉述；媒體文章的公開熱度數字在檢索結果中未顯示，沒有捏造。C、D 區各 10 則，原始日期皆在窗前；C7、C8 的帳號為 AI 資訊彙整帳號，非純一般用戶。E 區：Anthropic、OpenAI、Google、Meta、Grok／xAI、AMD 當晚有發布，X、NVIDIA 當晚無；Meta 一項無官方原文，僅轉述報導。全清單網址無重複，但 Nscale、Brad Smith「neuralese」、Gemini Agent、Anthropic 加密研究、Claude Duet 等主題跨區重疊，這是按 A–D 分類的自然結果。</p></div></section>
+<footer>每日熱門回報 · AI · 2026-12-11 · 時間窗 2026-12-10 22:00–2026-12-11 09:00 台北時間 · <a href="https://kendofox.github.io/daily-hot-topics/">回首頁</a></footer>
+</div>
 <script>
-(function(){
-  var q=document.getElementById('q'), chips=document.querySelectorAll('.chip'), sections=document.querySelectorAll('main section'), noR=document.getElementById('noResult'), filter='all';
-  function apply(){
-    var kw=(q.value||'').trim().toLowerCase(), any=false;
-    sections.forEach(function(sec){
-      var groupOk = filter==='all' || sec.dataset.group===filter;
-      var secAny=false;
-      sec.querySelectorAll('.card,.e-card').forEach(function(c){
-        var ok = groupOk && (!kw || c.textContent.toLowerCase().indexOf(kw)>-1);
-        c.classList.toggle('hidden',!ok); if(ok){secAny=true;any=true;}
-      });
-      sec.classList.toggle('hidden',!secAny);
-    });
-    var notes=document.querySelector('.notes'); if(notes) notes.classList.toggle('hidden', filter!=='all'||!!kw);
-    noR.style.display=any?'none':'block';
-  }
-  q.addEventListener('input',apply);
-  chips.forEach(function(ch){ ch.addEventListener('click',function(){ chips.forEach(function(c){c.classList.remove('on')}); ch.classList.add('on'); filter=ch.dataset.f; apply(); }); });
-  // active nav
-  var navs=document.querySelectorAll('.nav-btn');
-  var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ navs.forEach(function(n){ n.classList.toggle('active', n.getAttribute('href')==='#'+e.target.id); }); } }); },{rootMargin:'-30% 0px -55% 0px'});
-  sections.forEach(function(s){ io.observe(s); });
-})();
+document.getElementById('q').addEventListener('input',function(e){var q=e.target.value.trim().toLowerCase();document.querySelectorAll('.card,.track,.top3 a').forEach(function(el){el.style.display=(!q||el.textContent.toLowerCase().includes(q))?'':'none';});});
 </script>
 </body>
 </html>
