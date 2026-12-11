@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>3C 每日熱門回報 2026-12-11</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f6f7f9; --surface:#ffffff; --surface2:#eef0f3; --ink:#171a1f; --muted:#5c6572; --line:#dde1e7;
+  --a:#0e7c6b; --b:#2563eb; --c:#7c3aed; --d:#b45309; --e:#111827; --f:#db2777;
+  --a-bg:#e6f4f1; --b-bg:#e8effe; --c-bg:#f0eafd; --d-bg:#fdf0dd; --f-bg:#fde8f1;
+  --warn-bg:#fff3cd; --warn-ink:#7a5b00; --shadow:0 1px 2px rgba(16,24,40,.06),0 8px 24px rgba(16,24,40,.06);
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#0f1115; --surface:#171a20; --surface2:#1f232c; --ink:#eceef2; --muted:#9aa3b2; --line:#2a2f3a;
+  --a-bg:#0d2b26; --b-bg:#16294f; --c-bg:#2a1c4d; --d-bg:#3a2708; --f-bg:#3d1226; --e:#e5e7eb;
+  --warn-bg:#3a2f08; --warn-ink:#f5d67a; --shadow:0 1px 2px rgba(0,0,0,.4),0 8px 24px rgba(0,0,0,.35);}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans TC",system-ui,-apple-system,"PingFang TC","Microsoft JhengHei",sans-serif;line-height:1.65;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px 56px}
+header{padding:28px 0 8px}
+.date-line{font-size:13px;letter-spacing:.08em;color:var(--muted);font-weight:700}
+h1{font-family:"Noto Serif TC",serif;font-size:clamp(28px,6vw,44px);line-height:1.2;margin:6px 0 10px;font-weight:900}
+.lede{font-size:16px;color:var(--muted);max-width:720px;margin:0}
+.lede strong{color:var(--ink)}
+.stats{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 4px}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:13px;font-weight:700}
+.stat b{font-size:15px}
+.note{background:var(--warn-bg);color:var(--warn-ink);border-radius:12px;padding:12px 16px;font-size:13.5px;margin:16px 0 0}
+.note b{font-weight:900}
+.toolbar{position:sticky;top:0;z-index:20;background:var(--bg);padding:14px 0 10px}
+.search{display:flex;gap:8px}
+.search input{flex:1;min-height:48px;border:1px solid var(--line);border-radius:12px;background:var(--surface);color:var(--ink);padding:0 16px;font-size:16px;font-family:inherit}
+.search input:focus{outline:2px solid var(--b);outline-offset:1px}
+.nav{display:flex;gap:8px;flex-wrap:wrap;padding:10px 0 2px}
+.nav::-webkit-scrollbar{display:none}
+.nav a{flex:0 0 auto;text-decoration:none;font-weight:700;font-size:14px;padding:9px 16px;border-radius:999px;background:var(--surface);border:1px solid var(--line);min-height:40px;display:flex;align-items:center}
+.nav a.na{color:var(--a)} .nav a.nb{color:var(--b)} .nav a.nc{color:var(--c)} .nav a.nd{color:var(--d)} .nav a.nf{color:var(--f)}
+section{margin-top:36px;scroll-margin-top:130px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sec-badge{font-weight:900;font-size:22px;width:44px;height:44px;border-radius:12px;display:inline-flex;align-items:center;justify-content:center;color:#fff;flex:0 0 auto}
+.sa .sec-badge{background:var(--a)} .sb .sec-badge{background:var(--b)} .sc .sec-badge{background:var(--c)} .sd .sec-badge{background:var(--d)} .se .sec-badge{background:#374151} .sf .sec-badge{background:var(--f)}
+.sec-head h2{font-size:clamp(20px,4.5vw,26px);margin:0;font-weight:900}
+.sec-head .count{color:var(--muted);font-size:13px;font-weight:700}
+.sec-desc{color:var(--muted);font-size:14px;margin:0 0 16px}
+.grid{display:grid;grid-template-columns:1fr;gap:12px}
+@media(min-width:700px){.grid{grid-template-columns:1fr 1fr}}
+.card{display:block;text-decoration:none;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px 18px;box-shadow:var(--shadow);transition:transform .15s ease,border-color .15s ease;min-height:44px}
+.card:hover{transform:translateY(-2px)}
+.card:active{transform:translateY(0)}
+.sa .card:hover{border-color:var(--a)} .sb .card:hover{border-color:var(--b)} .sc .card:hover{border-color:var(--c)} .sd .card:hover{border-color:var(--d)} .sf .card:hover{border-color:var(--f)}
+.card-top{display:flex;gap:10px;align-items:flex-start}
+.num{font-weight:900;font-size:13px;color:#fff;border-radius:8px;padding:2px 8px;flex:0 0 auto;margin-top:3px}
+.sa .num{background:var(--a)} .sb .num{background:var(--b)} .sc .num{background:var(--c)} .sd .num{background:var(--d)} .sf .num{background:var(--f)}
+.card h3{font-size:16.5px;line-height:1.45;margin:0;font-weight:700}
+.card p{font-size:14px;color:var(--muted);margin:8px 0 0}
+.meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px;align-items:center}
+.chip{font-size:12px;font-weight:700;background:var(--surface2);border-radius:999px;padding:3px 10px;color:var(--muted)}
+.chip.src{color:var(--ink)}
+.chip.rumor{background:var(--warn-bg);color:var(--warn-ink)}
+.open{margin-left:auto;font-size:13px;font-weight:900}
+.sa .open{color:var(--a)} .sb .open{color:var(--b)} .sc .open{color:var(--c)} .sd .open{color:var(--d)} .sf .open{color:var(--f)}
+/* E section */
+.brand-grid{display:grid;grid-template-columns:1fr;gap:12px}
+@media(min-width:700px){.brand-grid{grid-template-columns:1fr 1fr}}
+@media(min-width:980px){.brand-grid{grid-template-columns:1fr 1fr 1fr}}
+.brand{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px 18px;box-shadow:var(--shadow)}
+.brand.yes{border-top:5px solid #16a34a}
+.brand.no{opacity:.92}
+.brand.rumor-b{border-top:5px solid #d97706}
+.brand h3{margin:0;font-size:17px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.status{font-size:12px;font-weight:900;border-radius:999px;padding:3px 10px;color:#fff;background:#16a34a}
+.status.no{background:#6b7280}
+.status.rumor{background:#d97706}
+.brand p{font-size:14px;color:var(--muted);margin:8px 0 0}
+.brand .btn{display:flex;align-items:center;justify-content:center;min-height:48px;margin-top:14px;border-radius:12px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:900;font-size:15px;padding:10px}
+@media (prefers-color-scheme: dark){.brand .btn{background:#eceef2;color:#111}}
+.empty{display:none;text-align:center;color:var(--muted);padding:28px 0;font-weight:700}
+footer{margin-top:44px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:13px}
+.hidden-card{display:none!important}
+@media (prefers-reduced-motion: reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="date-line">2026 年 12 月 11 日（五）・時間窗：12/10 22:00 – 12/11 09:00 台北時間</div>
+  <h1>3C 每日熱門回報</h1>
+  <p class="lede">今晚的主場是兩場發表會：<strong>小米 18 標準版</strong>在北京登場、<strong>華為在伊斯坦堡一次發 8 款新品</strong>。摺疊機 iPhone Duo 耐用度破百萬次摺疊、iDroid 在 Android 上跑 iOS 27 同步延燒，雙 12 優惠也在今晚開跑。每張卡片整張可點，直接開原文。</p>
+  <div class="stats">
+    <span class="stat">A 社群 <b>10</b></span><span class="stat">B 媒體 <b>10</b></span><span class="stat">C 延燒社群 <b>10</b></span><span class="stat">D 延燒媒體 <b>10</b></span><span class="stat">E 大廠 <b>16 家</b></span><span class="stat">F 優惠 <b>8</b></span>
+  </div>
+  <div class="note"><b>先講清楚三件事：</b>① 社群來源已加入微博：A／C 追蹤 FB、IG、Threads 與微博。FB、IG、Threads 原生貼文這次在搜尋索引裡查不到直連網址，所以社群區改用實際查到的 Bluesky／X／GitHub／微博討論，並逐張標示平台，沒有假裝是 FB／IG／Threads。② 標「傳聞」的都未經官方證實。③ 嚴格落在 22:00–09:00 內新發布的社群貼文與報導數量不足，依「沒有熱門就降低標準找」的規則，A／B 補入當日白天至晚間發布、到截稿時仍在熱議的項目，並逐張標明實際發布時間；窗前發布的在 C／D 另列原始日期。</div>
+</header>
+
+<div class="toolbar">
+  <div class="search"><input id="q" type="search" placeholder="搜尋：小米、摺疊、SSD、降價…" aria-label="搜尋本頁"></div>
+  <nav class="nav" aria-label="分區">
+    <a class="na" href="#sec-a">A 當日社群</a><a class="nb" href="#sec-b">B 當日媒體</a><a class="nc" href="#sec-c">C 延燒社群</a><a class="nd" href="#sec-d">D 延燒媒體</a><a href="#sec-e">E 大廠發布</a><a class="nf" href="#sec-f">F 降價優惠</a>
+  </nav>
+</div>
+<p class="empty" id="empty">找不到符合的卡片，換個關鍵字試試。</p>
+
+<!-- A -->
+<section class="sa" id="sec-a">
+  <div class="sec-head"><span class="sec-badge">A</span><h2>當日社群熱門貼文</h2><span class="count">10 則・當日發布、截稿時仍在熱議</span></div>
+  <p class="sec-desc">來源平台：FB、IG、Threads、微博，以及 Bluesky、X、GitHub。一般用戶與官方帳號的討論，媒體官方與廣告不列入。嚴格窗內的新貼文不足 10 則，已補入當日發布、晚間至截稿仍在熱議者，每張卡都標實際發布時間與平台；FB／IG／Threads 原生貼文這次查無直連網址，未列入，微博討論已列入（如雷軍、盧偉冰發文）。</p>
+  <div class="grid">
+    <a class="card" target="_blank" rel="noopener" href="https://github.com/tiann/iDroid"><div class="card-top"><span class="num">1</span><h3>iDroid 爆紅：免 root、免模擬，在 Android 手機裡原生跑 iOS 27</h3></div><p>開源專案在 Android App 內啟動 iOS 27.2.1 用戶空間，衝上 GitHub Trending 第一，今早已近 5,000 顆星。</p><div class="meta"><span class="chip src">GitHub・tiann</span><span class="chip">12/11 07:24 星數追蹤更新</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://bsky.app/profile/sammobile.com/post/3n4c56cyjqd2u"><div class="card-top"><span class="num">2</span><h3>三星 P7 Wanderer 磁吸 SSD 被吐槽：自家 Galaxy 手機反而沒磁吸</h3></div><p>SamMobile 官方帳號轉發自家報導，網友焦點都在「SSD 有磁吸、手機沒有」這個反差。</p><div class="meta"><span class="chip src">Bluesky・SamMobile 官方</span><span class="chip">12/10 13:24・窗內持續轉發</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://bsky.app/profile/mymobprice.bsky.social/post/3n4cgeyo6622g"><div class="card-top"><span class="num">3</span><h3>P7 Wanderer 規格整理文熱傳：USB4、4,000MB/s、最高 4TB</h3></div><p>6.1mm、83g 的磁吸 SSD 可直接吸在手機背後錄 4K 影片，創作者族群討論度最高。</p><div class="meta"><span class="chip src">Bluesky・MyMobPrice</span><span class="chip">12/10 16:08</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://bsky.app/profile/telleroutlook.bsky.social/post/3n4clpmknqi2w"><div class="card-top"><span class="num">4</span><h3>iDroid 實測分享：未修改的 iOS 27 直接在 Android 上跑起來</h3></div><p>強調「不是模擬器」，發文時 GitHub 已破 3,000 星，是今晚社群最熱的技術話題之一。</p><div class="meta"><span class="chip src">Bluesky・一般用戶</span><span class="chip">12/10 17:44</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://www.gsmarena.com/xiaomi_18_has_its_soc_and_battery_capacity_confirmed_live_images_are_out-news-75821.php"><div class="card-top"><span class="num">5</span><h3>爆料帳號 Ice Universe 曬小米 18 碎冰紫實機照</h3></div><p>發表前實機照流出：6.4 吋小旗艦、驍龍 8 Elite Gen 6、7,250mAh 電池全被官方提前確認。</p><div class="meta"><span class="chip src">X・Ice Universe（經 GSMArena 轉載）</span><span class="chip">12/10 白天・晚間發表證實</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://www.ithome.com/1/040/007.htm"><div class="card-top"><span class="num">6</span><h3>雷軍微博：今晚不去小米 18 發表會，在汽車工廠開會、線上看</h3></div><p>小米創辦人親自發文預熱，反而讓「標準版由盧偉冰主持」成為發表會前的討論點。</p><div class="meta"><span class="chip src">微博・雷軍（經 IT之家報導）</span><span class="chip">12/10 17:21</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://rising.dev/gh/tiann/iDroid/"><div class="card-top"><span class="num">7</span><h3>iDroid 深夜續衝：v0.3 已發布，星數一夜再漲</h3></div><p>追蹤頁顯示 12/11 07:24 台北時間已達 4,721 星、573 forks，討論從「能跑」轉向「能跑多穩」。</p><div class="meta"><span class="chip src">GitHub 追蹤・Rising.dev</span><span class="chip">12/11 07:24（窗內）</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://trendoday.com/github/repo/tiann/idroid"><div class="card-top"><span class="num">8</span><h3>開發者圈熱議 iDroid 原理：不用 CPU 模擬是怎麼辦到的？</h3></div><p>TrendoDay 的專案頁成為技術討論入口，焦點在原生啟動 iOS 用戶空間的作法與限制。</p><div class="meta"><span class="chip src">GitHub Trending 追蹤</span><span class="chip">12/10–12/11</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://www.163.com/dy/article/LDK1FLR70511B8LM.html"><div class="card-top"><span class="num">9</span><h3>盧偉冰先打預防針：記憶體漲價還沒完，手機價格還會漲</h3></div><p>小米總裁在發表前直言成本壓力，今早的 IT 早報彙整後，「旗艦還要漲多少」成為熱門話題。</p><div class="meta"><span class="chip src">微博・盧偉冰（經網易彙整）</span><span class="chip">12/11 早報彙整</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://www.gizmochina.com/2026/12/09/xiaomi-18-hands-on-photos-show-the-crushed-ice-purple-model-ahead-of-launch/"><div class="card-top"><span class="num">10</span><h3>小米 18 碎冰紫上手照洗版：小尺寸旗艦回歸被讚</h3></div><p>72mm 機身寬度塞下 7,250mAh，網友對「標準版做得像 Pro」評價正面，發表後討論延續整晚。</p><div class="meta"><span class="chip src">社群上手照（經 Gizmochina 整理）</span><span class="chip">12/09–12/10</span><span class="open">開原文 →</span></div></a>
+  </div>
+</section>
+
+<!-- B -->
+<section class="sb" id="sec-b">
+  <div class="sec-head"><span class="sec-badge">B</span><h2>當日全球科技媒體熱門文章</h2><span class="count">10 則・全球＋台灣科技媒體</span></div>
+  <p class="sec-desc">以時間窗內（22:00–09:00）的報導為主；小米、華為發表會在晚間 19:00 起跑，其主報導發布於窗前一小時內、整晚熱議，一併列入並標明實際時間。</p>
+  <div class="grid">
+    <a class="card" target="_blank" rel="noopener" href="https://www.prnewswire.com/news-releases/widen-the-wow-huawei-unveils-new-products-at-global-launch-event-taking-smart-experiences-to-new-heights-302963726.html"><div class="card-top"><span class="num">1</span><h3>華為伊斯坦堡全球發表：一次 8 款新品，Pura X Max 闊折疊領軍</h3></div><p>業界首款雙闊折疊全球首發，同場還有 6.9mm 最薄 WATCH Air、MatePad Air Z、FreeBuds 7 等。</p><div class="meta"><span class="chip src">PRNewswire・華為官方稿</span><span class="chip">12/11 01:40</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://www.macrumors.com/2026/12/10/apple-iphone-duo-ad/"><div class="card-top"><span class="num">2</span><h3>iPhone Duo 新廣告上線，美國訂單趕在聖誕前出貨</h3></div><p>蘋果首款折疊機庫存回升，線上訂單 12/22 到貨；報導也提到 Duo 2 的升級方向。</p><div class="meta"><span class="chip src">MacRumors</span><span class="chip">12/11 01:49</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://www.macrumors.com/2026/12/10/iphone-duo-1-million-folds/"><div class="card-top"><span class="num">3</span><h3>iPhone Duo 實測摺疊 100 萬次還能用</h3></div><p>CNET 機器實測：逾百萬次後螢幕仍正常，約 40 萬次後轉軸開始鬆動、無法完全閉合。</p><div class="meta"><span class="chip src">MacRumors</span><span class="chip">12/11 05:16</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://www.gizbot.com/mobile/news/xiaomi-18-launched-price-specs-watch-6-ai-glasses-pro-130253.html"><div class="card-top"><span class="num">4</span><h3>小米 18 正式發表：雙 2 億畫素＋7,250mAh，Watch 6、AI 眼鏡 Pro 同場</h3></div><p>標準版人民幣 5,499 元起，6.4 吋小機身塞大電池，是小米 2026 年的收官旗艦。</p><div class="meta"><span class="chip src">Gizbot</span><span class="chip">12/11 01:05</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://m.eprice.com.tw/mobile/talk/4568/5827721/1"><div class="card-top"><span class="num">5</span><h3>小米 18 標準版發表！徠卡雙 2 億、中國售價 5,499 元起</h3></div><p>台灣媒體第一時間整理：國補後 4,999 元起，12GB+512GB 版本發表後還即時下修 200 元。</p><div class="meta"><span class="chip src">ePrice 比價王・台灣</span><span class="chip">12/10 20:52・窗前熱議主文</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://www.ithome.com/1/040/111.htm"><div class="card-top"><span class="num">6</span><h3>小米 2026 年度收官之作：Xiaomi 18 發布，驍龍 8E6＋徠卡雙 2 億</h3></div><p>IT之家發表會現場報導，含四種容量價格與同場的 Watch 6、AI 眼鏡 Pro 資訊。</p><div class="meta"><span class="chip src">IT之家</span><span class="chip">12/10 晚間</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://www.guru3d.com/story/nvidia-geforce-rtx-3070-ti-reportedly-returning-to-production/"><div class="card-top"><span class="num">7</span><h3>傳 NVIDIA 復產 RTX 3070 Ti，僅限中國、年底出貨</h3></div><p>因 RTX 50 系列供應緊張，傳舊卡回鍋救火。官方未證實，定價也未公布。</p><div class="meta"><span class="chip src">Guru3D</span><span class="chip">12/10</span><span class="chip rumor">傳聞・未證實</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://unwire.hk/2026/12/11/huawei-istanbul-launch-pura-x-max/fun-tech/"><div class="card-top"><span class="num">8</span><h3>華為伊斯坦堡發表整理：Pura X Max、6.9mm WATCH Air 領銜</h3></div><p>中文整理版一次看完 8 款新品重點，含 MatePad Air Z 的 144Hz 紙感螢幕與 FreeBuds 7。</p><div class="meta"><span class="chip src">Unwire.hk</span><span class="chip">12/11</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://m.mobile01.com/topicdetail.php?f=634&t=7322693"><div class="card-top"><span class="num">9</span><h3>Xiaomi 18 標準版中國發表｜小旗艦也有徠卡雙 2 億畫素</h3></div><p>Mobile01 深度整理：0.99mm 四邊等寬邊框、M11 OLED、峰值亮度 4,000 nits，台灣上市未公布。</p><div class="meta"><span class="chip src">Mobile01・台灣</span><span class="chip">12/10 21:08</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://technode.global/prnasia/widen-the-wow-huawei-unveils-new-products-at-global-launch-event-taking-smart-experiences-to-new-heights/"><div class="card-top"><span class="num">10</span><h3>「Widen the Wow」：華為 8 款新品如何把折疊、穿戴、平板一次補齊</h3></div><p>英文版完整報導，另提到 12/10 至 1/10 的全球華為服務月同步開跑。</p><div class="meta"><span class="chip src">TechNode Global</span><span class="chip">12/11</span><span class="open">開原文 →</span></div></a>
+  </div>
+</section>
+
+<!-- C -->
+<section class="sc" id="sec-c">
+  <div class="sec-head"><span class="sec-badge">C</span><h2>先前持續延燒至今的社群貼文</h2><span class="count">10 則・標原始日期</span></div>
+  <p class="sec-desc">時間窗之前發布、到今早還在被討論的社群話題，來源包含 FB、IG、Threads 與微博。</p>
+  <div class="grid">
+    <a class="card" target="_blank" rel="noopener" href="https://9to5mac.com/2026/11/18/leaker-claims-apple-developing-four-models-of-20th-anniversary-iphone/"><div class="card-top"><span class="num">1</span><h3>爆料：20 週年 iPhone 可能一次出 4 款，兩種螢幕設計並行</h3></div><p>Ice Universe 的爆料 11 月就開始燒，12/10 韓媒 ETNews 跟進後，今早台灣媒體也接力報導。</p><div class="meta"><span class="chip src">X 爆料・經 9to5Mac 報導</span><span class="chip">原始：2026-11-18</span><span class="chip rumor">傳聞</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://www.macrumors.com/2026/11/18/two-designs-for-20th-anniversary-iphone/"><div class="card-top"><span class="num">2</span><h3>四曲面 vs 平面：果粉為「紀念機該長怎樣」吵了快一個月</h3></div><p>邊框約 1mm、全玻璃機身的傳聞版本，與怕漲價的現實考量，討論至今未退。</p><div class="meta"><span class="chip src">社群爆料・經 MacRumors 報導</span><span class="chip">原始：2026-11-18</span><span class="chip rumor">傳聞</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://techcrunch.com/2026/12/09/you-might-be-able-to-get-an-iphone-duo-for-the-holidays-after-all/"><div class="card-top"><span class="num">3</span><h3>網友 Aaron Perris 貼出蘋果內部影片：iPhone Duo 庫存回來了</h3></div><p>全美 99% 門店過去 24 小時有現貨，「一機難求」退燒，聖誕送禮買得到成為新話題。</p><div class="meta"><span class="chip src">X・Aaron Perris（經 TechCrunch 報導）</span><span class="chip">原始：2026-12-09</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://www.gsmarena.com/more_xiaomi_18_live_images_leak_ahead_of_its_imminent_unveiling-news-75849.php"><div class="card-top"><span class="num">4</span><h3>小米 18 實機照連環流出，發表前一天熱度先衝頂</h3></div><p>多組上手照在社群連發，12/10 晚間發表會幾乎是「驗證大會」，規格全數對上。</p><div class="meta"><span class="chip src">X／微博實機照・經 GSMArena 整理</span><span class="chip">原始：2026-12-10 白天</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=27938710-eab0-4908-af3b-07916134dba5"><div class="card-top"><span class="num">5</span><h3>盧偉冰「手機還會漲」發言延燒：換機族開始算該不該先買</h3></div><p>從小米 18 定價討論，擴散成整個旗艦市場的漲價焦慮，社群上「先買先贏」派聲量上升。</p><div class="meta"><span class="chip src">微博發言・經 MoneyDJ 報導</span><span class="chip">原始：2026-12-08 前後</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://www.storm.mg/article/11188993"><div class="card-top"><span class="num">6</span><h3>年底換機懶人包被狂轉：四大旗艦售價一次看，全都漲了</h3></div><p>iPhone 18 Pro、S26 Ultra、Pixel 11 Pro、小米 17 Ultra 起跳價對照，漲幅 1,000–5,000 元。</p><div class="meta"><span class="chip src">風傳媒・社群轉發熱門</span><span class="chip">原始：2026-12-09 前後</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://myfone.blog/tech-news/news6-cnet-2026-best-smartphones-guide-2612007/"><div class="card-top"><span class="num">7</span><h3>CNET 年度最佳手機榜單整理文熱傳：iPhone 17 仍是大眾首選</h3></div><p>11 款入榜機型含台灣售價與通路行情，年底換機潮讓這篇整理文持續被轉發。</p><div class="meta"><span class="chip src">部落格整理・OP響樂生活</span><span class="chip">原始：2026-12-08 前後</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://www.eprice.com.tw/mobile/talk/102/5826565/1/"><div class="card-top"><span class="num">8</span><h3>「2026 最值得買的手機」討論串：S26 Ultra 跳水價被推爆</h3></div><p>ePrice 討論區長青串，S26 Ultra 通路價現省 9,010 元的資訊讓它在年底清單裡回升。</p><div class="meta"><span class="chip src">ePrice 討論區・台灣</span><span class="chip">持續更新至 12 月</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://lovetoptw.pixnet.net/blog/posts/968341721101213008"><div class="card-top"><span class="num">9</span><h3>2026 手機推薦指南：iPhone 18 Pro 與 Galaxy A07 5G 選購重點</h3></div><p>從旗艦拍照到長續航日常機的選購文，在換機搜尋流量帶動下持續延燒。</p><div class="meta"><span class="chip src">痞客邦・個人部落格</span><span class="chip">原始：2026-12 月初</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://www.techloy.com/brief/samsung-launches-magnetic-p7-wanderer-ssd-for-phones-19mceat/"><div class="card-top"><span class="num">10</span><h3>P7 Wanderer 先行報導彙整：手機直錄 4K 不用再插線</h3></div><p>Android Authority 與 Digital Trends 的第一手報導彙整，磁吸直錄的概念先在創作者圈傳開。</p><div class="meta"><span class="chip src">Techloy Brief 彙整</span><span class="chip">原始：2026-12-09</span><span class="open">開原文 →</span></div></a>
+  </div>
+</section>
+
+<!-- D -->
+<section class="sd" id="sec-d">
+  <div class="sec-head"><span class="sec-badge">D</span><h2>先前持續延燒至今的科技媒體文章</h2><span class="count">10 則・標原始日期</span></div>
+  <p class="sec-desc">時間窗之前發布、到今早仍是話題背景的媒體報導。</p>
+  <div class="grid">
+    <a class="card" target="_blank" rel="noopener" href="https://www.macrumors.com/2026/12/10/apple-both-curved-flat-iphone-pro-models-2027/"><div class="card-top"><span class="num">1</span><h3>蘋果 2027 年可能同時賣曲面與平面兩種 iPhone Pro</h3></div><p>ETNews 指 4 款新機是怕四曲面太貴嚇跑果粉的雙軌策略，6.27／6.86 吋配置相同、只差螢幕。</p><div class="meta"><span class="chip src">MacRumors</span><span class="chip">原始：2026-12-10 19:55</span><span class="chip rumor">傳聞</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://www.gsmarena.com/iphone_20_pro_and_pro_max_each_rumored_to_come_in_two_versions-news-75850.php"><div class="card-top"><span class="num">2</span><h3>iPhone 20 Pro 與 Pro Max 各傳出兩個版本</h3></div><p>命名會不會統一叫「iPhone 20 Pro」仍未明朗，是 20 週年紀念機討論的核心懸念。</p><div class="meta"><span class="chip src">GSMArena</span><span class="chip">原始：2026-12-10</span><span class="chip rumor">傳聞</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/"><div class="card-top"><span class="num">3</span><h3>iPhone Duo 上市不順：維修螢幕缺貨，蘋果內部急處理</h3></div><p>從缺貨到維修零件不足，Duo 的「難買又難修」敘事延燒到本週庫存回升才翻轉。</p><div class="meta"><span class="chip src">TechCrunch</span><span class="chip">原始：2026-12-02</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://flipboard.com/@theverge/google-news-3msrltpvz/2026-was-the-make-or-break-year-for-foldable-phones/a-WIfAvz_KQ4Kq3OyWOfEYWw%3Aa%3A43611565-ab2cb50240%2Ftheverge.com"><div class="card-top"><span class="num">4</span><h3>The Verge 年度回顧：2026 是折疊手機的成敗之年</h3></div><p>iPhone Duo 帶動「護照尺寸」寬折疊成為主流，Google 也要求 App 支援大折疊螢幕。</p><div class="meta"><span class="chip src">The Verge（經 Flipboard）</span><span class="chip">原始：2026-12-07</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://www.sammobile.com/news/samsung-portable-p7-wanderer-ssd-launched-built-in-magnets-phones-lack/"><div class="card-top"><span class="num">5</span><h3>三星 P7 Wanderer 發表：USB4 4,000MB/s 的磁吸行動 SSD</h3></div><p>1TB 荷蘭售價 €304.99，1／2／4TB 三種容量；諷刺點是 Galaxy 手機仍需靠手機殼磁吸。</p><div class="meta"><span class="chip src">SamMobile</span><span class="chip">原始：2026-12-10 13:21</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://www.macrumors.com/2026/12/10/ios-27-runs-on-android-open-source/"><div class="card-top"><span class="num">6</span><h3>iOS 27 在 Android 手機上跑起來了：iDroid 專案解析</h3></div><p>內建 App 可開、App Store 的 App 不行——MacRumors 的解析文是今晚 iDroid 討論的背景文。</p><div class="meta"><span class="chip src">MacRumors</span><span class="chip">原始：2026-12-10 20:22</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://www.dealntech.com/galaxy-s27-is-coming-buy-the-s26-or-wait/"><div class="card-top"><span class="num">7</span><h3>RAMageddon 分析：記憶體採購價暴漲，Galaxy S27 可能再漲 75–100 美元</h3></div><p>AI 資料中心吃掉約半數 DRAM／NAND 產能，是今年所有旗艦漲價報導的共同背景。</p><div class="meta"><span class="chip src">Dealntech</span><span class="chip">原始：2026-12-08</span><span class="chip rumor">分析／傳聞</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://www.gadgets365.in/article/pixel-11-pro-fold-vs-galaxy-z-fold8-ultra-comparison"><div class="card-top"><span class="num">8</span><h3>Pixel 11 Pro Fold 對決 Galaxy Z Fold 8 Ultra：大折疊怎麼選</h3></div><p>$1,899 對 $2,099.99：三星硬體較強，Google 在防塵、磁吸與軟體體驗佔優。</p><div class="meta"><span class="chip src">Gadgets 365</span><span class="chip">原始：2026-12-06</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://9to5google.com/2026/12/08/"><div class="card-top"><span class="num">9</span><h3>9to5Google 優惠彙整：Pixel 11 最高折 400 美元、Z Fold 8 最高折 612 美元</h3></div><p>年底檔期的 Android 折扣總覽，Pixel 11 Pro XL 還出現歷史低價。</p><div class="meta"><span class="chip src">9to5Google</span><span class="chip">原始：2026-12-08</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://www.notebookcheck.net/Samsung-s-magnetic-SSD-P7-Wanderer-reaches-4-000-MB-s-over-USB-4.1472016.0.html"><div class="card-top"><span class="num">10</span><h3>Notebookcheck：P7 Wanderer 實際是 12/8 就發表了</h3></div><p>德國新聞稿 12/8 先行，這篇的時間線整理釐清了它不是 12/10 晚間的新發表。</p><div class="meta"><span class="chip src">Notebookcheck</span><span class="chip">原始：2026-12-08</span><span class="open">開原文 →</span></div></a>
+  </div>
+</section>
+
+<!-- E -->
+<section class="se" id="sec-e">
+  <div class="sec-head"><span class="sec-badge">E</span><h2>大廠當晚發布</h2><span class="count">16 家・獨立區塊</span></div>
+  <p class="sec-desc">追蹤名單共 16 家，本次新增 vivo、iQOO、OPPO。12/10 晚間至 12/11 早上，各大廠有沒有新發布。有就列重點，沒有就照實寫，不硬湊。</p>
+  <div class="brand-grid">
+    <div class="brand yes"><h3>小米 Xiaomi <span class="status">有發布</span></h3><p><b>12/10 19:00 北京發表會：</b>Xiaomi 18 標準版 ¥5,499 起（國補 ¥4,999 起）、驍龍 8 Elite Gen 6、徠卡雙 2 億、7,250mAh；Watch 6 ¥2,499 起、AI Glasses Pro ¥2,799、手環 11 原神魈版 ¥499 同場登場。</p><a class="btn" target="_blank" rel="noopener" href="https://www.ithome.com/1/040/111.htm">看發表報導 →</a></div>
+    <div class="brand yes"><h3>華為 Huawei <span class="status">有發布</span></h3><p><b>12/10 伊斯坦堡全球發表會：</b>一次 8 款——Pura X Max 闊折疊全球首發、WATCH Air（6.9mm 最薄）、MatePad Air Z、FreeBuds 7、FreeClip 2、WATCH Ultimate 2、WiFi Mesh X2 Pro。</p><a class="btn" target="_blank" rel="noopener" href="https://www.prnewswire.com/news-releases/widen-the-wow-huawei-unveils-new-products-at-global-launch-event-taking-smart-experiences-to-new-heights-302963726.html">看官方發布稿 →</a></div>
+    <div class="brand no"><h3>Apple <span class="status no">當晚無新品</span></h3><p>沒有新硬體。只有 iPhone Duo 新廣告上線與庫存回升（美國訂單 12/22 到貨），屬行銷與供貨消息。</p><a class="btn" target="_blank" rel="noopener" href="https://www.macrumors.com/2026/12/10/apple-iphone-duo-ad/">看 Duo 廣告報導 →</a></div>
+    <div class="brand no"><h3>Samsung <span class="status no">當晚無新品</span></h3><p>P7 Wanderer 磁吸 SSD 是 12/8 發表、12/10 被大量報導，不是當晚新發表。當晚無其他新品。</p><a class="btn" target="_blank" rel="noopener" href="https://www.sammobile.com/news/samsung-portable-p7-wanderer-ssd-launched-built-in-magnets-phones-lack/">看 P7 報導 →</a></div>
+    <div class="brand rumor-b"><h3>NVIDIA <span class="status rumor">僅傳聞</span></h3><p>官方當晚無發布。僅有 RTX 3070 Ti 復產的供應鏈傳聞（僅限中國），未經證實。</p><a class="btn" target="_blank" rel="noopener" href="https://www.guru3d.com/story/nvidia-geforce-rtx-3070-ti-reportedly-returning-to-production/">看傳聞報導 →</a></div>
+    <div class="brand no"><h3>Google <span class="status no">當晚無發布</span></h3><p>時間窗內未查到新品或新功能發布，近期消息停留在 12/8 的 Pixel 優惠彙整。</p></div>
+    <div class="brand no"><h3>Sony <span class="status no">當晚無發布</span></h3><p>時間窗內未查到新品發布。當晚能見度最高的是蝦皮雙 12 的 PS5 限時價（見 F 區）。</p></div>
+    <div class="brand no"><h3>ASUS 華碩 <span class="status no">當晚無發布</span></h3><p>時間窗內未查到新品發布。</p></div>
+    <div class="brand no"><h3>Microsoft <span class="status no">當晚無發布</span></h3><p>時間窗內未查到 3C 硬體新品發布。</p></div>
+    <div class="brand no"><h3>AMD <span class="status no">當晚無發布</span></h3><p>時間窗內未查到新品發布，3C 熱門話題裡也未出現相關討論。</p></div>
+    <div class="brand no"><h3>Intel <span class="status no">當晚無發布</span></h3><p>時間窗內未查到新品發布。</p></div>
+    <div class="brand no"><h3>Qualcomm 高通 <span class="status no">當晚無獨立發布</span></h3><p>自家無發布，但當晚主角小米 18 用的正是其驍龍 8 Elite Gen 6，Watch 6 與 AI 眼鏡也用高通平台。</p></div>
+    <div class="brand no"><h3>MediaTek 聯發科 <span class="status no">當晚無發布</span></h3><p>時間窗內未查到新品發布。</p></div>
+    <div class="brand no"><h3>vivo <span class="status no">當晚無發布</span></h3><p>時間窗內未查到新品發布，今晚的 3C 熱門話題裡也未出現 vivo 新機相關討論。</p></div>
+    <div class="brand no"><h3>iQOO <span class="status no">當晚無發布</span></h3><p>時間窗內未查到新品發布。iQOO 已獨立列入追蹤名單，與 vivo 分開計算。</p></div>
+    <div class="brand no"><h3>OPPO <span class="status no">當晚無發布</span></h3><p>時間窗內未查到新品發布，今晚的 3C 熱門話題裡也未出現 OPPO 新機相關討論。</p></div>
+  </div>
+</section>
+
+<!-- F -->
+<section class="sf" id="sec-f">
+  <div class="sec-head"><span class="sec-badge">F</span><h2>降價／優惠小區</h2><span class="count">8 則・雙 12 檔期</span></div>
+  <p class="sec-desc">不混進正文，獨立一區。價格與限量條件以各平台頁面為準，部分是 12/11 晚間至 12/12 的限時搶購時段。</p>
+  <div class="grid">
+    <a class="card" target="_blank" rel="noopener" href="https://shopee.tw/m/12-12?feePlid=QIF3TGQFM700G141OK2F218Q35K"><div class="card-top"><span class="num">1</span><h3>蝦皮 12.12 主會場：全站 1.2 折券、13 個限時搶購時段</h3></div><p>1.2 折券滿 NT$1,000 最高折 NT$880，刷卡最高 28% 蝦幣回饋，12/11 20:00 開跑。</p><div class="meta"><span class="chip src">蝦皮購物</span><span class="chip">12/11 20:00 起</span><span class="open">去會場 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://udn.com/news/story/124378/9928074"><div class="card-top"><span class="num">2</span><h3>蝦皮限時價：PS5 Slim NT$9,999、iPhone 18 Pro NT$31,212</h3></div><p>PS5 在 12/12 00:00、iPhone 18 Pro 256GB 在 12/12 15:00，各限量開搶，手慢無。</p><div class="meta"><span class="chip src">聯合新聞網整理</span><span class="chip">限量・限時段</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://www.moneyweekly.com.tw/ArticleData/Info/Article/268580"><div class="card-top"><span class="num">3</span><h3>Switch 2 主機 NT$1,212 限量搶（12/12 16:00）</h3></div><p>理財周刊整理蝦皮雙 12 全時段清單，Switch 2 與 PS5 是這波最誇張的兩個價格。</p><div class="meta"><span class="chip src">理財周刊整理</span><span class="chip">限量 3 台</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://supertaste.tvbs.com.tw/hot/362860"><div class="card-top"><span class="num">4</span><h3>四大電商雙 12 總整理：蝦皮、PChome、momo、樂天一次看</h3></div><p>含 Panasonic 吹風機 NT$1,212（原價 6,290，12/11 23:00）、PChome 神券、momo 回饋規則。</p><div class="meta"><span class="chip src">食尚玩家・TVBS</span><span class="chip">12/11 更新</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://www.chinatimes.com/newspapers/20261206000527-260113"><div class="card-top"><span class="num">5</span><h3>PChome 1212 神券：滿 NT$8,000 現折 NT$1,212</h3></div><p>12/10–12/12 預領，每天 12:12 開放使用；另有 12% P 幣回饋。iPhone 18 Pro 特價 NT$43,900。</p><div class="meta"><span class="chip src">PChome 24h（經中國時報整理）</span><span class="chip">至 12/14</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://vocus.cc/article/6b18abf6fd897800014d025f"><div class="card-top"><span class="num">6</span><h3>蝦皮雙 12 懶人包：1.2 折券 10 個時段、商城 9.2 折最高折 4,000</h3></div><p>把領券時段與疊加順序整理成一頁，搶限量品前先看這篇排好鬧鐘。</p><div class="meta"><span class="chip src">方格子懶人包</span><span class="chip">12/09–12/14</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://bjcashflow.com/coupang-best-3c/"><div class="card-top"><span class="num">7</span><h3>酷澎 3C 熱銷 Top 30：AirPods Pro 3 NT$6,350 近期最低</h3></div><p>今早 09:20 更新的熱銷榜：iPhone 18 Pro NT$42,900、AirPods 5 NT$3,999 同列近期最低。</p><div class="meta"><span class="chip src">酷澎熱銷追蹤</span><span class="chip">12/11 09:20 更新</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://www.jyes.com.tw/product.php?act=search&keywords&order&selects%5B5%5D&selects%5B3%5D=10&sort"><div class="card-top"><span class="num">8</span><h3>傑昇通信空機破盤價：iPhone 18 Pro 256GB NT$41,890</h3></div><p>12/10 更新的門市現貨價表，比建議售價 44,900 便宜 3,010 元；Pro Max 256GB 為 46,390 元。</p><div class="meta"><span class="chip src">傑昇通信</span><span class="chip">12/10 更新</span><span class="open">開原文 →</span></div></a>
+  </div>
+</section>
+
+<footer>
+  <p>3C 每日熱門回報・2026-12-11｜時間窗：2026-12-10 22:00 – 2026-12-11 09:00（台北時間）。社群來源包含 FB、IG、Threads 與微博。A–D 各 10 則，E 為 16 家大廠（含 vivo、iQOO、OPPO）當晚發布獨立區塊，F 為降價／優惠小區。傳聞均已標示；「當晚無發布」為本次搜尋未查到，不代表絕對沒有。所有價格以原文與平台頁面為準。</p>
+</footer>
+</div>
+<script>
+(function(){
+  var q=document.getElementById('q'), empty=document.getElementById('empty');
+  var cards=[].slice.call(document.querySelectorAll('.card'));
+  q.addEventListener('input',function(){
+    var v=q.value.trim().toLowerCase(), n=0;
+    cards.forEach(function(c){
+      var hit=!v||c.textContent.toLowerCase().indexOf(v)>-1;
+      c.classList.toggle('hidden-card',!hit); if(hit)n++;
+    });
+    document.querySelectorAll('section').forEach(function(s){
+      var vis=s.querySelectorAll('.card:not(.hidden-card)').length;
+      s.style.display=(v&&vis===0)?'none':'';
+    });
+    empty.style.display=(v&&n===0)?'block':'none';
+  });
+})();
+</script>
+</body>
+</html>
