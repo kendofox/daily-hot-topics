@@ -2,6 +2,7 @@
 <html lang="zh-Hant">
 <head>
 <meta charset="utf-8">
+<script>try{var t=localStorage.getItem("daily-hot-theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>每日熱門回報</title>
 <style>
@@ -25,6 +26,9 @@ details details{margin-left:18px}
 a{color:#2563eb}
 @media(max-width:560px){.cards{grid-template-columns:1fr}}
 </style>
+<!-- 日夜模式切換 -->
+<link rel="stylesheet" href="theme.css">
+<script src="theme.js" defer></script>
 </head>
 <body>
 <div class="wrap">
