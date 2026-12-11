@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>網路每日熱門回報 2026-12-11</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f6f7f9; --surface:#ffffff; --surface2:#eef0f3; --ink:#171a1f; --muted:#5c6572; --line:#dde1e7;
+  --a:#0e7c6b; --b:#2563eb; --c:#7c3aed; --d:#b45309; --e:#111827; --f:#db2777;
+  --a-bg:#e6f4f1; --b-bg:#e8effe; --c-bg:#f0eafd; --d-bg:#fdf0dd; --f-bg:#fde8f1;
+  --warn-bg:#fff3cd; --warn-ink:#7a5b00; --shadow:0 1px 2px rgba(16,24,40,.06),0 8px 24px rgba(16,24,40,.06);
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#0f1115; --surface:#171a20; --surface2:#1f232c; --ink:#eceef2; --muted:#9aa3b2; --line:#2a2f3a;
+  --a-bg:#0d2b26; --b-bg:#16294f; --c-bg:#2a1c4d; --d-bg:#3a2708; --f-bg:#3d1226; --e:#e5e7eb;
+  --warn-bg:#3a2f08; --warn-ink:#f5d67a; --shadow:0 1px 2px rgba(0,0,0,.4),0 8px 24px rgba(0,0,0,.35);}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans TC",system-ui,-apple-system,"PingFang TC","Microsoft JhengHei",sans-serif;line-height:1.65;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px 56px}
+header{padding:28px 0 8px}
+.date-line{font-size:13px;letter-spacing:.08em;color:var(--muted);font-weight:700}
+h1{font-family:"Noto Serif TC",serif;font-size:clamp(28px,6vw,44px);line-height:1.2;margin:6px 0 10px;font-weight:900}
+.lede{font-size:16px;color:var(--muted);max-width:720px;margin:0}
+.lede strong{color:var(--ink)}
+.stats{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 4px}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:13px;font-weight:700}
+.stat b{font-size:15px}
+.note{background:var(--warn-bg);color:var(--warn-ink);border-radius:12px;padding:12px 16px;font-size:13.5px;margin:16px 0 0}
+.note b{font-weight:900}
+.toolbar{position:sticky;top:0;z-index:20;background:var(--bg);padding:14px 0 10px}
+.search{display:flex;gap:8px}
+.search input{flex:1;min-height:48px;border:1px solid var(--line);border-radius:12px;background:var(--surface);color:var(--ink);padding:0 16px;font-size:16px;font-family:inherit}
+.search input:focus{outline:2px solid var(--b);outline-offset:1px}
+.nav{display:flex;gap:8px;flex-wrap:wrap;padding:10px 0 2px}
+.nav::-webkit-scrollbar{display:none}
+.nav a{flex:0 0 auto;text-decoration:none;font-weight:700;font-size:14px;padding:9px 16px;border-radius:999px;background:var(--surface);border:1px solid var(--line);min-height:40px;display:flex;align-items:center}
+.nav a.na{color:var(--a)} .nav a.nb{color:var(--b)} .nav a.nc{color:var(--c)} .nav a.nd{color:var(--d)} .nav a.nf{color:var(--f)}
+.nav-site{border-bottom:1px solid var(--line);padding-bottom:10px;margin-bottom:2px}
+.nav a.current{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+section{margin-top:36px;scroll-margin-top:130px}
+.sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.sec-badge{font-weight:900;font-size:22px;width:44px;height:44px;border-radius:12px;display:inline-flex;align-items:center;justify-content:center;color:#fff;flex:0 0 auto}
+.sa .sec-badge{background:var(--a)} .sb .sec-badge{background:var(--b)} .sc .sec-badge{background:var(--c)} .sd .sec-badge{background:var(--d)} .se .sec-badge{background:#374151} .sf .sec-badge{background:var(--f)} .st .sec-badge{background:#0f766e}
+.sec-head h2{font-size:clamp(20px,4.5vw,26px);margin:0;font-weight:900}
+.sec-head .count{color:var(--muted);font-size:13px;font-weight:700}
+.sec-desc{color:var(--muted);font-size:14px;margin:0 0 16px}
+.grid{display:grid;grid-template-columns:1fr;gap:12px}
+@media(min-width:700px){.grid{grid-template-columns:1fr 1fr}}
+.card{display:block;text-decoration:none;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px 18px;box-shadow:var(--shadow);transition:transform .15s ease,border-color .15s ease;min-height:44px}
+.card:hover{transform:translateY(-2px)}
+.card:active{transform:translateY(0)}
+.sa .card:hover{border-color:var(--a)} .sb .card:hover{border-color:var(--b)} .sc .card:hover{border-color:var(--c)} .sd .card:hover{border-color:var(--d)} .sf .card:hover{border-color:var(--f)} .st .card:hover{border-color:#0f766e}
+.card-top{display:flex;gap:10px;align-items:flex-start}
+.num{font-weight:900;font-size:13px;color:#fff;border-radius:8px;padding:2px 8px;flex:0 0 auto;margin-top:3px}
+.sa .num{background:var(--a)} .sb .num{background:var(--b)} .sc .num{background:var(--c)} .sd .num{background:var(--d)} .sf .num{background:var(--f)} .st .num{background:#0f766e}
+.card h3{font-size:16.5px;line-height:1.45;margin:0;font-weight:700}
+.card p{font-size:14px;color:var(--muted);margin:8px 0 0}
+.meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px;align-items:center}
+.chip{font-size:12px;font-weight:700;background:var(--surface2);border-radius:999px;padding:3px 10px;color:var(--muted)}
+.chip.src{color:var(--ink)}
+.chip.rumor{background:var(--warn-bg);color:var(--warn-ink)}
+.open{margin-left:auto;font-size:13px;font-weight:900}
+.sa .open{color:var(--a)} .sb .open{color:var(--b)} .sc .open{color:var(--c)} .sd .open{color:var(--d)} .sf .open{color:var(--f)} .st .open{color:#0f766e}
+/* E section */
+.brand-grid{display:grid;grid-template-columns:1fr;gap:12px}
+@media(min-width:700px){.brand-grid{grid-template-columns:1fr 1fr}}
+@media(min-width:980px){.brand-grid{grid-template-columns:1fr 1fr 1fr}}
+.brand{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px 18px;box-shadow:var(--shadow)}
+.brand.yes{border-top:5px solid #16a34a}
+.brand.no{opacity:.92}
+.brand.rumor-b{border-top:5px solid #d97706}
+.brand h3{margin:0;font-size:17px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.status{font-size:12px;font-weight:900;border-radius:999px;padding:3px 10px;color:#fff;background:#16a34a}
+.status.no{background:#6b7280}
+.status.rumor{background:#d97706}
+.brand p{font-size:14px;color:var(--muted);margin:8px 0 0}
+.brand .btn{display:flex;align-items:center;justify-content:center;min-height:48px;margin-top:14px;border-radius:12px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:900;font-size:15px;padding:10px}
+@media (prefers-color-scheme: dark){.brand .btn{background:#eceef2;color:#111}}
+.brand ul{margin:10px 0 0;padding-left:18px;font-size:14px;color:var(--muted)}
+.brand ul li{margin-bottom:8px}
+.brand ul li a{font-weight:700}
+.empty{display:none;text-align:center;color:var(--muted);padding:28px 0;font-weight:700}
+footer{margin-top:44px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:13px}
+.hidden-card{display:none!important}
+@media (prefers-reduced-motion: reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="date-line">2026 年 12 月 11 日（五）・時間窗：12/10 22:00 – 12/11 09:00 台北時間</div>
+  <h1>網路每日熱門回報</h1>
+  <p class="lede">今天最重要的一件事：<strong>「幫前任查教召」在 Threads 歪樓成大型許願池，國防部急澄清。</strong>2027 年度教召查詢 12/8 開放後，女網友憑記憶輸入前男友身分證字號，查到對方明年要接受 14 天教召；另一名男網友第一次登入就顯示「30 分鐘內錯誤輸入已達 10 次、鎖定 30 分鐘」，被笑稱是前女友先幫他查過。國防部澄清：查詢次數不會影響中籤機率，查詢系統也無報名功能；身分證字號受個資法保護，勿擅用他人資料。</p>
+  <div class="stats">
+    <span class="stat">A 社群 <b>10</b></span><span class="stat">B 媒體 <b>10</b></span><span class="stat">C 延燒社群 <b>10</b></span><span class="stat">D 延燒媒體 <b>10</b></span><span class="stat">E 平台 <b>10 個</b></span><span class="stat">F 迷因 <b>10</b></span><span class="stat">追蹤 <b>7</b></span>
+  </div>
+  <div class="note"><b>前三必看：</b>① <b>幫前任查教召</b>——見最重要的一件事，Threads 歪樓成許願池，國防部急澄清。② <b>Nicky Hilton「龍蝦沙拉」風波</b>：本人 12/10 在 IG 限動道歉，The Ivy 親自下場玩梗；X @SouthDallasFood 12/8 貼文逾 600 萬瀏覽、26,000 讚。③ <b>Threads 中風病友復健影片</b>：腦出血半年後重新學會走路，約 8.8 萬讚、逾 2,000 則留言。</div>
+</header>
+
+<div class="toolbar">
+  <div class="search"><input id="q" type="search" placeholder="搜尋：教召、龍蝦沙拉、湯圓、迷因…" aria-label="搜尋本頁"></div>
+  <nav class="nav nav-site" aria-label="網站導覽">
+    <a href="https://kendofox.github.io/daily-hot-topics/">← 首頁</a><a href="ai.html">AI</a><a href="3c.html">3C</a><a href="crypto.html">加密貨幣</a><a href="gaming.html">遊戲</a><a href="internet.html" class="current">網路</a>
+  </nav>
+  <nav class="nav nav-sections" aria-label="分區">
+    <a class="na" href="#sec-a">A 當日社群</a><a class="nb" href="#sec-b">B 當日媒體</a><a class="nc" href="#sec-c">C 延燒社群</a><a class="nd" href="#sec-d">D 延燒媒體</a><a href="#sec-e">E 各平台熱門</a><a class="nf" href="#sec-f">F 迷因／爆紅影片</a><a href="#sec-track">追蹤更新</a>
+  </nav>
+</div>
+<p class="empty" id="empty">找不到符合的卡片，換個關鍵字試試。</p>
+
+<!-- A -->
+<section class="sa" id="sec-a">
+  <div class="sec-head"><span class="sec-badge">A</span><h2>當日社群熱門貼文</h2><span class="count">10 則・網路生活為主、不含政治</span></div>
+  <p class="sec-desc">來源平台：Threads、FB、IG、X、微博、Reddit、PTT、Dcard。一般用戶討論為主，官方可以，媒體官方與廣告不列入。原生貼文直接連結查不到時，改用報導代替並註明「經報導」。</p>
+  <div class="grid">
+    <a class="card" target="_blank" rel="noopener" href="https://www.threads.com/@neogood2003/post/DgwXHqEDiii"><div class="card-top"><span class="num">1</span><h3>中風病友復健半年，終於能重新走路</h3></div><p>Threads，劉翰謙 @neogood2003，一般用戶。「半年了，我終於可以走路了」——腦血管瘤破裂致腦出血／中風，復健半年後放手獨立行走的影片，留言區大量中風病友、長照工作者分享經驗打氣。</p><div class="meta"><span class="chip src">Threads・一般用戶</span><span class="chip">2026-12-10</span><span class="chip">熱度：92K 讚、2.2K 留言</span><span class="chip">一手</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://www.threads.com/@zmxn1019cbv/post/Dgw3so0FmlA"><div class="card-top"><span class="num">2</span><h3>客家鹹湯圓：紅白小湯圓竟然是煮鹹的？！</h3></div><p>Threads，萱 @zmxn1019cbv，一般用戶。嫁到苗栗客家庄後才發現紅白小湯圓加香菇、茼蒿煮鹹湯，掀起甜／鹹、客家／閩南家庭習慣論戰，留言多稱「鹹的要加茼蒿」。</p><div class="meta"><span class="chip src">Threads・一般用戶</span><span class="chip">2026-12-10</span><span class="chip">熱度：11K 讚、2.6K 留言</span><span class="chip">一手</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://udn.com/news/story/120912/9932603"><div class="card-top"><span class="num">3</span><h3>幫前男友查教召「復仇」：一查真的中 14 天</h3></div><p>Threads，女網友原貼。2027 年教召 12/8 開放查詢，女網友憑記憶輸入前男友身分證字號，查到對方明年須接受 14 天教召；留言串擴及老公、老闆。國防部已澄清查詢≠報名、不影響中籤機率。原貼直接連結查不到。</p><div class="meta"><span class="chip src">Threads・一般用戶（經聯合新聞網報導）</span><span class="chip">報導 2026-12-10 18:32・熱度在窗內</span><span class="chip">熱度：逾 1 萬讚</span><span class="chip">二手・經報導</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://www.setn.com/ampnews/1952944"><div class="card-top"><span class="num">4</span><h3>男網友才按 1 次查教召，系統卻顯示「已達 10 次上限」</h3></div><p>Threads，男網友原貼。第一次登入查詢就跳「30 分鐘內錯誤輸入已達 10 次，請稍後再試」，懷疑是前女友搶先幫他查過；網友笑虧「前任怨念太深」。原貼直接連結查不到。</p><div class="meta"><span class="chip src">Threads・一般用戶（經三立新聞報導）</span><span class="chip">報導 2026-12-10 22:46（窗內）</span><span class="chip">熱度：逾 6 萬讚</span><span class="chip">二手・經報導</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://udn.com/news/story/120912/9933581"><div class="card-top"><span class="num">5</span><h3>外國網友拍台北車站排隊：沒人引導也自動排成人龍</h3></div><p>Threads，外國網友原貼（兩段影片）。台北車站公車候車區民眾無人引導、沿階梯自動排隊，還留通道給路人，原 PO 驚嘆「沒有人告訴我，台灣人這麼禮貌」；台灣網友回「刻在 DNA 裡」「30 年前就這樣」。原貼直接連結查不到。</p><div class="meta"><span class="chip src">Threads・一般用戶（經聯合新聞網報導）</span><span class="chip">原貼 2026-12-10</span><span class="chip">熱度：逾 1.3 萬讚</span><span class="chip">二手・經報導</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://www.facebook.com/reel/1182572927441174/"><div class="card-top"><span class="num">6</span><h3>Bethenny Frankel 談「龍蝦沙拉」：曾是 Hilton 家保母</h3></div><p>Facebook Reel，Bethenny Frankel，名人。針對 Nicky Hilton「保母點龍蝦沙拉讓她尷尬」事件發聲，稱自己曾為多位富人工作、從未被請吃龍蝦沙拉；她早年確曾任 Paris、Nicky Hilton 的保母，具話題反差。</p><div class="meta"><span class="chip src">Facebook・名人</span><span class="chip">2026-12-10 22:15 台灣時間（窗內）</span><span class="chip">熱度：1.1K 讚、190 留言</span><span class="chip">一手</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://www.threads.com/share/F-uIUrXZn"><div class="card-top"><span class="num">7</span><h3>Gabourey Sidibe 回應龍蝦沙拉：「保母要魚子醬我也買」</h3></div><p>Threads，Gabourey Sidibe，名人。「If my nanny wanted me to bring her cavier from the pizza shop, I simply would. That lady earns it.」被視為挺保母一方，Reddit 亦熱議。此為 Threads 分享連結，非標準 post 連結。</p><div class="meta"><span class="chip src">Threads・名人</span><span class="chip">2026-12-10</span><span class="chip">熱度：逾 24K 讚、逾 300 留言、175 轉發</span><span class="chip">一手／數字為二手報導</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://legacy.asiaone.com/asia/woman-breaks-leg-pickleball-injury-vietnam"><div class="card-top"><span class="num">8</span><h3>越南女子打匹克球斷腿，影片瘋傳</h3></div><p>Threads（原影片＋術後照片貼），一般用戶。越南海防一名女子打匹克球回球時失衡摔倒，左腿明顯骨折；網友討論運動前熱身的重要性。原貼直接連結查不到。</p><div class="meta"><span class="chip src">Threads・一般用戶（經 AsiaOne 報導）</span><span class="chip">事發 2026-12-09・熱度在窗內</span><span class="chip">熱度：影片逾 258,000 次瀏覽</span><span class="chip">二手・經報導</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://www.instagram.com/reel/DgyOy7Gl5TA/"><div class="card-top"><span class="num">9</span><h3>Justin Bieber 聖誕派對警察上門，他繼續唱到凌晨 1 點</h3></div><p>Instagram Reel，POPline @portalpopline，媒體帳號轉述。12/8 洛杉磯聖誕派對，鄰居噪音投訴、LAPD 約 12:40 到場只要求降低音量，Bieber 繼續唱自己的歌＋聖誕歌約 20 分鐘至凌晨 1 點，無人被捕、派對未被叫停。</p><div class="meta"><span class="chip src">Instagram・媒體帳號轉述</span><span class="chip">2026-12-10・事件為 2026-12-08</span><span class="chip">熱度：11K 讚、71 留言</span><span class="chip">一手／細節為二手</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://bdbagency.com/en/blog/reactive-marketing-huevo-san-juan-trend/"><div class="card-top"><span class="num">10</span><h3>品牌自嘲／借勢：墨西哥 Huevo San Juan 把紙箱行李變行李箱</h3></div><p>X，原影片作者 @DifCorrupcion（2026-12-6 發布），品牌借勢案例。Farmacias Guadalajara 員工因拿走丟棄的 Ferrero Rocher 紙板展示架被開除引議；蛋品品牌 Huevo San Juan 順勢拍片，在墨西哥城北巴士總站讓旅客用該品牌紙蛋箱換真行李箱，文案「WHILE SOME GET MAD, OTHERS GET IT」。X 原貼直接連結查不到。</p><div class="meta"><span class="chip src">X（經 BDB Agency 報導）</span><span class="chip">原影片 2026-12-06・數據統計至 2026-12-10</span><span class="chip">熱度：424,577 次瀏覽、12,628 讚</span><span class="chip">二手・經報導</span><span class="open">開原文 →</span></div></a>
+  </div>
+</section>
+
+<!-- B -->
+<section class="sb" id="sec-b">
+  <div class="sec-head"><span class="sec-badge">B</span><h2>當日全球網路／娛樂媒體熱門文章</h2><span class="count">10 則・全球＋台灣媒體</span></div>
+  <p class="sec-desc">全球網路文化、娛樂媒體，加上台灣媒體；海外發的、與台灣相關的優先收。</p>
+  <div class="grid">
+    <a class="card" target="_blank" rel="noopener" href="https://dailyview.tw/popular/detail/34290"><div class="card-top"><span class="num">1</span><h3>《網路溫度計》社群炸鍋 TOP 3（台灣）</h3></div><p>KEYPO 統計 12/10 09:00–12/11 09:00，TOP 2 客家鹹湯圓（聲量 205 筆）、TOP 3 中風復健重新走路；TOP 1 為張忠謀談缺電（聲量 15,423 筆），依本次不收政治原則，TOP 1 僅註明、不採用。</p><div class="meta"><span class="chip src">網路溫度計／KEYPO</span><span class="chip">2026-12-11（分析區間至 09:00）</span><span class="chip">熱度：未公開</span><span class="chip">二手彙整</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://trendrundown.com/x/new-memes-this-week"><div class="card-top"><span class="num">2</span><h3>TrendRundown：本週最新 8 個迷因（12/4–10）</h3></div><p>pord（第三種溫度）、huss huss huss（Roblox 獨自苦練）、「I want a burger, hee-hee」、假 Talking John Dog 病毒截圖、龍蝦沙拉、巨型流行歌手 what-if 影片、「He looks like a thumb」髮型音檔、IG 留言只回「Washington」。</p><div class="meta"><span class="chip src">TrendRundown</span><span class="chip">2026-12-11 06:50 台灣時間（窗內）</span><span class="chip">熱度：未公開</span><span class="chip">一手</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://theshaderoom.com/listicle/lobster-salad-viral-nicky-hilton-rothschild-recalls-nanny-old-story/"><div class="card-top"><span class="num">3</span><h3>The ShadeRoom：Nicky Hilton「龍蝦沙拉」事件全網開嘲</h3></div><p>Nicky Hilton 在 11/30 上線的《The Bossticks》播客講保母在 The Ivy 點龍蝦沙拉讓她尷尬，網友一面倒挺保母、嘲富人脫節；她事後再發聲稱談的是禮貌、與負不負擔得起無關。</p><div class="meta"><span class="chip src">The ShadeRoom</span><span class="chip">2026-12-10 13:17 台灣時間・討論熱度在窗內</span><span class="chip">熱度：未公開</span><span class="chip">二手</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://www.buzzfeed.com/leylamohammed/gabourey-sidibe-reacts-nicky-hilton-lobster-drama"><div class="card-top"><span class="num">4</span><h3>BuzzFeed：Gabourey Sidibe 回應龍蝦沙拉，全網鼓掌</h3></div><p>同 A7，Sidibe 在 Threads 挺保母，Reddit 討論貼逾 7,000 upvotes，網友稱她「Team Nicky's Nanny」。</p><div class="meta"><span class="chip src">BuzzFeed</span><span class="chip">2026-12-10 UTC</span><span class="chip">熱度：未公開</span><span class="chip">二手</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://gulfnews.com/world/asia/india/chennai-vandalur-tiger-escape-sparks-viral-ai-memes-from-auto-rides-to-dental-visits-1.500778569"><div class="card-top"><span class="num">5</span><h3>Gulf News：清奈逃跑老虎 T37 變 AI 迷因主角</h3></div><p>12 歲老虎 T37 12/5 自 Vandalur 動物園逃脫，網友用 AI 影片想像牠搭嘟嘟車殺價（開價 800 盧比）、看牙醫、抗議路坑，化身「Tiger Kumar」；當地商家也借勢拍廣告 Reel；警方幽默貼文後因時機不當撤下。</p><div class="meta"><span class="chip src">Gulf News</span><span class="chip">2026-12-10 15:33</span><span class="chip">熱度：未公開</span><span class="chip">二手</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://www.thenewsminute.com/tamil-nadu/the-missing-tiger-and-its-viral-adventures-memes-take-over-the-internet-4"><div class="card-top"><span class="num">6</span><h3>The News Minute：失蹤老虎的病毒式冒險，迷因接管網路</h3></div><p>同 B5，另收錄 X 帳號 @tigerincrisis_ 以老虎口吻發文，如 12/10 貼文「Good morning everyone except Kumki elephants」（暗諷追捕牠的大象），以及泰米爾電影《Singam》《Leo》迷因再利用。</p><div class="meta"><span class="chip src">The News Minute</span><span class="chip">2026-12-11 上午約 08:xx 台灣時間（窗內）</span><span class="chip">熱度：未公開</span><span class="chip">二手</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://www.searchenginejournal.com/google-year-in-search-2026/600929/"><div class="card-top"><span class="num">7</span><h3>Search Engine Journal：Google Year in Search 2026</h3></div><p>Google 12/9 公布年度搜尋榜；美國總榜第 1 世界盃、第 2 Dolly Parton；全球新聞榜第 1「Gold rate today」；另有長查詢增加 3 倍、「my usual」類查詢增逾 5 倍等數據。本則只取總榜／娛樂／網路趨勢，Games 子榜未用。</p><div class="meta"><span class="chip src">Search Engine Journal</span><span class="chip">2026-12-10 21:00 台灣時間（窗前 1 小時，熱度在窗內）</span><span class="chip">熱度：未公開</span><span class="chip">二手</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://www.thewrap.com/creative-content/movies/robert-pattinson-bond-casting-secret-timeline/"><div class="card-top"><span class="num">8</span><h3>TheWrap：Robert Pattinson 談 Bond 選角保密僅 20 分鐘</h3></div><p>Pattinson 在倫敦《Dune: Part Three》首映（12/9）紅毯上說，得知接演 007 後約 20 分鐘就公開，開車經過 Piccadilly Circus 看到看板才覺得成真；並自嘲回應「偷走年輕演員工作」迷因：「我也沒拿多少工作，只是些小角色、幾塊碎屑……不然要我說不嗎？」</p><div class="meta"><span class="chip src">TheWrap</span><span class="chip">2026-12-11 01:06 台灣時間（窗內）</span><span class="chip">熱度：未公開</span><span class="chip">二手</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://www.setn.com/ampnews/1952944"><div class="card-top"><span class="num">9</span><h3>三立新聞：教召查詢變大型許願池，國防部急澄清</h3></div><p>同 A3／A4，2027 教召 12/8 開放查詢後 Threads 掀「幫前任、老公、主管查教召」風潮，男網友首次登入即被鎖 30 分鐘，貼文逾 6 萬讚；國防部澄清查詢無報名功能、不影響中籤，並提醒勿擅用他人身分證字號。</p><div class="meta"><span class="chip src">三立新聞</span><span class="chip">2026-12-10 22:46 台灣時間（窗內）</span><span class="chip">熱度：未公開</span><span class="chip">二手</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://legacy.asiaone.com/asia/woman-breaks-leg-pickleball-injury-vietnam"><div class="card-top"><span class="num">10</span><h3>AsiaOne：越南女子打匹克球斷腿，影片瘋傳</h3></div><p>同 A8，事發 12/9 海防，Threads 影片逾 258,000 次瀏覽、術後照片貼逾 150 萬次瀏覽，網友提醒運動前熱身。</p><div class="meta"><span class="chip src">AsiaOne</span><span class="chip">2026-12-10 17:30 新加坡時間・熱度在窗內</span><span class="chip">熱度：未公開</span><span class="chip">二手</span><span class="open">開原文 →</span></div></a>
+  </div>
+</section>
+
+<!-- C -->
+<section class="sc" id="sec-c">
+  <div class="sec-head"><span class="sec-badge">C</span><h2>先前持續延燒至今的社群貼文</h2><span class="count">10 則・標原始日期</span></div>
+  <p class="sec-desc">時間窗之前發布、到今早還在被討論的社群話題。</p>
+  <div class="grid">
+    <a class="card" target="_blank" rel="noopener" href="https://trendrundown.com/x/what-does-pord-mean"><div class="card-top"><span class="num">1</span><h3>「pord」——第三種溫度</h3></div><p>X，@slinkybox（經報導）。一張圖把溫度分成 hot、cold 和一個從不解釋的綠色分支「pord」，網友一本正經地爭論什麼東西算 pord。12/9 起 Google 出現「pord meaning」搜尋，12/10 仍在擴散，IG 上已出現把 pord、Washington 等無意義新詞並列自嘲的貼文。</p><div class="meta"><span class="chip src">X（經 TrendRundown 報導）</span><span class="chip">原始：2026-11-26</span><span class="chip">熱度：未公開</span><span class="chip">二手・經報導</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://growthcurve.co/huss-huss-huss-in-this-town-meme"><div class="card-top"><span class="num">2</span><h3>「Huss huss huss」——全鎮去派對，只有我在練球</h3></div><p>TikTok，@larpniverse。Roblox 風格動畫短片，主角每運一次球就喘一聲「huss」，全鎮每晚派對，只有他留家練球，最後獨自贏球。成為「別人玩樂、我獨自苦練」的代稱；12/3 又衍生「12月3日人人收到毛衣」版本，12月初新集數播放量已明顯下滑，但原片與翻拍仍在被引用。</p><div class="meta"><span class="chip src">TikTok（經 Growthcurve 報導）</span><span class="chip">原始：2026-11-13</span><span class="chip">熱度：原片約 1.06 億次播放</span><span class="chip">二手・經報導</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://www.fastcompany.com/91655788/what-is-the-about-to-lose-my-tempura-meme-heres-why-its-all-over-social-media"><div class="card-top"><span class="num">3</span><h3>「About to lose my tempura」橘貓炸蝦 GIF</h3></div><p>X，原貼文案「my new favourite gif」（經報導）。橘色長鬍鬚貓＋炸蝦天婦羅身體的 GIF，配字「about to lose my tempura」（temper 諧音），用來表達快要發火。12/5 Google 搜尋達高峰，之後又再升溫；網友大量二創出打坐版、金字塔外星人版，以及「I donut care」「I'm eggshausted」等食物諧音版。</p><div class="meta"><span class="chip src">X（經 Fast Company 報導）</span><span class="chip">原始：2026-12-04</span><span class="chip">熱度：逾 1,580 萬次瀏覽、逾 3.1 萬次轉發</span><span class="chip">二手・經報導</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://www.thepoke.com/2026/12/09/an-unfathomably-rich-heiress-complained-about-her-nanny-ordering-a-lobster-salad-and-the-internet-spoke-as-one/"><div class="card-top"><span class="num">4</span><h3>龍蝦沙拉之爭 — Nicky Hilton 與保母的 $54 沙拉</h3></div><p>Podcast《The Bossticks》；片段在 X 擴散為 2026-12-08。Nicky Hilton 在 podcast 講約 10 年前舊事：她在 The Ivy 吃飯，傳菜單截圖問保母要不要帶午餐，保母點了龍蝦沙拉，她覺得不好意思向父母開口。網友一面倒挺保母，罵「億萬富翁計較一盤沙拉」。品牌惡搞：The Ivy 12/8 親自發 TikTok「Lobster salad, anyone?」，把該品項恢復全時段供應。</p><div class="meta"><span class="chip src">Podcast／X（經 The Poke 報導）</span><span class="chip">原始：2026-11-30</span><span class="chip">熱度：The Ivy 該 TikTok 逾 30 萬讚</span><span class="chip">二手・經報導</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://trendrundown.com/x/why-is-everyone-commenting-washington"><div class="card-top"><span class="num">5</span><h3>IG 留言只寫「Washington」</h3></div><p>Instagram，發起創作者未具名（經報導）。創作者叫粉絲到熱門貼文下只留一個字「Washington」，不解釋。純粹是為了讓圈外人困惑的暗號式留言 spam；隨後出現對抗版「Idaho」，以及馬拉雅拉姆語版改留詩人名字「Ezhuthachan」。</p><div class="meta"><span class="chip src">Instagram（經 TrendRundown 報導）</span><span class="chip">原始：2026-12-05 前後開始</span><span class="chip">熱度：未公開</span><span class="chip">二手・經報導</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://trendrundown.com/x/new-memes-this-week"><div class="card-top"><span class="num">6</span><h3>「Talking John Dog」假病毒截圖</h3></div><p>TikTok，後擴散至 Instagram。假截圖稱舊款 Talking Tom 風格兒童 App 裡的卡通狗「Talking John」要求存取銀行 App、Apple Pay 甚至遠端控制手機，假裝是被詛咒的惡意軟體。Yahoo 與 Know Your Meme 均指為諷刺玩笑，並非真實安全警告。</p><div class="meta"><span class="chip src">TikTok（經 TrendRundown 報導）</span><span class="chip">原始：2026-11-29</span><span class="chip">熱度：未公開</span><span class="chip">二手・經報導</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://popcreep.com/rhode-cake-pop-meme-meaning-and-origin/"><div class="card-top"><span class="num">7</span><h3>Rhode 藍舌蛋糕棒 — 網紅反應疑似套好招式</h3></div><p>TikTok，@lorihaber（最早廣傳的試吃反應之一）。Rhode 為 Hailey Bieber 30 歲生日寄給網紅的宣傳包中有藍白蛋糕棒，吃了會讓舌頭暫時變藍。多位網紅咬下、驚訝、伸舌頭的反應高度雷同，被網友做成合輯嘲諷。有留言稱品牌有指示要假裝驚訝、提 Hailey，但沒有已驗證的指示副本公開，不應視為證實。12/3 仍有 YouTube 頻道出片討論，模仿版持續出現。</p><div class="meta"><span class="chip src">TikTok（經 Popcreep 報導）</span><span class="chip">原始：2026-11-21</span><span class="chip">熱度：模仿版約 860 萬次播放</span><span class="chip">二手・經報導</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://view.asiae.co.kr/en/article/2026120408132671721"><div class="card-top"><span class="num">8</span><h3>「David Kim」惡搞 Parke 衛衣</h3></div><p>TikTok，David Kim（喬治亞大學學生）。美國校園流行一件印著別人名字、售價 $130 的「PARKE」衛衣。David Kim 惡搞，改印自己名字販售，起初乏人問津，TikTok 影片爆紅後反轉。品牌方 Parke 執行長也在影片下留言，說要送他一件原版，他回說要回送一件「David Kim」。</p><div class="meta"><span class="chip src">TikTok（經 The Asia Business Daily 報導）</span><span class="chip">原始：2026-11 月下旬</span><span class="chip">熱度：影片逾 300 萬次播放</span><span class="chip">二手・經報導</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://udn.com/news/story/120912/9930287"><div class="card-top"><span class="num">9</span><h3>羊奶先生去教召 — 嘉南羊乳小編神回「他會回來的」</h3></div><p>Threads，原 PO 為女網友（經報導）。原 PO 早上開羊奶盒撲空，才發現配送員因教召，12/3 至 12/7 暫停配送。網友笑稱「羊奶正在教召中」「戰鬥羊」。品牌惡搞／神回：嘉南羊乳小編親自留言「他會回來的！只是去教召，不是遠征」。Threads 原文直接連結未查到，此為缺口。</p><div class="meta"><span class="chip src">Threads（經聯合新聞網報導）</span><span class="chip">原始：2026-12-09 前</span><span class="chip">熱度：逾 3.9 萬人按讚</span><span class="chip">二手・經報導</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://www.ftvnews.com.tw/news/detail/2026C11W0231"><div class="card-top"><span class="num">10</span><h3>長輩沉迷 AI 短劇、公共場合開擴音</h3></div><p>Dcard，原 PO 標題「低能AI劇到處都是」（經報導）。原 PO 抱怨搭公車、火車、高鐵、餐廳都聽得到長輩用最大音量放 AI 短劇，劇情多為惡婆婆、霸總逆襲、互罵八成篇幅。12/9–12/10 因蘋果公布台灣 App Store 年度下載榜（《紅果短劇》第二）再度延燒，兩派網友爭論「擾民」vs「長輩也需要消遣」。</p><div class="meta"><span class="chip src">Dcard（經民視新聞報導）</span><span class="chip">原始：2026-11-20</span><span class="chip">熱度：未公開</span><span class="chip">二手・經報導</span><span class="open">開原文 →</span></div></a>
+  </div>
+</section>
+
+<!-- D -->
+<section class="sd" id="sec-d">
+  <div class="sec-head"><span class="sec-badge">D</span><h2>先前持續延燒至今的媒體文章</h2><span class="count">10 則・標原始日期</span></div>
+  <p class="sec-desc">時間窗之前發布、到今早仍是話題背景的媒體報導。</p>
+  <div class="grid">
+    <a class="card" target="_blank" rel="noopener" href="https://trendrundown.com/x/what-does-pord-mean"><div class="card-top"><span class="num">1</span><h3>TrendRundown〈What does "pord" mean?〉</h3></div><p>解釋 pord 為無意義的「第三種溫度」迷因，最早 X 貼文為 11/26 @slinkybox，12/9 出現「pord meaning」搜尋潮。</p><div class="meta"><span class="chip src">TrendRundown</span><span class="chip">原始：2026-12-10 06:58 台灣時間</span><span class="chip">熱度：未公開</span><span class="chip">二手</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://www.thepoke.com/2026/12/09/an-unfathomably-rich-heiress-complained-about-her-nanny-ordering-a-lobster-salad-and-the-internet-spoke-as-one/"><div class="card-top"><span class="num">2</span><h3>The Poke〈heiress 抱怨保母點龍蝦沙拉，全網一致回應〉</h3></div><p>整理 12/8 多則 X 貼文，指出 Hilton 講的是近 10 年前舊事，原始片段帳號其後被停權；網友幾乎一面倒批評。</p><div class="meta"><span class="chip src">The Poke</span><span class="chip">原始：2026-12-09</span><span class="chip">熱度：未公開</span><span class="chip">二手</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://theshaderoom.com/listicle/lobster-salad-viral-nicky-hilton-rothschild-recalls-nanny-old-story/"><div class="card-top"><span class="num">3</span><h3>The Shade Room〈"Lobster Salad" Convo Viral After Nicky Hilton Recalls Nanny Story〉</h3></div><p>報導 11/30 podcast 片段引爆的龍蝦沙拉爭議，Hilton 其後在 TikTok 留言重申談的是禮貌而非錢，The Ivy 加入玩梗。</p><div class="meta"><span class="chip src">The Shade Room</span><span class="chip">原始：2026-12-10 13:17 台灣時間</span><span class="chip">熱度：未公開</span><span class="chip">二手</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://parade.com/celebrities/nicky-hiltons-54-lobster-salad-scandal-just-got-a-whole-lot-messier"><div class="card-top"><span class="num">4</span><h3>Parade〈Nicky Hilton's $54 Lobster Salad Scandal Just Got a Whole Lot Messier〉</h3></div><p>The Ivy 老闆 12/9 受訪稱龍蝦沙拉重新上架；回顧 11/30 podcast 起因與 The Ivy 12/8「Lobster salad, anyone?」影片。</p><div class="meta"><span class="chip src">Parade</span><span class="chip">原始：2026-12-10 12:02 台灣時間</span><span class="chip">熱度：未公開</span><span class="chip">二手</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://popcreep.com/rhode-cake-pop-meme-meaning-and-origin/"><div class="card-top"><span class="num">5</span><h3>Popcreep〈Rhode Cake Pop Meme Meaning and Origin〉</h3></div><p>整理 Rhode 蛋糕棒事件起源（11/21 @lorihaber、11/26 @rachelsboxes 合輯）、模仿潮與「反應疑似套招」的爭議，並明確指出無已驗證指示副本，不應視為證實。</p><div class="meta"><span class="chip src">Popcreep</span><span class="chip">原始：2026-12-05 20:34 台灣時間</span><span class="chip">熱度：未公開</span><span class="chip">二手</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://view.asiae.co.kr/en/article/2026120408132671721"><div class="card-top"><span class="num">6</span><h3>The Asia Business Daily〈"Who the Heck Is David Kim?"〉</h3></div><p>報導 David Kim 惡搞 Parke 衛衣爆紅，引用 NYT 12/2 與 AJC 11/28 報導；600 件、$30,000、$50 售價等數字見 C8。</p><div class="meta"><span class="chip src">The Asia Business Daily</span><span class="chip">原始：2026-12-04</span><span class="chip">熱度：未公開</span><span class="chip">二手</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://prod.mirrordaily.news/story/102963"><div class="card-top"><span class="num">7</span><h3>鏡報〈長輩狂追 AI 短劇！退休師竟脫口「明朝開國皇帝是項羽」〉</h3></div><p>臨床心理師分享失智評估現場觀察，長輩看 AI 短劇看到呆滯、說不出內容；網友分享「清毒演算法」方法（封鎖頻道、清空觀看紀錄）。</p><div class="meta"><span class="chip src">鏡報</span><span class="chip">原始：2026-12-09 15:36 台灣時間</span><span class="chip">熱度：未公開</span><span class="chip">二手</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://www.setn.com/ampnews/1952857"><div class="card-top"><span class="num">8</span><h3>三立新聞網〈狂追 AI 狗血劇！長輩公共場合開擴音互罵 網無奈：中毒太深〉</h3></div><p>引述 Dcard 發文，長輩在捷運、火車、餐廳開最大音量看 AI 短劇，兩派網友交鋒；同日蘋果公布台灣 App Store 榜單，《紅果短劇》居第二。</p><div class="meta"><span class="chip src">三立新聞網</span><span class="chip">原始：2026-12-10 21:24 台灣時間（窗口前 36 分鐘）</span><span class="chip">熱度：未公開</span><span class="chip">二手</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://udn.com/news/story/120912/9930287"><div class="card-top"><span class="num">9</span><h3>聯合新聞網〈羊奶先生去教召！她早上開箱撲空 嘉南羊乳小編神回：他會回來的〉</h3></div><p>Threads 女網友開箱撲空，配送員 12/3–12/7 教召停送；貼文逾 3.9 萬讚，嘉南羊乳小編回「他會回來的！只是去教召，不是遠征」。</p><div class="meta"><span class="chip src">聯合新聞網</span><span class="chip">原始：2026-12-09 19:04 台灣時間</span><span class="chip">熱度：貼文逾 3.9 萬讚</span><span class="chip">二手</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://udn.com/news/story/120912/9930447"><div class="card-top"><span class="num">10</span><h3>聯合新聞網〈冬天遲遲不來？他揭「最慘後果」 網苦笑：光想到就怕了〉</h3></div><p>Threads 網友感嘆「今年最可怕的不是沒有冬天，而是繳完夏天的電費，還要再繳一次夏天的電費」，12 月高溫破 30 度、嘉義 12 月測得 33 度破紀錄；網友笑稱「今年的寒流來自於這一期的電費帳單」。</p><div class="meta"><span class="chip src">聯合新聞網</span><span class="chip">原始：2026-12-09 20:19 台灣時間</span><span class="chip">熱度：貼文 2.3 萬人按讚</span><span class="chip">二手</span><span class="open">開原文 →</span></div></a>
+  </div>
+</section>
+
+<!-- E -->
+<section class="se" id="sec-e">
+  <div class="sec-head"><span class="sec-badge">E</span><h2>各平台當晚熱門網路話題貼文</h2><span class="count">10 個平台・照平台分組</span></div>
+  <p class="sec-desc">每個平台挑當晚最紅的網路話題貼文；某平台當晚沒有夠熱門的，就寫當晚無熱門話題，不硬湊。原生貼文直接連結查不到時，改用報導代替並註明「經報導」。</p>
+  <div class="brand-grid">
+    <div class="brand yes"><h3>Threads <span class="status">有熱門</span></h3>
+      <ul>
+        <li><b>幫前任查教召</b>——見開頭最重要的一件事。SETN 2026-12-10 22:46 在窗內。<a target="_blank" rel="noopener" href="https://www.setn.com/ampnews/1952944">看報導 →</a></li>
+        <li><b>客家鹹湯圓</b>：嫁到苗栗才知紅白小湯圓能煮鹹的。KEYPO 統計該話題網路聲量 205 筆（2026-12-10 09:00 至 2026-12-11 09:00）；原生貼文讚／留言數未公開；原生 Threads 連結未查到。<a target="_blank" rel="noopener" href="https://dailyview.tw/popular/detail/34290">看報導 →</a></li>
+        <li><b>中風復健半年重新走路</b>——同前三必看第 3 則，約 8.8 萬讚。<a target="_blank" rel="noopener" href="https://dailyview.tw/popular/detail/34290">看報導 →</a></li>
+      </ul>
+    </div>
+    <div class="brand yes"><h3>IG <span class="status">有熱門</span></h3>
+      <ul>
+        <li><b>Olivia Rodrigo〈the cure〉現場版上線，雨中溶解洋裝成討論點</b>。舞台下雨、淺色洋裝濕透後透出紅色內搭，是當晚 IG 討論最多的畫面。熱度：@livieshq 轉貼 63,000 讚、220 則留言。發布：2026-12-10。<a target="_blank" rel="noopener" href="https://www.instagram.com/reel/Dgxx8w9hq9f/">看 IG →</a></li>
+        <li><b>「Washington」留言洗版梗仍在燒</b>：創作者 Emmett Scott 靠一句話漲粉，15 天內漲約 90 萬追蹤者。熱度：@seattlesubmissions1 解說貼文 1,200 讚、69 則留言。發布：解說貼文 2026-12-07；原片 2026-12-05。<a target="_blank" rel="noopener" href="https://trendrundown.com/x/why-is-everyone-commenting-washington">看解說 →</a></li>
+      </ul>
+    </div>
+    <div class="brand yes"><h3>FB <span class="status">有熱門</span></h3>
+      <ul>
+        <li><b>Dcard 感情文被轉貼到 FB：「女朋友太漂亮怎麼辦」</b>。男友稱女友不論短髮帥氣或長髮都很正、交往 6 年、追求者眾，擔心有人更優秀來追怎麼辦。FB Dcard 官方轉貼後留言兩極。熱度：Dcard 原文逾 70,000 瀏覽；FB 轉貼 47 讚、31 則留言。發布：2026-12-10 09:40。<a target="_blank" rel="noopener" href="https://www.facebook.com/dcard.tw/posts/pfbid0uN33Ktw4V8nde8SmK6bpvfPT4pEi4t5n34fBW9uqxdNALtC3bxYE18pyiB7cgrgZl">看 FB →</a></li>
+        <li><b>The Ivy 在 X 的玩梗被截圖轉到 FB：睽違 10 年首登入</b>。「Just logged in for the first time in 10 years, did we miss anything? 👀🦞」，簡介改為「Now Serving Lobster Salad 🦞」。熱度：經 FB 轉貼截圖稱 100 萬瀏覽；原生 X 讚／留言數未公開，原生 X 連結未查到。發布：2026-12-10。<a target="_blank" rel="noopener" href="https://www.facebook.com/permalink.php?story_fbid=pfbid02yfFbRALbbXKuSKnPjnGx1kHwUDW5AWp8yVcskKtQhtmGamXwe4u7fHvg1f65TAt9l&amp;id=61562840982008">看 FB →</a></li>
+      </ul>
+    </div>
+    <div class="brand yes"><h3>X <span class="status">有熱門</span></h3>
+      <ul>
+        <li><b>龍蝦沙拉：@SouthDallasFood 提問文仍是擴散核心</b>。「如果你是 Nicky Hilton 的保母，在 The Ivy 你會點什麼？」附菜單照片，點出龍蝦沙拉約 54 美元、在該店並非最貴，引發大量跟風回答與迷因。熱度：逾 600 萬瀏覽、26,000 讚（經 USA Today 報導，12/8 貼文，12/10 仍在擴散高峰）。原生 X 連結未查到。發布：2026-12-08。<a target="_blank" rel="noopener" href="https://www.usatoday.com/story/entertainment/celebrities/2026/12/09/nicky-hilton-lobster-salad-ivy-rothschild-controversy-jokes/93163136007/">看報導 →</a></li>
+        <li><b>The Ivy 官方 X 玩梗</b>（同 FB 第二則）。互動數、時間、連結同上；原生 X 連結未查到。</li>
+      </ul>
+    </div>
+    <div class="brand yes"><h3>YouTube <span class="status">有熱門</span></h3>
+      <ul>
+        <li><b>IShowSpeed 深圳直播：人形機器人被踢倒後反覆站起來</b>。IShowSpeed 在深圳直播中踢倒人形機器人，機器人多次自行站起，他當場驚呼。片段在 X／YouTube／TikTok 擴散。熱度：瀏覽數未公開（報導僅稱「數百萬瀏覽」）；訂閱數約 6,400 萬。發布：2026-12-10。<a target="_blank" rel="noopener" href="https://sundayguardianlive.com/trending/watch-american-influencer-ishowspeed-shocked-as-humanoid-robot-in-china-repeatedly-gets-back-up-after-being-kicked-to-the-ground-334411/">看報導 →</a></li>
+        <li><b>全球衝榜最快長片：Fede Vigevani〈ROXY VINO A MI CASA POR SU DISFRAZ〉</b>。熱度：4 小時內 400 萬瀏覽、當時每小時約 200 萬瀏覽（viralshooter 統計，2026-12-11 05:19 UTC，即台灣時間 13:19，已在窗外，僅作當日衝榜參考）。原生 YouTube 連結未查到。發布：2026-12-11 前後 12 小時內上線。<a target="_blank" rel="noopener" href="https://viralshooter.com/?region=US&amp;list=channels">看統計 →</a></li>
+        <li><b>Olivia Rodrigo〈the cure〉現場版</b>（同 IG 第一則）。熱度：9 小時內 222,000 瀏覽。發布：2026-12-10。<a target="_blank" rel="noopener" href="https://viralshooter.com/trending/it">看統計 →</a></li>
+      </ul>
+    </div>
+    <div class="brand yes"><h3>TikTok <span class="status">有熱門</span></h3>
+      <ul>
+        <li><b>Khang Khang 打架影片配樂洗版 FYP</b>。TikTok 原創配樂「Khang Khang」下大量打架／衝突影片洗版，用戶紛紛問為什麼 FYP 全是打架片。熱度：@ericnyamrao 12/4 影片 6 天內逾 1.345 億瀏覽；12/8 另一支打架片 2 天內逾 1.81 億瀏覽。原生 TikTok 連結未查到。發布：2026-12-04 至 2026-12-08 間爆發，12/10 仍在趨勢榜。<a target="_blank" rel="noopener" href="https://knowyourmeme.com/memes/khang-khang-fight-videos-sound-tiktok">看報導 →</a></li>
+        <li><b>Spotify Wrapped 2026「Audio Twin」找靈魂伴侶梗</b>。Spotify Wrapped 12/2 上線新功能 Audio Twin：配對到國外一名品味相近的匿名聽眾，只給年齡、城市、星座、收聽時段，不給名字。用戶大量發文找人、做迷因。熱度：11/29 至 12/10 間相關影片 2,340 萬瀏覽、825 名創作者。原生 TikTok 連結未查到。發布：2026-12-02 上線，12/10 仍在燒。<a target="_blank" rel="noopener" href="https://people.com/spotify-audio-twin-in-2026-wrapped-sparks-creative-searches-12337166">看報導 →</a></li>
+      </ul>
+    </div>
+    <div class="brand yes"><h3>PTT <span class="status">有熱門</span></h3>
+      <ul>
+        <li><b>股板網友自製「韭菜森林公園」：盤中閒聊推文變像素小人</b>。PTT 股板網友 Bosantissue 12/10 上午發文，公開自製網站，把當日「盤中閒聊」推文畫成像素風大安森林公園，一個 ID 是一個小人，推文時頭上冒泡泡。熱度：介紹文 16:29 時累積 648 推，PTT 標示為爆；當日盤中閒聊共 6,211 則推文、1,533 個 ID；推 3,625、噓 387、→ 2,199。原生 PTT 連結未查到。發布：2026-12-10 上午發文，報導 2026-12-10 17:00。<a target="_blank" rel="noopener" href="https://www.blocktempo.com/ptt-stock-board-leek-forest-park-pixel-chat-website-taiwan/">看報導 →</a></li>
+      </ul>
+    </div>
+    <div class="brand yes"><h3>Dcard <span class="status">有熱門</span></h3>
+      <ul>
+        <li><b>「被男友媽說破」：穿清涼戰袍到客廳撞見準婆婆，討拍反被一面倒吐槽</b>。Dcard 感情板原文：遠距離情侶多在男友家親熱，當天以為男友媽媽出差不在家，親密完穿清涼「戰袍」到客廳吃東西，撞見提早返家的準婆婆，下樓時又聽到對方用台語說「怎麼穿成那樣，揪破ㄟ」。原 PO 難過到凌晨失眠，留言卻一面倒挺媽媽。熱度：未公開。原生 Dcard 連結未查到。發布：2026-12-10 15:40（東森報導時間）。<a target="_blank" rel="noopener" href="https://news.ebc.net.tw/news/living/584904">看報導 →</a></li>
+        <li><b>兵變後覺醒「綠帽癖」，女友竟說願配合 2 男 1 女</b>。男網友在 Dcard 發文：外島服役時被女友兵變，復合後卻發現親密時腦中浮現女友與小王畫面反而亢奮，坦承後提分手，女友為挽留稱願配合 2 男 1 女。熱度：逾 40 萬次瀏覽（經鏡週刊報導）。原生 Dcard 連結未查到。發布：2026-12-09 17:20 發文，2026-12-10 16:00 更新。<a target="_blank" rel="noopener" href="https://v3.mnews.tw/story/mm-20261209web003">看報導 →</a></li>
+      </ul>
+    </div>
+    <div class="brand yes"><h3>微博 <span class="status">有熱門</span></h3>
+      <ul>
+        <li><b>「愛吃蘋果糖的人天塌了」衝熱搜第 2</b>。熱度：熱度 887,579（2026-12-11 07:48 微博熱搜快照）；具體事件內容未在可查快照中說明，僅列話題與熱度，不臆測原因。發布：2026-12-11 07:48 快照（在窗內）。<a target="_blank" rel="noopener" href="https://github.com/v5tech/weibo-trending-hot-search">看熱搜快照 →</a></li>
+        <li><b>「夫妻長期凌晨 1 點睡覺先後患癌」</b>。熱度：熱度 388,082（同上快照，熱搜第 4）。發布：2026-12-11 07:48 快照。<a target="_blank" rel="noopener" href="https://github.com/v5tech/weibo-trending-hot-search">看熱搜快照 →</a></li>
+        <li><b>楊洋空降超話回應粉絲「要大結果」，自拍署名給角色許星純</b>。12/9 晚楊洋空降微博超話，先問「2026 年的最後一個月，今年有什麼新收穫嗎」，粉絲喊「我要大結果」，他 21:01 發《等風熱吻你》片場自拍配文「幫他發一張」，21:10 再補「也替許星純感謝大家的喜愛」。熱度：未公開。發布：2026-12-09 21:01、21:10；12/10 仍在討論。<a target="_blank" rel="noopener" href="https://k.sina.com.cn/article_7879776328_1d5abd84806802kstf.html">看報導 →</a></li>
+      </ul>
+    </div>
+    <div class="brand yes"><h3>Reddit <span class="status">有熱門</span></h3>
+      <ul>
+        <li><b>Gwyneth Paltrow 爆料：Robert Downey Jr. 拍《鋼鐵人》會撕劇本、大喊「這是屎」</b>。Gwyneth Paltrow 回憶與 RDJ 重聚，稱拍《鋼鐵人》時兩人大量即興，RDJ 會撕劇本頁、大喊台詞很爛。Reddit r/marvelstudios、r/entertainment 熱議。熱度：3 則相關串合計約 10,600 upvotes、1,300 則留言；最大串 r/marvelstudios 5,038 upvotes、967 則留言。發布：首串 2026-12-09 20:10 UTC（台灣時間 12/10 04:10）。<a target="_blank" rel="noopener" href="https://www.submouse.com/trending/gwyneth-paltrow/">看統計 →</a></li>
+        <li><b>Reddit 年齡驗證迷因：「Flagged as Teen vs. Flagged as Adult」握手梗圖</b>。四格火柴人漫畫：被 Reddit 標為青少年與標為成人的用戶握手言和，一起瞪著第三個乖乖交出身分證的人，諷刺 Reddit 年齡驗證。熱度：r/dankmemes 原文約 853 upvotes；12/10 當日迷因榜第 1。發布：2026-12-09 12:43 PT（台灣時間 12/10 04:43）。<a target="_blank" rel="noopener" href="https://memestand.com/meme/flagged-as-teen-by-reddit-vs-flagged-as-adult-handshake/">看迷因 →</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- F -->
+<section class="sf" id="sec-f">
+  <div class="sec-head"><span class="sec-badge">F</span><h2>迷因／爆紅影片小區</h2><span class="count">10 則・當天最紅的迷因、梗圖、短影音</span></div>
+  <p class="sec-desc">迷因與爆紅影片獨立一區，附來源連結和互動數。</p>
+  <div class="grid">
+    <a class="card" target="_blank" rel="noopener" href="https://virlo.ai/trends/panem-today-panem-tomorrow-panem-forever"><div class="card-top"><span class="num">1</span><h3>「Panem today, Panem tomorrow, Panem forever」</h3></div><p>《飢餓遊戲》都城口號對嘴：配上對工作／課業／家庭責任假裝忠誠、勉強撐著的 caption。</p><div class="meta"><span class="chip src">Virlo 統計</span><span class="chip">首見 2026-12-03・2026-12-10 仍在趨勢榜</span><span class="chip">熱度：7 天內 231 支影片、55,800,000 瀏覽</span><span class="chip">二手</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://knowyourmeme.com/memes/khang-khang-fight-videos-sound-tiktok"><div class="card-top"><span class="num">2</span><h3>Khang Khang 打架影片配樂（同 E-TikTok 第一則）</h3></div><p>TikTok 原創配樂「Khang Khang」下大量打架／衝突影片洗版，用戶紛紛問為什麼 FYP 全是打架片。熱度：@ericnyamrao 12/4 影片 6 天內逾 1.345 億瀏覽。</p><div class="meta"><span class="chip src">Know Your Meme</span><span class="chip">2026-12-04 至 2026-12-08 間爆發</span><span class="chip">熱度：逾 1.345 億瀏覽</span><span class="chip">二手</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://trendrundown.com/x/whats-trending-on-tiktok-right-now"><div class="card-top"><span class="num">3</span><h3>「Huss huss huss」＋「In this town everyone gets a sweater on December 3rd」</h3></div><p>Roblox 動畫故事：全鎮每晚開趴，只有一人留在家運球、每次彈跳發出「huss」聲，成「獨自努力、別人都在玩」的代稱；本週變成毛衣歌聲音檔。</p><div class="meta"><span class="chip src">TrendRundown／Know Your Meme</span><span class="chip">原片 2026-11-13・2026-12-10 為趨勢榜第 2</span><span class="chip">熱度：約 200 名創作者一週內跟拍</span><span class="chip">二手</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://trendrundown.com/x/new-memes-this-week"><div class="card-top"><span class="num">4</span><h3>「Pord」：第三種溫度</h3></div><p>一張死板圖表把溫度分成熱、冷，外加一支神秘綠色分支叫「pord」，網友一本正經爭論什麼算 pord。</p><div class="meta"><span class="chip src">TrendRundown</span><span class="chip">最早已知貼文 X 2026-11-26・雷達首次偵測 2026-12-09</span><span class="chip">熱度：未公開</span><span class="chip">二手</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://trendrundown.com/x/why-is-everyone-commenting-washington"><div class="card-top"><span class="num">5</span><h3>「Washington」留言洗版（同 E-IG 第二則）</h3></div><p>創作者叫粉絲到熱門貼文下只留一個字「Washington」，不解釋，純粹是為了讓圈外人困惑的暗號式留言 spam。</p><div class="meta"><span class="chip src">TrendRundown</span><span class="chip">2026-12-05 前後開始</span><span class="chip">熱度：未公開</span><span class="chip">二手</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://trendrundown.com/x/why-is-everyone-talking-about-lobster-salad"><div class="card-top"><span class="num">6</span><h3>龍蝦沙拉迷因（同開頭第 2 則）</h3></div><p>The Ivy 親自下場、網友改圖、餐廳把菜帶回菜單，成「有錢人計較一盤沙拉」的集體吐槽符號。</p><div class="meta"><span class="chip src">TrendRundown</span><span class="chip">2026-12-08 爆紅・12/10 仍在燒</span><span class="chip">熱度：逾 600 萬瀏覽</span><span class="chip">二手</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://k.sina.com.cn/article_7879995946_1d5af322a06801ycpf.html"><div class="card-top"><span class="num">7</span><h3>劉耀文「懵懵懵懵懵懵又是一年」年度總結模板</h3></div><p>劉耀文直播舊音檔逐月追問「3 月在幹嘛？4 月在幹嘛？……」，戴小雞頭套一臉茫然，成年底自嘲「一年過去好像什麼都沒幹」的跟拍模板；本人 12 月也用同音檔發自己的年度總結。</p><div class="meta"><span class="chip src">新浪新聞</span><span class="chip">2026-12-09 晚間走熱・12/10 仍在榜</span><span class="chip">熱度：抖音娛樂榜第 34 位，760.1 萬</span><span class="chip">二手</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://onefeedapi.com/zh/tools/hot-search/douyin/"><div class="card-top"><span class="num">8</span><h3>「被抖音年度報告看透了」</h3></div><p>抖音年度報告出爐後，用戶發文稱被報告看透生活習慣，成跟風吐槽話題。</p><div class="meta"><span class="chip src">OneFeedAPI 熱搜快照</span><span class="chip">2026-12-11 08:10 快照（窗內）</span><span class="chip">熱度：抖音熱搜 8,589,428，第 22 名</span><span class="chip">二手</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://trendrundown.com/x/new-memes-this-week"><div class="card-top"><span class="num">9</span><h3>「Talking John Dog」假病毒截圖</h3></div><p>假截圖稱舊版 Talking Tom 風格兒童 App 裡的卡通狗要求存取銀行 App、Apple Pay 甚至遠端控制手機，實為諷刺假造，非真實安全警告。</p><div class="meta"><span class="chip src">TrendRundown／Know Your Meme</span><span class="chip">2026-11-29 起於 TikTok・12/10 仍在新迷因榜</span><span class="chip">熱度：未公開</span><span class="chip">二手</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://people.com/spotify-audio-twin-in-2026-wrapped-sparks-creative-searches-12337166"><div class="card-top"><span class="num">10</span><h3>Spotify Wrapped Audio Twin 找人迷因（同 E-TikTok 第二則）</h3></div><p>Spotify Wrapped 12/2 上線新功能 Audio Twin：配對到國外一名品味相近的匿名聽眾，只給年齡、城市、星座、收聽時段，不給名字。用戶大量發文找人、做迷因。</p><div class="meta"><span class="chip src">People</span><span class="chip">2026-12-02 上線・12/10 仍在燒</span><span class="chip">熱度：相關影片 2,340 萬瀏覽</span><span class="chip">二手</span><span class="open">開原文 →</span></div></a>
+  </div>
+</section>
+
+<!-- 追蹤更新 -->
+<section class="st" id="sec-track">
+  <div class="sec-head"><span class="sec-badge">追</span><h2>追蹤更新</h2><span class="count">7 則・昨天傳聞與未定案話題的後續</span></div>
+  <p class="sec-desc">傳聞一律標「傳聞」，可信度高／中／低，附來源與第二來源查核。</p>
+  <div class="grid">
+    <a class="card" target="_blank" rel="noopener" href="https://www.thewrap.com/culture-lifestyle/culture/the-view-criticizes-nicky-hilton-lobster-salad-story/"><div class="card-top"><span class="num">1</span><h3>龍蝦沙拉風波 — 已有實質後續，非傳聞</h3></div><p>昨日狀態：12/8 X 提問文爆紅，The Ivy 發「Lobster salad, anyone?」影片。12/9 後續：The Ivy 老闆 Richard Irving 接受《Entertainment Tonight》訪問，宣布暫時把龍蝦沙拉帶回菜單。12/10 後續：Nicky Hilton 在 IG 限動道歉；《The View》節目批評此事。</p><div class="meta"><span class="chip src">The Wrap／Parade</span><span class="chip">2026-12-10</span><span class="chip rumor">可信度：高</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://www.setn.com/ampnews/1952944"><div class="card-top"><span class="num">2</span><h3>「查教召就等於報名、查越多越容易中」— 傳聞，已闢謠</h3></div><p>昨日狀態：教召查詢開放後，民間流傳「一查就中」「中一次＝終身 VIP」等說法。12/10 後續：國防部澄清，教召採電腦選員，查詢平台無報名功能，查詢次數不會影響中籤機率；SETN／聯合／ETtoday 12/10 報導均引述此澄清。</p><div class="meta"><span class="chip src">三立新聞／聯合新聞網</span><span class="chip">2026-12-10</span><span class="chip rumor">傳聞・可信度：低（闢謠說法可信度高）</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://trendrundown.com/x/why-is-everyone-commenting-washington"><div class="card-top"><span class="num">3</span><h3>「Washington」留言梗的起源 — 已確認起源，非傳聞</h3></div><p>昨日狀態：12/5 起大量用戶問「為什麼大家都在留言 Washington？」12/9 後續：HussHuss 9 日簡報確認，影片證據顯示 Emmett Scott 刻意發起，叫粉絲到處留言 Washington，當作自己家鄉州的內部笑話。12/10 後續：TrendRundown 發解說文，確認與州、首都或新聞無關，困惑本身就是笑點；並出現仿效者叫人留言「Idaho」。</p><div class="meta"><span class="chip src">TrendRundown／HussHuss</span><span class="chip">2026-12-10</span><span class="chip rumor">可信度：高</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://k.sina.com.cn/article_7879995946_1d5af322a06801ycpf.html"><div class="card-top"><span class="num">4</span><h3>劉耀文年度總結模板 — 本人已下場，無新官方說法</h3></div><p>昨日狀態：12/9 抖音娛樂榜第 34 位，熱度 760.1 萬；挑戰榜第 32 位。12/10 後續：無新的官方榜單或本人聲明被查到；僅有跟拍教學與二創持續擴散，模板仍在用。</p><div class="meta"><span class="chip src">新浪新聞</span><span class="chip">2026-12-10</span><span class="chip rumor">可信度：中</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://people.com/spotify-audio-twin-in-2026-wrapped-sparks-creative-searches-12337166"><div class="card-top"><span class="num">5</span><h3>Spotify Wrapped Audio Twin「找得到真人嗎？」— 未定案</h3></div><p>昨日狀態：12/2 上線後用戶抱怨 Spotify 只給年齡／城市／星座、不給名字，無法聯繫。12/10 後續：仍無 Spotify 官方宣布可聯繫真人的消息；有粉絲自建配對網站（如 Eden Mili 的網站，經 People 報導），但非官方，配對成功與否未公開。</p><div class="meta"><span class="chip src">People／WIOn</span><span class="chip">2026-12-10</span><span class="chip rumor">傳聞・可信度：低</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://www.submouse.com/trending/gwyneth-paltrow/"><div class="card-top"><span class="num">6</span><h3>Gwyneth Paltrow 稱 RDJ 拍《鋼鐵人》撕劇本 — 有 Variety 報導支撐，仍屬回憶說法</h3></div><p>昨日狀態：12/9 20:10 UTC r/marvelstudios 首串爆紅。12/10 後續：r/entertainment 跟進轉貼 Variety 報導，合計約 10,600 upvotes；無 RDJ 本人回應被查到。</p><div class="meta"><span class="chip src">SubMouse／Variety</span><span class="chip">2026-12-10</span><span class="chip rumor">可信度：中</span><span class="open">開原文 →</span></div></a>
+    <a class="card" target="_blank" rel="noopener" href="https://k.sina.com.cn/article_7879776328_1d5abd84806802kstf.html"><div class="card-top"><span class="num">7</span><h3>楊洋粉絲「要大結果」— 已閉環兌現，但兌現的是角色物料</h3></div><p>昨日狀態：粉絲在超話持續喊話要自拍／年終總結。12/9 21:01–21:10 後續：楊洋本人空降，發《等風熱吻你》片場自拍並署名角色許星純，粉絲視為「要到了大結果」。</p><div class="meta"><span class="chip src">新浪新聞</span><span class="chip">2026-12-09 21:01–21:10</span><span class="chip rumor">可信度：高</span><span class="open">開原文 →</span></div></a>
+  </div>
+</section>
+
+<footer>
+  <p>網路每日熱門回報・2026-12-11｜時間窗：2026-12-10 22:00 – 2026-12-11 09:00（台北時間）。範圍以網路生活為主，不含政治；品牌自己惡搞、網友惡搞均列入。A–D 各 10 則，E 為 10 個平台當晚熱門貼文獨立區塊，F 為迷因／爆紅影片小區，另有追蹤更新 7 則。傳聞均已標示可信度。</p>
+  <p><b>誠實缺口：</b>① 原生連結缺口：A3、A4、A5、A8、A10、E-Threads 鹹湯圓／中風復健原文、PTT 韭菜森林公園原文、Dcard 兩則原文、微博熱搜話題原文、TikTok Khang Khang／Panem 原生影片、X @SouthDallasFood 原文、X The Ivy 原文、YouTube Fede Vigevani 原生影片的直接連結均未查到，改用報導代替並已註明「經報導」，未捏造網址。A7 用的是 Threads 分享連結，非標準 post 連結。② 窗內外：嚴格落在 22:00–09:00 窗內的原生貼文／文章主要是 A6（22:15）、B2（06:50）、B9（22:46）、B6（約 08:xx）；其餘多為原貼／原文在窗前發布、討論在窗內延燒，已逐則註明實際時間。③ 統計時間差：DailyView 的復健貼文統計時間為 12/11 上午 11 時，在 09:00 窗口之後，窗內即時數字未公開；viralshooter 的 YouTube 衝榜快照時間為 12/11 05:19 UTC（台灣時間 13:19），在窗外，僅作當日衝榜參考，不計入窗內熱度。④ 微博「愛吃蘋果糖的人天塌了」僅有話題與熱度數字，具體事件內容在可查快照中未說明，未臆測。⑤ 政治已排除：搜尋中出現的 PTT／Google Trends 台灣政治話題（如張忠謀談缺電、《網路溫度計》TOP 1、巴鈺／蔣萬安染髮、微博／抖音榜上的以色列新政府、美股等）按任務要求未收錄。</p>
+</footer>
+</div>
+<script>
+(function(){
+  var q=document.getElementById('q'), empty=document.getElementById('empty');
+  var cards=[].slice.call(document.querySelectorAll('.card, .brand'));
+  q.addEventListener('input',function(){
+    var v=q.value.trim().toLowerCase(), n=0;
+    cards.forEach(function(c){
+      var hit=!v||c.textContent.toLowerCase().indexOf(v)>-1;
+      c.classList.toggle('hidden-card',!hit); if(hit)n++;
+    });
+    document.querySelectorAll('section').forEach(function(s){
+      var vis=s.querySelectorAll('.card:not(.hidden-card), .brand:not(.hidden-card)').length;
+      s.style.display=(v&&vis===0)?'none':'';
+    });
+    empty.style.display=(v&&n===0)?'block':'none';
+  });
+})();
+</script>
+</body>
+</html>
