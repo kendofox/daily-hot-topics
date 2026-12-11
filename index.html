@@ -5,58 +5,49 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>每日熱門回報</title>
 <style>
-:root{--bg:#f4f5f7;--surface:#fff;--ink:#101828;--muted:#667085;--line:#e2e5ea;--accent:#2563eb}
 *{box-sizing:border-box}
-body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans TC",sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
-header{max-width:960px;margin:0 auto;padding:36px 20px 12px}
-h1{font-size:32px;margin:0 0 6px;letter-spacing:-.5px}
-.sub{color:var(--muted);margin:0}
-.tabs{position:sticky;top:0;z-index:10;background:rgba(244,245,247,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-.tabs-inner{max-width:960px;margin:0 auto;padding:12px 20px;display:flex;gap:8px;flex-wrap:wrap}
-.tab{border:1px solid var(--line);background:var(--surface);color:var(--ink);padding:9px 16px;border-radius:999px;font-size:14px;font-weight:700;cursor:pointer}
-.tab.active{background:var(--ink);color:#fff;border-color:var(--ink)}
-main{max-width:960px;margin:0 auto;padding:20px}
-.panel{display:none}
-.panel.active{display:block}
-.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px;margin-bottom:16px}
-.card h2{margin:0 0 4px;font-size:20px}
-.card p{margin:4px 0;color:var(--muted)}
-.btn{display:inline-block;margin-top:12px;background:var(--accent);color:#fff;text-decoration:none;font-weight:700;padding:10px 16px;border-radius:10px}
-.empty{color:var(--muted)}
-iframe{width:100%;height:1200px;border:1px solid var(--line);border-radius:16px;background:#fff}
-.history{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px;margin-top:28px}
-.history h2{margin-top:0}
-.history li{margin:8px 0}
-a{color:var(--accent)}
-@media(max-width:640px){h1{font-size:26px}iframe{height:900px}}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans TC",sans-serif;background:#f4f5f7;color:#101828;line-height:1.6}
+.wrap{max-width:720px;margin:0 auto;padding:36px 20px}
+h1{font-size:32px;margin:0 0 6px}
+.sub{color:#667085;margin:0 0 24px}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.card{display:block;background:#fff;border:1px solid #e2e5ea;border-radius:16px;padding:24px;text-decoration:none;color:#101828}
+.card h2{margin:0 0 6px;font-size:22px}
+.card p{margin:0;color:#667085;font-size:14px}
+.card .date{font-size:13px;color:#2563eb;font-weight:700;margin-top:12px}
+.card.disabled{opacity:.6}
+.history{background:#fff;border:1px solid #e2e5ea;border-radius:16px;padding:24px;margin-top:28px}
+.history h2{margin:0 0 8px;font-size:20px}
+.history li{margin:10px 0}
+a{color:#2563eb}
+@media(max-width:560px){.cards{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
-<header>
+<div class="wrap">
 <h1>每日熱門回報</h1>
 <p class="sub">每天早上 9 點更新 · 時間窗為前一天晚上 10 點到當天早上 9 點（台北時間）</p>
-</header>
-<div class="tabs"><div class="tabs-inner">
-<button class="tab active" data-tab="ai">AI</button>
-<button class="tab" data-tab="3c">3C</button>
-<button class="tab" data-tab="crypto">加密貨幣</button>
-<button class="tab" data-tab="game">遊戲</button>
-</div></div>
-<main>
-<section class="panel active" id="panel-ai">
-<div class="card"><h2>AI · 最新 2026-12-11</h2><p>當日社群、全球科技媒體、延燒話題，加上 Anthropic、OpenAI、Google、Meta、X、Grok、NVIDIA、AMD 當晚發布。</p><a class="btn" href="2026/12/11/ai.html">打開最新一期 →</a></div>
-<iframe src="2026/12/11/ai.html" title="AI 每日熱門回報 2026-12-11"></iframe>
-</section>
-<section class="panel" id="panel-3c">
-<div class="card"><h2>3C · 最新 2026-12-11</h2><p>當日社群、全球科技媒體、延燒話題，加上 Apple、Samsung、Google、Sony、ASUS、Microsoft、小米、華為、vivo、iQOO、OPPO 等大廠當晚發布，還有降價優惠。</p><a class="btn" href="2026/12/11/3c.html">打開最新一期 →</a></div>
-<iframe src="2026/12/11/3c.html" title="3C 每日熱門回報 2026-12-11"></iframe>
-</section>
-<section class="panel" id="panel-crypto">
-<div class="card"><h2>加密貨幣</h2><p class="empty">目前還沒有網頁版內容，之後每天早上 9 點會在這裡更新。</p></div>
-</section>
-<section class="panel" id="panel-game">
-<div class="card"><h2>遊戲</h2><p class="empty">目前還沒有網頁版內容，之後每天早上 9 點會在這裡更新。</p></div>
-</section>
+
+<div class="cards">
+<a class="card" href="2026/12/11/ai.html">
+<h2>AI</h2>
+<p>當日社群、科技媒體、延燒話題、大廠當晚發布</p>
+<div class="date">最新：2026-12-11 →</div>
+</a>
+<a class="card" href="2026/12/11/3c.html">
+<h2>3C</h2>
+<p>當日社群、科技媒體、延燒話題、大廠當晚發布、降價優惠</p>
+<div class="date">最新：2026-12-11 →</div>
+</a>
+<div class="card disabled">
+<h2>加密貨幣</h2>
+<p>目前還沒有網頁版內容，之後每天早上 9 點會在這裡更新。</p>
+</div>
+<div class="card disabled">
+<h2>遊戲</h2>
+<p>目前還沒有網頁版內容，之後每天早上 9 點會在這裡更新。</p>
+</div>
+</div>
 
 <div class="history">
 <h2>歷史紀錄</h2>
@@ -65,17 +56,6 @@ a{color:var(--accent)}
 </ul>
 <p class="sub">舊的內容會按日期留在這裡，不會被隔天蓋掉。</p>
 </div>
-</main>
-<script>
-document.querySelectorAll('.tab').forEach(function(btn){
-  btn.addEventListener('click', function(){
-    document.querySelectorAll('.tab').forEach(function(b){b.classList.remove('active')});
-    document.querySelectorAll('.panel').forEach(function(p){p.classList.remove('active')});
-    btn.classList.add('active');
-    document.getElementById('panel-'+btn.dataset.tab).classList.add('active');
-    window.scrollTo({top:0,behavior:'smooth'});
-  });
-});
-</script>
+</div>
 </body>
 </html>
