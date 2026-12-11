@@ -46,13 +46,36 @@ section>p{color:var(--muted);margin:0 0 14px}
 .note h2{margin-top:0;font-family:"Noto Serif TC",serif}
 footer{color:var(--muted);font-size:13px;margin-top:36px;text-align:center}
 @media(max-width:640px){.grid,.top3{grid-template-columns:1fr}h1{font-size:30px}.hero{padding:20px}}
+
+.masthead{position:relative;overflow:hidden;background:#1a1a2e;color:#fff;border-radius:24px;padding:32px 28px;margin:8px 0 20px}
+.masthead::after{content:"3C";position:absolute;right:18px;top:-28px;font-family:"Noto Serif TC",serif;font-size:180px;font-weight:900;color:rgba(255,255,255,.07);line-height:1}
+.masthead h1{color:#fff;margin:0}
+.masthead .sub{color:rgba(255,255,255,.75)}
+.stats{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.stat{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:10px 14px}
+.stat b{display:block;font-size:22px;line-height:1}
+.stat span{font-size:12px;opacity:.8}
+section>h2{font-family:"Noto Serif TC",serif;font-size:24px;margin:0 0 4px;padding:14px 16px;border-radius:14px;color:#fff;background:#6d28d9}
+section:nth-of-type(2)>h2{background:#2563eb}
+section:nth-of-type(3)>h2{background:#ea580c}
+section:nth-of-type(4)>h2{background:#0d9488}
+section:nth-of-type(5)>h2{background:#1a1a2e}
+section:nth-of-type(6)>h2{background:#b45309}
+.grid{counter-reset:card}
+.card{position:relative;padding-top:20px}
+.card::before{counter-increment:card;content:counter(card,decimal-leading-zero);position:absolute;top:12px;right:14px;font-size:28px;font-weight:900;color:#e8e4dc;font-family:"Noto Serif TC",serif}
+.hero{position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-40px;bottom:-60px;width:180px;height:180px;border-radius:50%;background:rgba(255,255,255,.15)}
+.top3 a{position:relative;overflow:hidden}
+.top3 a::before{content:"★";position:absolute;top:10px;right:12px;color:#f59e0b;font-size:18px}
+
 </style>
 </head>
 <body>
 <nav class="daily-nav"><a href="https://kendofox.github.io/daily-hot-topics/">← 首頁</a><a href="ai.html">AI</a><a class="active" href="3c.html">3C</a><a class="disabled">加密貨幣</a><a class="disabled">遊戲</a></nav>
 <div class="wrap">
-<h1>3C 每日熱門回報 2026-12-11</h1>
-<p class="sub">時間窗：2026-12-10 22:00 至 2026-12-11 09:00（台北時間）· 全球範圍 · A / B 限窗內新內容，C / D 為窗前發布、到今早仍延燒</p>
+<div class="masthead"><h1>3C 每日熱門回報 2026-12-11</h1>
+<p class="sub">時間窗：2026-12-10 22:00 至 2026-12-11 09:00（台北時間）· 全球範圍 · A / B 限窗內新內容，C / D 為窗前發布、到今早仍延燒</p><div class="stats"><div class="stat"><b>40</b><span>則熱門內容</span></div><div class="stat"><b>16</b><span>家大廠</span></div><div class="stat"><b>4</b><span>則追蹤更新</span></div></div></div>
 <input class="search" id="q" type="search" placeholder="搜尋關鍵字，例如 小米 18、iPhone Duo、記憶體…"/>
 <div class="hero"><h2>📌 今天最重要的一件事</h2><p><b>輝達黃仁勳赴美國眾議院情報委員會閉門作證，承認輝達晶片「遺憾地」被轉運至中國，承諾改以「保留所有權」模式供貨防堵走私。</b>這直接連動台灣：NVIDIA 10-Q 揭露正審查一家台灣客戶的受管制產品交付，罰款「合理可能且可能重大」，台灣客戶該季貢獻約 303 億美元；同日台積電 ADR 跌約 5%。</p><p><a href="https://asia.nikkei.com/business/tech/semiconductors/nvidia-s-huang-unveils-chip-sales-overhaul-amid-congressional-pressure" target="_blank" rel="noopener">看原文 ↗ Nikkei Asia</a></p></div>
 <h2>前三必看</h2>

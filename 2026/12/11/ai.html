@@ -46,13 +46,36 @@ section>p{color:var(--muted);margin:0 0 14px}
 .note h2{margin-top:0;font-family:"Noto Serif TC",serif}
 footer{color:var(--muted);font-size:13px;margin-top:36px;text-align:center}
 @media(max-width:640px){.grid,.top3{grid-template-columns:1fr}h1{font-size:30px}.hero{padding:20px}}
+
+.masthead{position:relative;overflow:hidden;background:#1a1a2e;color:#fff;border-radius:24px;padding:32px 28px;margin:8px 0 20px}
+.masthead::after{content:"AI";position:absolute;right:18px;top:-28px;font-family:"Noto Serif TC",serif;font-size:180px;font-weight:900;color:rgba(255,255,255,.07);line-height:1}
+.masthead h1{color:#fff;margin:0}
+.masthead .sub{color:rgba(255,255,255,.75)}
+.stats{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.stat{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:10px 14px}
+.stat b{display:block;font-size:22px;line-height:1}
+.stat span{font-size:12px;opacity:.8}
+section>h2{font-family:"Noto Serif TC",serif;font-size:24px;margin:0 0 4px;padding:14px 16px;border-radius:14px;color:#fff;background:#6d28d9}
+section:nth-of-type(2)>h2{background:#2563eb}
+section:nth-of-type(3)>h2{background:#ea580c}
+section:nth-of-type(4)>h2{background:#0d9488}
+section:nth-of-type(5)>h2{background:#1a1a2e}
+section:nth-of-type(6)>h2{background:#b45309}
+.grid{counter-reset:card}
+.card{position:relative;padding-top:20px}
+.card::before{counter-increment:card;content:counter(card,decimal-leading-zero);position:absolute;top:12px;right:14px;font-size:28px;font-weight:900;color:#e8e4dc;font-family:"Noto Serif TC",serif}
+.hero{position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-40px;bottom:-60px;width:180px;height:180px;border-radius:50%;background:rgba(255,255,255,.15)}
+.top3 a{position:relative;overflow:hidden}
+.top3 a::before{content:"★";position:absolute;top:10px;right:12px;color:#f59e0b;font-size:18px}
+
 </style>
 </head>
 <body>
 <nav class="daily-nav"><a href="https://kendofox.github.io/daily-hot-topics/">← 首頁</a><a class="active" href="ai.html">AI</a><a href="3c.html">3C</a><a class="disabled">加密貨幣</a><a class="disabled">遊戲</a></nav>
 <div class="wrap">
-<h1>AI 每日熱門回報 2026-12-11</h1>
-<p class="sub">時間窗：2026-12-10 22:00 至 2026-12-11 09:00（台北時間）· 全球範圍 · A / B 限窗內新內容，C / D 為窗前發布、到今早仍延燒</p>
+<div class="masthead"><h1>AI 每日熱門回報 2026-12-11</h1>
+<p class="sub">時間窗：2026-12-10 22:00 至 2026-12-11 09:00（台北時間）· 全球範圍 · A / B 限窗內新內容，C / D 為窗前發布、到今早仍延燒</p><div class="stats"><div class="stat"><b>40</b><span>則熱門內容</span></div><div class="stat"><b>22:00–09:00</b><span>台北時間窗</span></div><div class="stat"><b>5</b><span>則追蹤更新</span></div></div></div>
 <input class="search" id="q" type="search" placeholder="搜尋關鍵字，例如 Duet、Gemini、Nano Banana…"/>
 <div class="hero"><h2>📌 今天最重要的一件事</h2><p><b>Claude Duet 結束研究預覽、取消候補名單，153 國免排隊使用，台灣在內。</b>Anthropic 美東 12/10 13:17／台北 12/11 02:17 宣布。主動式工作助理，會看信箱、行事曆等已連結工具接手任務，預設跑 Claude Opus 5.5；Pro、Max、Ultra、Team 方案可用，歐洲經濟區、英國、瑞士暫時除外，Team 方案 12/17 自動開啟。</p><p><a href="https://claude.com/resources/articles/claude-duet" target="_blank" rel="noopener">看原文 ↗ claude.com</a> · <a href="https://9to5mac.com/2026/12/10/claude-duet-drops-waitlist-expands-to-more-than-150-countries/" target="_blank" rel="noopener">9to5Mac ↗</a></p></div>
 <h2>前三必看</h2>
