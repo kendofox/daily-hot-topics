@@ -12,12 +12,15 @@ Google、OpenAI、DeepSeek 同日在窗內把 AI agent 從聊天推向直接操�
 2. Meta Project Vellum 法院文件曝光：曾規劃買掃多達 2,000 萬本實體書訓練 AI（見 B5）。
 3. Amodei《60 Minutes》訪談後續攻防與 Anthropic 同晚 widgets／Auto 發布（見 B6、B4、E-Anthropic）。
 
-## A 當日社群熱門貼文（目標 10 則，實際可驗證原貼 1 則，缺口 9 則）
+## A 當日社群熱門貼文（目標 10 則，實際可驗證原貼 2 則，缺口 8 則）
 
-缺口原因：窗內 Reddit 熱門串（Astra 幻覺率、Fable 23 小時燒 1,460 美元、Opus 5.6 路由疑雲等）僅見整理站轉述，檢索未取得原貼完整 URL，依通用禁令不以整理文當主連結、亦不引用其宣稱熱度；Threads／FB／IG 依防卡規則未做互動讀取；X 上 OpenAI／DeepSeek 官方貼文僅見二手引用、未取得原貼 URL。故 A 區僅列 1 則可驗證原貼，其餘 9 則照實缺口，不拿舊聞或廣告湊數。
+缺口原因：窗內 Reddit 熱門串（Astra 幻覺率、Fable 23 小時燒 1,460 美元、Opus 5.6 路由疑雲等）僅見整理站轉述，檢索未取得原貼完整 URL，依通用禁令不以整理文當主連結、亦不引用其宣稱熱度；Threads／FB／IG 依防卡規則未做互動讀取；X 上 OpenAI／DeepSeek 官方貼文僅見二手引用、未取得原貼 URL。故 A 區僅列 2 則可驗證原貼（第 2 則為 12/15 上午經 Liao 指出、時區換算後確認在窗內而補收），其餘 8 則照實缺口，不拿舊聞或廣告湊數。
 
 1. Reddit r/codex 用戶 Disa_Bro 讓 GPT-6.3 Astra 重建其發布頁，並與 Claude Fable 5.2 對照時間、token 與成本。2026-12-14 查證（原始發布時間未公開）｜一手（用戶實測）｜熱度：7 net upvotes（檢索顯示）
    https://www.reddit.com/r/codex/comments/1yj53cu/i_asked_gpt63_astra_to_rebuild_its_own_launch_page/
+
+2. Threads 用戶 @zhenzhu600 影片：AI 練習生 Sam 用 GPT-6.3 Astra 只靠搖骰盅的畫面和聲音猜開盅點數，逐幀追蹤盅沿位移、剛體模擬約 1,800 次、聲譜對齊撞擊聲峰加權投票，實拍開出 3 點猜中，作者稱須先餵樣本調參。2026-12-15 02:07 台北（窗內，補收）｜一手原貼｜熱度：728 讚（12/15 10:16 台北讀取時）
+   https://www.threads.com/@zhenzhu600/post/Dg8D2Qrhbpf
 
 ## B 當日全球科技媒體熱門文章（10 則）
 
@@ -114,7 +117,7 @@ Google、OpenAI、DeepSeek 同日在窗內把 AI agent 從聊天推向直接操�
 
 ## 誠實缺口
 
-- A 區實際 1/10、C 區實際 0/10：Reddit 原貼完整 URL 未能由檢索取得，Threads／FB／IG 依防卡規則未做互動讀取，X 官方貼文僅見二手引用；不以媒體／整理站代替原貼、不引用其宣稱熱度。
+- A 區實際 2/10（第 2 則 Threads 聽聲辨骰為 12/15 上午補收）、C 區實際 0/10：Reddit 原貼完整 URL 未能由檢索取得，Threads／FB／IG 依防卡規則未做互動讀取，X 官方貼文僅見二手引用；不以媒體／整理站代替原貼、不引用其宣稱熱度。
 - B 區 10/10 皆窗內，台灣科技媒體窗內合格新稿未檢索到，台灣稿件以 D 區窗前延燒承載。
 - D 區 10/10，含台灣媒體 3 則。
 - E 區 8 家逐項查證：Anthropic、OpenAI、Google、NVIDIA 當晚有發布，Meta／X／Grok／AMD 無重大新發布並寫明。
