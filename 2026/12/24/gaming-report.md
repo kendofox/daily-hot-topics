@@ -40,7 +40,7 @@ Team Cherry 台北 12/23 白天公布《Hollow Knight: Silksong》第二免費�
 9. 國外創作者遊戲短片｜熱度：互動約3,710｜一手｜12/24 05:54 台北｜Daithi De Nogla https://www.instagram.com/reel/DhToy_AIgeY/
 10. 國外創作者遊戲短片｜熱度：互動約2,200｜一手｜12/24 00:30 台北｜Heaven https://www.instagram.com/reel/DhTD0JQuEN9/
 
-說明：分身新查與今早版去重依熱度重排；今早版官方帳號（Meridiem）依新規則排除，低熱度則（49讚以下）被擠出前10。C 區分身未交，保留今早版並照實註明。
+說明：分身新查與今早版去重依熱度重排；今早版官方帳號（Meridiem）依新規則排除，低熱度則（49讚以下）被擠出前10。C 區分身補交7則已合併。
 
 ## A3 X・國外當日社群（目標10，Grok篩後）
 
@@ -65,18 +65,20 @@ Team Cherry 台北 12/23 白天公布《Hollow Knight: Silksong》第二免費�
 
 補充（不計入10則）：Fortnite 官方 X 台北 12/23 22:01 預告 Murder Drones 聯動當晚登場，道具台北 12/24 08:00 前後上架道具商店；原貼連結未核得，僅作線索記錄。
 
-## C 先前持續延燒社群貼文（10，來源地+平台+原始日期，分身未交保留今早版）
+## C 先前持續延燒社群貼文（10，來源地+平台+原始日期，分身補交合併）
 
-1. Nintendo of America 官方 IG 薩爾達真人電影首支預告延燒｜國外・Instagram｜熱度：約760,000讚、11,000留言｜一手（官方）｜12/22 22:13 台北｜Nintendo of America https://www.instagram.com/reel/DhQPK2Xul-m/
-2. 薩爾達電影官方 FB 完整預告延燒｜國外・Facebook｜熱度：約58,000讚、3,600留言｜一手（官方）｜12/22 22:29 台北｜The Legend of Zelda https://www.facebook.com/reel/1696677855582293/
-3. PlayStation 刪聖誕推文炎上圖卡延燒｜國外・Facebook｜熱度：約19,000讚、510留言｜二手（圖卡轉述，慎用）｜12/23 09:34 台北｜Zack Shutt https://www.facebook.com/zackshuttpcs/posts/pfbid02VBTRTaCySG3NWvMUC4MTq3Ejv3zVzxxzsbBbKWrGqZG3XQZGc9voyCrZr5YHXiEYl
-4. 同事件三圖輪播整理延燒｜國外・Instagram｜熱度：約18,000讚、250留言｜二手（圖卡轉述，慎用）｜12/23 13:18 台北｜Hood https://www.instagram.com/p/DhR29htEVtX/
+1. PlayStation 刪聖誕推文炎上圖卡延燒｜國外・Facebook｜熱度：約19,000讚、510留言｜二手（圖卡轉述，慎用）｜12/23 09:34 台北｜Zack Shutt https://www.facebook.com/zackshuttpcs/posts/pfbid02VBTRTaCySG3NWvMUC4MTq3Ejv3zVzxxzsbBbKWrGqZG3XQZGc9voyCrZr5YHXiEYl
+2. 國外創作者遊戲短片延燒｜國外・Instagram｜熱度：互動約18,880｜一手｜12/23 13:49 台北｜Angelo https://www.instagram.com/reel/DhR6hU3MvTL/
+3. 國外創作者遊戲短片延燒｜國外・Instagram｜熱度：互動約18,067｜一手｜12/23 12:41 台北｜MISS DIYA https://www.instagram.com/reel/DhRycjiqzR2/
+4. PlayStation 刪聖誕推文同事件三圖輪播整理延燒｜國外・Instagram｜熱度：約18,000讚、250留言｜二手（圖卡轉述，慎用）｜12/23 13:18 台北｜Hood https://www.instagram.com/p/DhR29htEVtX/
 5. 實況主尼克星「GTA6 無限加班」抖內延時挑戰延燒｜台灣・Instagram｜熱度：約14,000讚、81留言｜一手｜12/22 20:59 台北｜尼克星 https://www.instagram.com/reel/DhQG2M6x317/
-6. 原神官方 FB 揭曉新角色萍嫲立繪延燒｜台灣・Facebook｜熱度：約6,100讚、260留言｜一手（官方）｜12/22 12:03 台北｜原神 https://www.facebook.com/Genshinimpact.tw/posts/pfbid032FK8v9wSmPUNzXq1s6Vu3Va7yo1QL9ydeS4jnY6H359AXdvRUGzHaU1c7LWk5Pacl
-7. 台灣玩家貼 PS5 三型號官方售價比價截圖，留言熱議黃牛與缺貨｜台灣・Facebook｜熱度：160讚、110留言｜一手｜12/23 11:45 台北｜簡壯霖 https://www.facebook.com/groups/637079144893061/permalink/1608907394376893/
-8. 台灣卡普空官方 FB《ROCKMAN DUAL OVERRIDE》台北國際電玩展2027宣傳圖｜台灣・Facebook｜熱度：74讚、3留言｜一手（官方）｜12/23 11:00 台北｜台灣卡普空 CAPCOM TW https://www.facebook.com/CapcomTW/posts/pfbid029SppHQq7CKWAPdGZcxHpfBWUTRbzstHpsWH2Pd5WtnTHFEbm7CwvuhH4FEFUsouRl
-9. PlayStation New Zealand 官方 IG PS Plus 遊戲目錄新增宣傳圖｜國外・Instagram｜熱度：63讚、5留言｜一手（官方）｜12/23 11:27 台北｜PlayStation New Zealand https://www.instagram.com/p/DhRqS0kuRag/
-10. 台北國際電玩展官方 FB GAME STAR 2027 投票倒數，12/24 14:00 截止｜台灣・Facebook｜熱度：25讚、1留言｜一手（官方）｜12/23 14:00 台北｜台北國際電玩展 https://www.facebook.com/taipeigameshow/posts/pfbid0kguqhy6xvVSeqmTP57PsYEddTDAAEvNNTWqKu652Vg8K2ozNHNxTrmNjkhRup68dl
+6. 國外創作者遊戲短片延燒｜國外・Instagram｜熱度：互動約6,437｜一手｜12/23 18:15 台北｜Captain MLBB https://www.instagram.com/reel/DhSYko9pss9/
+7. 國外創作者遊戲短片延燒｜國外・Instagram｜熱度：互動約5,409｜一手｜12/23 15:54 台北｜chijjihu https://www.instagram.com/reel/DhSIsQ9BDs5/
+8. 台灣創作者遊戲短片延燒｜台灣・Instagram｜熱度：互動約3,100｜一手｜12/23 20:19 台北｜張廉傑RJ https://www.instagram.com/reel/DhSm3YHx_OA/
+9. 國外創作者遊戲短片延燒｜國外・Instagram｜熱度：互動約2,100｜一手｜12/23 21:28 台北｜Kathleen Loserfruit https://www.instagram.com/reel/DhSu8WRPdUB/
+10. 國外創作者遊戲短片延燒｜國外・Instagram｜熱度：互動約2,007｜一手｜12/23 14:50 台北｜Lui https://www.instagram.com/reel/DhSBYYpRxCq/
+
+說明：分身 C 補交7則與今早版去重依熱度重排；今早版官方帳號（Nintendo、原神、Capcom TW、PlayStation NZ、台北國際電玩展）依新規則排除。
 
 ## D 先前持續延燒媒體文章（10，原始日期）
 
