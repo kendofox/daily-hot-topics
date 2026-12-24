@@ -1,5 +1,5 @@
 # 網路每日熱門回報 2026-12-24
-
+【2026-12-24 下午新規則重出】A1/A2/C 已合併分身分工第一跑新查候選與今早版原貼，去重依互動熱度重排各取前10（A1 不足照實標缺口）；B/D/E/F 與 X 區保留今早版。選文規則：個人帳號不論身分粉絲只看貼文熱度，媒體/官方/品牌/節目與廣告業配抽獎排除，純搬運標轉發。
 時間窗 2026-12-23 22:00–2026-12-24 08:00 Asia/Taipei，全球、網路生活、不要政治。主軸：平安夜前夜全球聖誕迷因（Christmas Eve Eve、24/25/26、最後一刻採買）洗版；台灣窗內 IG/Threads/FB 高熱原貼經兩輪加強仍未核實到可用者，台灣熱度主要在窗前交換禮物玩法與 PTT/Dcard 舊文延燒。計數：A1 0/10、A2 10/10、A3 1/10、A4 0/10、B 10、C 10、D 10、E 10 平台（有原貼 6、當晚無熱門話題 4）、F 10。主連結皆平台原始貼文，媒體整理社群熱門者僅作線索不收；時間皆台北，熱度查不到寫未公開。
 
 ## 今天最重要的一件事
@@ -10,28 +10,31 @@
 2. 《六人行》Phoebe「Happy Christmas Eve, Eve!」片段延燒｜熱度：讚 170,000、留言 240｜二手（影集片段）｜12/23 17:04 台北｜IG @memezar https://www.instagram.com/reel/DhSQ11Us-d0/
 3. Chipotle 品牌自嘲：聖誕老人背 Chipotle 袋被抓包「caught u」｜熱度：讚 4,400｜一手・官方（品牌惡搞）｜12/24 01:24 台北｜IG @chipotle https://www.instagram.com/p/DhTJ7aZSllD/
 
-## A1 台灣當日社群原貼（IG/Threads/FB台灣，目標10，實際9/10降標補位）
-1. 台灣用戶分享聖誕商場打卡照，平安夜前清晨引發大量留言互動｜熱度：讚550 留言270｜一手（用戶原貼）｜12/24 06:00 台北｜作者 雨揚樂活家族Yu Young https://www.facebook.com/YohoFans/posts/pfbid0GcG9NpP3zCT6ph8jUpLxVt7Qdw4j2JHHahPYEie8gNHfbTMFFhJe1mRfUb9vfn6bl
-2. 米津玄師台北大巨蛋演唱會應援貼紙實體公開，歌迷約當天交換領取（Threads趨勢「米津玄師」1K posts）｜熱度：讚196｜一手（用戶原貼）｜12/23 23:32 台北（連接器美西時間換算）｜作者 @biuuo0 https://www.threads.com/@biuuo0/post/DhS9SrLmYrx
-3. 台灣用戶解析當晚 LINE Pay 打不開疑因 DNS 封鎖名單誤擋 AWS CloudFront、20:00後陸續恢復（Threads趨勢「DNS RPZ」574 posts）｜熱度：讚3｜一手（用戶解析，官方說明未見）｜12/23 23:14 台北（連接器美西時間換算）｜作者 @dr.midnight_2400 https://www.threads.com/@dr.midnight_2400/post/DhS7RotEtYf
-4. 高雄聖誕生活節宇宙人現場演出，台灣用戶稱聽到落淚（Threads趨勢396 posts）｜熱度：讚13｜一手（用戶原貼）｜12/23 23:36 台北（連接器美西時間換算）｜作者 @hankshuanghuang https://www.threads.com/@hankshuanghuang/post/DhS9yJgEkxw
-5. 平安夜清晨台灣用戶笑稱這天適合翹班、平安平靜度過｜熱度：讚10 留言4｜一手（用戶原貼）｜12/24 06:45 台北｜作者 沛 @anne.880329 https://www.threads.com/@anne.880329/post/DhTu2DXk3ZA
-6. 全家福袋開箱組合被嫌比去年爛，邀大家曬組合（Threads趨勢「全家福袋」238 posts）｜熱度：讚1｜一手（用戶原貼）｜12/24 01:01 台北（連接器美西時間換算）｜作者 @cind98765 https://www.threads.com/@cind98765/post/DhTHgdtH2Tb
-7. 平安夜前夜下班小酌放鬆，笑稱明天要乖乖一整天｜熱度：讚1 留言1｜一手（用戶原貼）｜12/23 22:15 台北｜作者 王小酒 @iqo51687 https://www.threads.com/@iqo51687/post/DhS0b7uDIhY
-8. 聖誕假期行程排滿：生日練團、平安夜練球、聖誕節上班的無奈分享｜熱度：未公開｜一手（用戶原貼）｜12/23 22:56 台北｜作者 Drake @drake.revive https://www.threads.com/@drake.revive/post/DhS5JRTkruf
-9. 全家福袋開2包皆銘謝惠顧，笑稱要去拜土地公｜熱度：讚0｜一手（用戶原貼，降標補位）｜12/24 07:44 台北｜作者 芸 @yun_0403_ https://www.threads.com/@yun_0403_/post/DhT1naHo4Hx
+## A1 台灣當日社群原貼（IG/Threads/FB台灣，目標10，分身網路新查合併）
+分身分工第一跑（網路分身）新查 10 則與今早版 9 則合併去重（雨揚樂活家族同則，熱度更新）依熱度取前10；前段熱度夠，後半偏弱照實標示。分身查過日常/美食/聖誕/藝人/寵物/夜市/早餐/通勤及 Dcard 熱門、PTT 熱門看板、Threads 台灣趨勢；今早版 Threads 趨勢原貼（米津玄師等）一併合併。
+1. 歌手鶴 The Crane 個人專場的一天 vlog｜熱度：讚約4600 留言未確認｜一手（個人帳號，分身新查）｜12/23 22:45 台北｜作者 鶴 The Crane https://www.instagram.com/reel/DhS3ZE9Oj6g/
+2. 創作者深夜到民雄餐廳吃合菜｜熱度：讚約2500 留言34｜一手（分身新查）｜12/23 23:03 台北｜作者 張譯 Eddy https://www.facebook.com/reel/29959734963620942/
+3. 台灣用戶商場聖誕樹前節日照引發大量留言｜熱度：讚約940 留言380｜一手（分身新查合併）｜12/24 06:00 台北｜作者 雨揚樂活家族 Yu Young https://www.facebook.com/YohoFans/posts/pfbid0GcG9NpP3zCT6ph8jUpLxVt7Qdw4j2JHHahPYEie8gNHfbTMFFhJe1mRfUb9vfn6bl
+4. 藝人健身加美食的一日紀錄｜熱度：讚約720 留言34｜一手（個人帳號，分身新查）｜12/23 23:06 台北｜作者 施易男 Eli Shih https://www.facebook.com/eliclub/posts/pfbid02BvSGfvJk1BJV8Dfb9t2Cn3Aq8K5ANCsYt7Ygs4C9UrtfhQ3VBkDXWHqEXnfECpNGl
+5. 米津玄師台北大巨蛋演唱會應援貼紙實體公開，歌迷約當天交換領取｜熱度：讚196｜一手（Threads趨勢原貼）｜12/23 台北｜作者 @biuuo0 https://www.threads.com/@biuuo0/post/DhS9SrLmYrx
+6. 鹹水雞攤夜市日常（小店家，邊界案例）｜熱度：讚約150 留言未確認｜一手（分身新查）｜12/24 07:36 台北｜作者 雞の兄弟 https://www.instagram.com/reel/DhT0loiu1MY/
+7. 台灣全家便利商店生活照｜熱度：讚約120 留言30｜一手（分身新查）｜12/23 22:40 台北｜作者 希安の日常 https://www.facebook.com/shiann0823/posts/pfbid02cPocBgUVF7ExyTJ53cUPZ5g5vUYgb8UFgkezMK7mBzWUShVCW7iQNDyvc9XVS7bl
+8. 蛋餅早餐特寫｜熱度：讚49 留言28｜一手（分身新查）｜12/24 07:18 台北｜作者 方雅鈴 https://www.threads.com/@love_struck_ultraman/post/DhTyk3yEnQ2
+9. 朋友聖誕夜出遊合照｜熱度：讚33 留言未確認｜一手（分身新查）｜12/23 23:17 台北｜作者 ashleychengtw https://www.instagram.com/p/DhS7iiMAOrC/
+10. 情侶窩被子玩抽紙條遊戲｜熱度：讚24 留言未確認｜一手（分身新查）｜12/24 07:31 台北｜作者 家瑄 https://www.instagram.com/reel/DhTzLipvvna/
 
-## A2 全球當日社群原貼（IG/Threads/FB國外，目標10）
-1. 九格聖誕迷因合輯（Grinch 梗 AI 支出、冷白燈吐槽等）｜熱度：讚 39,000、留言 36｜一手｜12/24 00:53 台北｜全球・IG @diet_prada https://www.instagram.com/p/DhTGj7Rn9X_/
-2. 八格聖誕迷因合輯（收到拼圖暴怒、聖誕襪失望等）｜熱度：讚 5,700、留言 4｜一手｜12/23 22:00 台北｜全球・IG @friday.beers https://www.instagram.com/p/DhSyxfKmIa4/
-3. 三隻家貓配音「Holiday Homicide」喜劇短劇｜熱度：讚 5,300、留言 28｜一手｜12/24 02:12 台北｜全球・IG @drennondavis https://www.instagram.com/reel/DhTPaYAP50q/
-4. Chipotle 聖誕老人背品牌袋被抓包品牌惡搞｜熱度：讚 4,400｜一手・官方（品牌惡搞）｜12/24 01:24 台北｜全球・IG @chipotle https://www.instagram.com/p/DhTJ7aZSllD/
-5. 迷你聖誕老人裝牽小馬賀節 Reel｜熱度：讚 2,800、留言 62｜一手｜12/24 03:50 台北｜全球・IG @jakemnodar https://www.instagram.com/reel/DhTarf6Rcd6/
-6. BabyCentre UK 聖誕育兒迷因｜熱度：讚 1,800、留言 160｜一手・官方（品牌惡搞）｜12/24 02:42 台北｜全球・FB BabyCentreUK https://www.facebook.com/BabyCentreUK/posts/pfbid028bgTTSqdGdBytSmBuAxyFqav6jjqgZpSi9M3vo36mCLdktW9PnbbdXcn5KjSZSN4l
-7. 六格聖誕迷因 carousel（《六人行》開場）｜熱度：讚 1,300、留言 2｜一手｜12/24 04:18 台北｜全球・IG @girlyzar https://www.instagram.com/p/DhTd9tplgUb/
-8. 平安夜最後一刻男人排隊買卡片禮物喜劇 Reel｜熱度：讚 1,300、留言 75｜一手｜12/24 02:32 台北｜全球・FB Aketton https://www.facebook.com/reel/1204333722523582/
-9. 黑貓聖誕裝「Happy Crismus」合輯｜熱度：讚 1,000、留言 29｜一手｜12/24 02:46 台北｜全球・IG @ivantheeyeless https://www.instagram.com/reel/DhTTGqlTrrD/
-10. 《Empire》Lucious 與聖誕老人迷因圖｜熱度：讚 580、留言 14｜一手｜12/24 05:01 台北｜全球・FB Cedric The Entertainer https://www.facebook.com/cedrictheentertainer/posts/pfbid02TA4CNwWMH6ZvJ48M9y23fguutAevohv6QCKigTGE6U7x5fa6uGPri89TyAv7MnRMl
+## A2 全球當日社群原貼（IG/Threads/FB國外，目標10，分身網路新查合併）
+分身新查 10 則與今早版合併依熱度取前10；個人帳號不論身分只看熱度，名人照收。
+1. Priyanka Chopra 客廳聖誕佈置下看一群人玩交換禮物｜熱度：讚約80000 留言300｜一手（名人個人帳號，分身新查）｜12/24 05:20 台北｜作者 Priyanka Chopra https://www.instagram.com/reel/DhTk19HthV8/
+2. 韓國藝人五人倒立拼成「人體聖誕樹」｜熱度：讚約69000 留言約1100｜一手（分身新查）｜12/23 23:25 台北｜作者 Lee Donghae／HARU https://www.instagram.com/reel/DhS8QfRPIkP/
+3. 九格聖誕迷因合輯（Grinch 梗等）｜熱度：讚39000 留言36｜一手｜12/24 台北 https://www.instagram.com/p/DhTGj7Rn9X_/
+4. 日本藝人卡通動物聖誕樹動畫賀圖｜熱度：讚約31000 留言約1600｜一手（分身新查）｜12/23 23:00 台北｜作者 増田貴久 Takahisa Masuda https://www.instagram.com/p/DhS5nnAHy8N/
+5. 兩隻狗惡整聖誕老人的喜劇短片｜熱度：讚約22000 留言500｜一手（分身新查）｜12/24 06:38 台北｜作者 AGuyandAGolden https://www.instagram.com/reel/DhTt-vgO_JG/
+6. 三位朋友穿醜聖誕毛衣拍搞笑聖誕卡照｜熱度：讚約19000 留言31｜一手（分身新查）｜12/24 06:28 台北｜作者 blesiv https://www.instagram.com/reel/DhTsyoSx28p/
+7. 巴哥犬被包成聖誕禮物｜熱度：讚約17000 留言310｜一手（分身新查）｜12/24 03:09 台北｜作者 Loulou the Pug https://www.instagram.com/reel/DhTV_7hPHRO/
+8. 狗狗盯著樹下禮物、配音抱怨不能拆｜熱度：讚約14000 留言200｜一手（分身新查）｜12/24 06:14 台北｜作者 RxCKSTxR https://www.instagram.com/reel/DhTrIpuRXSU/
+9. 一人分飾多角演聖誕前零售業日常｜熱度：讚約11000 留言未確認｜一手（分身新查）｜12/23 23:21 台北｜作者 Holly Laing https://www.instagram.com/reel/DhS71WxxyDs/
+10. 足球員聖誕假期第4天 vlog｜熱度：讚約9600 留言14｜一手（分身新查）｜12/24 03:00 台北｜作者 Ffion Morgan https://www.instagram.com/reel/DhTVHpNzjtt/
 
 ## A3 X・國外當日原貼（目標10，Grok篩後）
 1. 問用 meme／GIF 表示 2026 年如何（降標，Grok 線索核對）｜熱度：讚 179、轉發 28、瀏覽 11,663｜一手｜12/24 06:39 台北｜X・國外 @_VALKlNG https://x.com/_VALKlNG/status/2135867851684634836
@@ -52,17 +55,18 @@
 9. Listo para el 24（睡在平安夜 outfit 旁）TikTok 起源、Reels/Shorts 延燒至 12/23 夜｜熱度：未公開（線索稱起源貼瀏覽 655,986，12/05）｜二手（趨勢線索，原貼未取得）｜12/24 08:00 台北｜TikTok/IG/YouTube・TikTok（無原貼）https://www.tiktok.com/
 10. 平安夜還在上班／請假攻略台灣 IG 與全球上班迷因對照延燒｜熱度：未公開｜一手｜12/23 20:12 台北｜IG/FB・IG @iamchenzhiwei988 https://www.instagram.com/p/DhSmYIUD2MB/
 
-## C 先前原貼持續延燒（10，來源地+平台+原始日期）
-1. [國外・IG]《六人行》Christmas Eve Eve 片段延燒｜熱度：讚 170,000、留言 240｜二手｜12/23 17:04 台北｜國外・IG @memezar https://www.instagram.com/reel/DhSQ11Us-d0/
-2. [國外・IG] Cosmopolitan UK《六人行》Eve Eve 劇照延燒｜熱度：讚 100,000、留言 31｜二手｜12/23 18:00 台北｜國外・IG @cosmopolitanuk https://www.instagram.com/p/DhSJhLPH4Vk/
-3. [台灣・IG] 陳知微「明天請不請假？請 1 天休 4 天」平安夜上班攻略｜熱度：未公開｜一手｜12/23 20:12 台北｜台灣・IG @iamchenzhiwei988 https://www.instagram.com/p/DhSmYIUD2MB/
-4. [台灣・IG] 帕米貝可店員複誦訂單爆紅 Reel 延燒｜熱度：讚 55,000、留言 720｜一手・官方｜12/22 16:19 台北｜台灣・IG @palmier_bakery https://www.instagram.com/reel/DhPmkZGzygq/
-5. [台灣・Threads] mjfcao 限動截圖九宮格自嘲語錄延燒｜熱度：讚 22,000、留言 88｜二手｜12/22 11:28 台北｜台灣・Threads @lee.116.08 https://www.threads.com/@lee.116.08/post/DhPFk1jiGog
-6. [台灣・IG] 孫沁岳扮聖誕老人闖台灣公寓喜劇 Reel 延燒｜熱度：讚 17,000、留言 62｜一手｜12/22 17:08 台北｜台灣・IG @yorkesun https://www.instagram.com/reel/DhPsVy4ukcp/
-7. [國外・IG] 聖誕週上班文字迷因延燒｜熱度：讚 44,000、留言 34｜一手｜12/23 00:47 台北｜國外・IG @mytherapistsays https://www.instagram.com/p/DhQg9AHNjgy/
-8. [台灣・PTT] 聖誕節沒人約烤肉問卦延燒｜熱度：未公開｜一手｜12/22 02:43 台北｜台灣・PTT Gossiping FL5566 https://www.ptt.cc/bbs/Gossiping/M.1797878630.A.B71.html
-9. [台灣・PTT] 八卦不如脆自嘲文延燒｜熱度：未公開｜一手｜12/23 14:59 台北｜台灣・PTT Gossiping IslamicState https://www.ptt.cc/bbs/Gossiping/M.1798009176.A.7A0.html
-10. [台灣・Dcard] 聖誕交換禮物推薦清單延燒｜熱度：未公開｜一手｜12/06 前後台北｜台灣・Dcard 閒聊板 https://www.dcard.tw/f/talk/p/262550647
+## C 先前原貼持續延燒（10，來源地+平台+原始日期，分身網路新查合併）
+分身新查 10 則與今早版合併依熱度取前10；Cosmopolitan UK（媒體）與帕米貝可（店家官方）依新規則排除。
+1. 機場重逢、穿聖誕裝的小狗迎接延燒｜熱度：讚約250000 留言320｜一手（分身新查）｜來源地：國外・平台：IG｜原始日期 12/23 10:32 台北｜作者 Jessica Woo https://www.instagram.com/reel/DhRjiXnoqN5/
+2. 《六人行》Christmas Eve Eve 片段延燒｜熱度：讚170000 留言240｜二手（片段轉貼）｜來源地：國外・平台：IG｜原始日期 12/23 台北 https://www.instagram.com/reel/DhSQ11Us-d0/
+3. 周杰倫與伴侶在聖誕樹間的夜間合照延燒｜熱度：讚約130000 留言660｜一手（名人個人帳號，分身新查）｜來源地：台灣・平台：IG｜原始日期 12/23 19:57 台北｜作者 Jay Chou 周杰倫 https://www.instagram.com/p/DhSkr3_k9VR/
+4. 聖誕週上班文字迷因延燒｜熱度：讚44000 留言34｜一手｜來源地：國外・平台：IG｜原始日期 12/23 00:47 台北 https://www.instagram.com/p/DhQg9AHNjgy/
+5. 室內聖誕派對合照集延燒｜熱度：讚約41000 留言110｜一手（分身新查）｜來源地：國外・平台：IG｜原始日期 12/23 15:19 台北｜作者 Krishna Jackie Shroff https://www.instagram.com/p/DhSE5RUDI8P/
+6. 王陽明家庭、友情與旅行的人生回顧延燒｜熱度：讚約30000 留言20｜一手（分身新查）｜來源地：台灣・平台：IG｜原始日期 12/23 21:45 台北｜作者 Sunny Wang 王陽明 https://www.instagram.com/p/DhSxDQSkmQf/
+7. 限動截圖九宮格自嘲語錄延燒｜熱度：讚22000 留言88｜二手｜來源地：台灣・平台：Threads｜原始日期 12/22 台北｜作者 mjfcao @lee.116.08 https://www.threads.com/@lee.116.08/post/DhPFk1jiGog
+8. 日本藝人穿精靈卡煙囪搞笑毛衣的聖誕照延燒｜熱度：讚約21000 留言69｜一手（分身新查）｜來源地：國外・平台：IG｜原始日期 12/23 14:22 台北｜作者 松尾駿 https://www.instagram.com/p/DhR-LLFRWfZ/
+9. 日本主播端著聖誕甜點盤的合照延燒｜熱度：讚約21000 留言71｜一手（分身新查）｜來源地：國外・平台：IG｜原始日期 12/23 15:17 台北｜作者 永島優美 https://www.instagram.com/p/DhSEpwBmcHF/
+10. 羅時豐朋友起鬨要親一下的搞笑互動延燒｜熱度：讚約19000 留言170｜一手（分身新查）｜來源地：台灣・平台：IG｜原始日期 12/23 17:57 台北｜作者 羅時豐 https://www.instagram.com/reel/DhSVpXztwfL/
 
 ## D 先前話題後續發展（10，新原貼/當事人品牌官方回應原貼，不要媒體回顧）
 1. Christmas Eve Eve：昨日聖誕上班迷因後，12/23 轉《六人行》Eve Eve 梗爆發（見 B-1、C-1）｜熱度：讚 350｜一手｜12/23 23:21 台北｜國外・IG @crunch.e.leaves https://www.instagram.com/p/DhS79h7h1AB/

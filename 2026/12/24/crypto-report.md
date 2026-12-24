@@ -1,5 +1,5 @@
 # 加密貨幣每日熱門回報 2026-12-24
-時間窗 2026-12-23 22:00–2026-12-24 08:00 Asia/Taipei，全球；所有時間換算台北。主軸：昨日 Anthropic 量子筆記引發 BTC 站回 $48,000、ZEC 飆漲的反彈降溫，BTC 回落至約 $47,200，核心 PCE 偏熱、週二 BTC ETF 再淨流出約 $7,730 萬、恐懼貪婪降至 10；土耳其 Paribu 熱錢包被盜約 $1,360 萬（非 1.36 億）後已恢復提領。A1 1/10、A2 10/10、A3 2/10、A4 0/10、B/C/D 各 10/10。媒體整理社群文不收；廣告/USDT 買賣廣告/抽獎排除。
+時間窗 2026-12-23 22:00–2026-12-24 08:00 Asia/Taipei，全球；所有時間換算台北。主軸：昨日 Anthropic 量子筆記引發 BTC 站回 $48,000、ZEC 飆漲的反彈降溫，BTC 回落至約 $47,200，核心 PCE 偏熱、週二 BTC ETF 再淨流出約 $7,730 萬、恐懼貪婪降至 10；土耳其 Paribu 熱錢包被盜約 $1,360 萬（非 1.36 億）後已恢復提領。A1 1/10、A2 10/10、A3 2/10、A4 0/10、B/C/D 各 10/10。媒體整理社群文不收；廣告/USDT 買賣廣告/抽獎排除。【2026-12-24 下午新規則重出】A1/A2/C 已合併分身分工第一跑新查候選與今早版原貼，去重依互動熱度重排各取前10（A1 不足照實標缺口）；B/D/E/F 與 X 區保留今早版。選文規則：個人帳號不論身分粉絲只看貼文熱度，媒體/官方/品牌/節目與廣告業配抽獎排除，純搬運標轉發。
 
 ## 今天最重要的一件事
 量子緩解反彈退潮：BTC 自週二高點約 $49,500 回落、截稿約 $47,218，美國核心 PCE 創三年高壓抑風險偏好，週二現貨 BTC ETF 淨流出 $7,730 萬、ETH ETF 流出 $3,250 萬，恐懼貪婪 10 極度恐懼，反彈主要靠空單擠壓而非資金回流。熱度：未公開｜二手｜12/24 00:18 台北｜TradingNEWS https://www.tradingnews.com/news/bitcoin-btc-usd-at-46684-eyes-51100-usd-target-405m-crypto-shorts-liquidate
@@ -19,24 +19,31 @@
 | XRP | $0.7735 | +1.3% | $1.6B | 2026-12-24 04:50 |
 來源（CoinGecko top-250 feed 經 Lanova 整理，2026-12-23 20:50 UTC；不預測）：https://lanovacrypto.com/outlook/
 
-## A1 台灣當日社群（IG/Threads/FB台灣，目標10）3/10（缺7，降標）
-1. 林一三談土耳其 Paribu 被駭（貼文稱 1.36 億美元，經查證實為約 $1,360 萬，見前三第2則更正）並問台灣交易所是否安全。熱度：未公開｜一手｜12/23 23:15 台北｜林一三 https://www.instagram.com/p/DhS7WKfjibn/
-（Fortune Insight FB 12/23 22:00 讚13 為媒體帳號，依規則排除 A 區；其餘大量 USDT 買賣廣告排除。第二輪見誠實缺口。）
+## A1 台灣當日社群（IG/Threads/FB台灣，目標10，分身球球新查合併，整體非常弱）
+分身分工第一跑（球球）新查 10 則與今早版合併依熱度取前10；最高互動僅9，補查一輪仍無總互動達30的台灣個人貼文，照實標示不硬湊。球球查過 IG/Threads/FB，中文關鍵字含加密貨幣、比特幣、幣圈、BTC、ETH、爆倉、量子、幣安、合約、多單空單、抄底套牢、山寨幣空投、USDT、以太坊質押等，英文含 Bitcoin crypto、Ethereum XRP、Solana memecoin 等；今早版策略群招募截圖依廣告排除。
+1. 台灣用戶 Binance 背板合照｜熱度：互動9｜一手（分身新查）｜12/23 22:47 台北｜作者 蕭禾秦 https://www.facebook.com/foxhsiao.1116/posts/pfbid0322ePwt2gvBi6fcqJMuyvF2NuRWHsgZzY3banwg8rZhjuGhuJYheiybUMRVmBSRLal
+2. 用戶每6小時買20U比特幣第3天翻正｜熱度：互動5｜一手（分身新查）｜12/24 01:53 台北｜作者 MrTing https://www.instagram.com/reel/DhTNSpuzGQE/
+3. 用戶盤前簡報｜熱度：互動2｜一手（分身新查）｜12/24 07:46 台北｜作者 浩瀚財經小murmur https://www.facebook.com/reel/1222800750301581/
+4. 用戶在玩股網看比特幣月線｜熱度：互動1｜一手（分身新查）｜12/23 22:37 台北｜作者 Morris Liu https://www.facebook.com/morris448/posts/pfbid029xK3e8cFrcT8xSPN8uCAMn5rDqUvZBcGJ35gwpFZnXEGJjoesTNCnq5DMmwfHVTPl
+5. 用戶盤前分析｜熱度：互動1｜一手（分身新查）｜12/24 07:46 台北｜作者 Swiss Chen https://www.facebook.com/reel/2740290193090353/
+6. 用戶問聖誕行情｜熱度：未確認｜一手（分身新查）｜12/23 22:00 台北｜作者 魚董 https://www.instagram.com/p/DhSyuwTnyYt/
+7. 用戶警告比特幣急拉價格缺口｜熱度：未確認｜一手（分身新查）｜12/23 23:53 台北｜作者 Daniel aka小丹 https://www.instagram.com/p/DhS_sZ5mAAx/
+8. 用戶轉貼 Claude crypto-notes 截圖（轉發）｜熱度：未確認｜轉發（分身新查）｜12/24 01:05 台北｜作者 德魯君 https://www.threads.com/@cbandrew2030/post/DhTH3jeEldl
+9. 用戶談以太坊與比特幣差別｜熱度：未確認｜一手（分身新查）｜12/24 06:45 台北｜作者 林文 https://www.facebook.com/reel/2640372243112919/
+10. 林一三談土耳其 Paribu 被駭（金額經查證更正，見前三）｜熱度：未公開｜一手｜12/23 台北｜作者 林一三 https://www.instagram.com/p/DhS7WKfjibn/
 
-2. 中文用戶逐日回顧12月中BTC自42,500反彈至47,400後回落走勢（來源地未完全核實，降標）｜熱度：未公開｜一手（用戶分析）｜12/23 23:24 台北｜作者 土木中登勇闯币圈 @swan.pump https://www.threads.com/@swan.pump/post/DhS8YtRg1RD
-3. 中文加密社群轉貼策略群招募截圖，窗內台灣相關討論稀少下的降標收錄（來源地未完全核實）｜熱度：讚1｜二手（用戶轉貼）｜12/23 22:17 台北｜作者 Chris說加密 @chrissawa_ https://www.threads.com/@chrissawa_/post/DhS0o_1GGGB
-
-## A2 全球當日社群（IG/Threads/FB國外，目標10）10/10
-1. Traderdost「BTC Wednesday Check」分析比特幣是否突破擠壓、日線仍低高點下降趨勢。熱度：讚40、留言74｜一手｜12/23 22:41 台北｜Traderdost https://www.facebook.com/reel/1832654588021431/
-2. marketsclock Polymarket 小時更新：BTC 12/23 觸 $48,000 市場機率一小時跌 19 個百分點。熱度：未公開｜一手｜12/23 22:42 台北｜marketsclock https://www.instagram.com/reel/DhS3f3PBc9o/
-3. Kryptoca 12/23 市場回顧：BTC 週二高 $49,588、收近 $48,034 後回落約 $46,900。熱度：未公開｜一手｜12/23 22:01 台北｜Kryptoca.com https://www.facebook.com/kryptoca/posts/pfbid02pdGb7kzeYn9mUA1M1ZBtWoDMYBe2Hir7jBofk8Php627KRrcVpwwkqQAz4YynAiTl
-4. Crypto Live Plus 動畫快訊稱 BTC 12/23 約 $46,369、24h 漲約 2.27%。熱度：未公開｜一手｜12/23 23:14 台北｜Crypto Live Plus https://www.facebook.com/reel/1178023301617872/
-5. Terminal Cripto 分析 BTC 在美國 PCE/GDP 數據後走勢，稱此前三小時跳漲 9% 迎首測。熱度：未公開｜一手｜12/24 00:58 台北｜terminalcripto https://www.instagram.com/reel/DhTHC-7OndL/
-6. Silver First／Summit Thesis 回顧 BTC 箱體 $44,640–45,917 約 21 小時後兩小時急漲近 9%。熱度：讚4｜一手｜12/24 01:08 台北｜Silver First https://www.facebook.com/reel/4665628107007272/
-7. Hafiz Shehzi 烏爾都語市場更新談 BTC 價位與買賣水準（畫面價格與主流報價有出入，僅作社群熱度）。熱度：讚15、留言1｜一手｜12/24 01:19 台北｜Hafiz Shehzi https://www.facebook.com/groups/infinitychainofficial/permalink/1814100309849201/
-8. Ramesh Kodai 聖誕主題快訊：BTC $46,900 跌 3.22%，此前衝 $49,588 被拒。熱度：未公開｜一手｜12/24 01:34 台北｜Ramesh Kodai https://www.facebook.com/reel/1689564016234681/
-9. LevelLoop「Evening Verdict」：BTC 日收 $47,058、較週二跌 2.03%。熱度：未公開｜一手｜12/24 03:34 台北｜LevelLoop https://www.facebook.com/reel/1159142433661165/
-10. takahisallc 貼 BTC 行情截圖 $47,085.07、當日跌 $897.52（-1.87%）。熱度：未公開｜一手｜12/24 04:01 台北｜takahisallc https://www.threads.com/@takahisallc/post/DhTcFeAGDr_
+## A2 全球當日社群（IG/Threads/FB國外，目標10，分身球球新查合併）
+分身新查 10 則熱度高於今早版（最高114），合併後取分身前10；個人帳號不論身分只看熱度。
+1. Ian Dunlap 問比特幣近40,000是否好進場（節目片段，個人帳號）｜熱度：互動569｜一手（分身新查）｜12/24 02:11 台北｜作者 Ian Dunlap https://www.instagram.com/reel/DhTMaIwR9LG/
+2. 用戶談比特幣四年週期被打破｜熱度：互動476｜一手（分身新查）｜12/24 04:19 台北｜作者 Somesh https://www.instagram.com/reel/DhTd-1thHM-/
+3. 用戶談比特幣是否觸底（西語）｜熱度：互動465｜一手（分身新查）｜12/24 02:17 台北｜作者 Norberto Giudice https://www.instagram.com/reel/DhTPpnAREdk/
+4. 用戶談比特幣尚無落底確認（葡語）｜熱度：互動363｜一手（分身新查）｜12/24 05:45 台北｜作者 Bernardo Pascowitch https://www.instagram.com/reel/DhTn3iuxECC/
+5. 用戶以「Bitcoin is dead」反諷看多｜熱度：互動297｜一手（分身新查）｜12/23 22:40 台北｜作者 Layah Heilpern https://www.instagram.com/reel/DhS3NJixRuT/
+6. 用戶貼 Binance BTC/USDT 截圖｜熱度：互動約288｜一手（分身新查）｜12/23 23:30 台北｜作者 Ash Crypto https://www.facebook.com/Ashcryptoreal/posts/pfbid0GrgFua1JXeETLurKTYFC3ynnkGMFJFW2JJuToGqsTieFdjNznNFHy24tHgrcva83l
+7. 用戶談比特幣短時間漲約5,000美元｜熱度：互動約214｜一手（分身新查）｜12/24 00:17 台北｜作者 Kanishk Chaudhary https://www.facebook.com/reel/1958431018856871/
+8. 用戶想要綠色聖誕 XRP/BTC/ETH｜熱度：互動205｜一手（分身新查）｜12/24 03:16 台北｜作者 Wendy O https://www.instagram.com/reel/DhTWlFTMeEF/
+9. 用戶相信比特幣將成世界儲備貨幣｜熱度：互動約174｜一手（分身新查）｜12/24 00:14 台北｜作者 Randi Hipper https://www.threads.com/@missteencrypto/post/DhTCDFYnRSp
+10. 用戶貼比特幣一年跌幅截圖｜熱度：互動約139｜一手（分身新查）｜12/24 00:42 台北｜作者 Gary Colón https://www.facebook.com/itsgarycolon/posts/pfbid0333WYiMUK9VB9i5R2RQ5ytEEH7jqXUHTT2s8isrw641BHtEhPrfXph1AjmpvGWfaKl
 
 ## A3 X・國外當日社群（目標10，Grok線索核對）2/10（缺8）
 1. Arthur Hayes 稱某公司股價上漲顯示 AI 交易仍活躍，加密領域建議做多某代幣（Grok 摘要，代幣名未核對不臆測）。熱度：讚118、轉發6、瀏覽28910｜一手（領袖）｜12/24 06:30 台北｜@CryptoHayes https://x.com/CryptoHayes/status/2135865601327505897
@@ -58,17 +65,18 @@
 9. Binance 與 Bybit 宣布下架 FLEXUSDT 股票永續：Bybit 12/25 10:00 UTC、Binance 12/29 結算。熱度：未公開｜二手（官方公告核對）｜12/23 台北（時刻未公開）｜DexSheet https://dexsheet.com/changes/2026-12-23-bybit-and-binance-to-delist-flex-stock-perps-dec-25-and-29/
 10. BlackRock 轉移約 $8,673 萬 BTC/ETH、21,707 ETH 入 Coinbase Prime，未證實出售。熱度：未公開｜二手（Onchain Lens）｜12/23 台北（時刻未公開）｜CryptoNestNews https://www.cryptonestnews.com/news/blackrock-moves-86-7-million-in-bitcoin-and-ethereum-no-sale-confirmed-b63a02bd02
 
-## C 先前持續延燒社群貼文（10，來源地+平台+原始日期）10/10
-1. 鬼才阿水談 BTC $47,922 漲 6.61%。熱度：讚170、留言29｜台灣・FB｜一手｜12/23 08:08 台北｜鬼才阿水 https://www.facebook.com/awater0911/posts/pfbid02JJmXCQFbwYRawc9JWZDxCyTcm2EVYyt1fvua7S7wEAkv5oWon3JbXsq5CE1MNdxyl
-2. Binance 幣安中文 IG 貼 Binance/KGI 等三方 logo 圖。熱度：讚250｜台灣・IG｜一手（官方）｜12/23 11:15 台北｜Binance幣安中文 https://www.instagram.com/p/DhRo9p4E8Ls/
-3. Binance 幣安中文 Threads 同主題貼文。熱度：讚93、留言11｜台灣・Threads｜一手（官方）｜12/23 10:15 台北｜binance.zh https://www.threads.com/@binance.zh/post/DhRiGnvmWUW
-4. bitmomo.id 更新 BTC 約 $47,225、較美股收盤後約低 0.5%。熱度：未公開｜全球・Threads｜一手｜12/23 21:16 台北｜bitmomo.id https://www.threads.com/@bitmomo.id/post/DhStjltkmer
-5. Global Economy 影片稱 BTC 創 2 月以來最佳單日、漲逾 7% 破 $48,000。熱度：未公開｜全球・FB｜一手｜12/23 19:55 台北｜Global Economy https://www.facebook.com/reel/2970903579941598/
-6. CoinDCX 主持人解讀 BTC 隔夜自約 $44,600 漲近 10% 至 $49,580 與量子恐懼。熱度：讚26｜全球・IG｜一手（交易所官方）｜12/23 16:41 台北｜coindcxofficial https://www.instagram.com/reel/DhSOGLrBJ_O/
-7. hackmallory 談 BTC 高 $49,588 後回落約 $47,235。熱度：未公開｜全球・IG｜一手｜12/23 16:28 台北｜hackmallory007 https://www.instagram.com/reel/DhSMrvvha9i/
-8. Aliansi R.A.B.B.I.T 更新 BTC 約 $47,415 漲 5.6%、$50,000 未破。熱度：未公開｜全球・FB｜一手｜12/23 09:18 台北｜Aliansi R.A.B.B.I.T https://www.facebook.com/permalink.php?story_fbid=pfbid02RoKDwahk61DzLiN7H15HSW3zUsXFQrCKidMoiU6HTLi34uRUsduQ8x3C4oBSafY4l&id=100063902162473
-9. Logan Crypto 晨報：BTC 突破 $44,500–46,000 箱體至約 $48,000。熱度：未公開｜全球・FB｜一手｜12/23 08:54 台北｜Logan Crypto https://www.facebook.com/permalink.php?story_fbid=pfbid02QvCoMVr7mUUf6VciCrBb1f1sMMc3QMHF8z6YH5Uw6oDpUJvxkBN42RqabEnpArxtl&id=100089915723281
-10. Invest Crypto with Zion 技術分析：BTC 四小時漲 $4,100 至 $49,500 達 $48,700 目標。熱度：讚1｜全球・FB｜一手｜12/23 10:56 台北｜Invest Crypto with Zion https://www.facebook.com/reel/1887286045916583/
+## C 先前持續延燒社群貼文（10，來源地+平台+原始日期，分身球球新查合併）
+分身新查 5 則與今早版合併依熱度取前10；Binance 幣安中文官方兩則依新規則（品牌官方排除）移除。
+1. Lil Pump 談比特幣面對量子運算脆弱性延燒｜熱度：互動34040｜一手（個人帳號，分身新查）｜來源地：國外・平台：IG｜原始日期 12/23 11:57 台北｜作者 Lil Pump https://www.instagram.com/reel/DhRrmLwuavU/
+2. 用戶談趕在比特幣50,000以下累積延燒｜熱度：互動1104｜一手（分身新查）｜來源地：國外・平台：IG｜原始日期 12/23 19:11 台北｜作者 Augusto Backes https://www.instagram.com/reel/DhSe4nFxQPW/
+3. 用戶比特幣價格圖表延燒｜熱度：互動約750｜一手（分身新查）｜來源地：國外・平台：FB｜原始日期 12/23 12:53 台北｜作者 Scalper King https://www.facebook.com/permalink.php?story_fbid=pfbid02NFTJnnffx2hxfXDhbTJupNcL7JuT8k6wqbEgEYB6BgXTXi6a3ccmHKs2kNLLWJ7Gl&id=61584015726682
+4. 用戶談 XRP 走勢延燒｜熱度：互動約480｜一手（分身新查）｜來源地：國外・平台：FB｜原始日期 12/23 15:41 台北｜作者 Travis Woo https://www.facebook.com/reel/1019660010768594/
+5. 鬼才阿水 Binance BTC 永續合約截圖延燒｜熱度：互動約209（今早版讚170留言29）｜一手（分身新查合併）｜來源地：台灣・平台：FB｜原始日期 12/23 08:08 台北｜作者 鬼才阿水Awater https://www.facebook.com/awater0911/posts/pfbid02JJmXCQFbwYRawc9JWZDxCyTcm2EVYyt1fvua7S7wEAkv5oWon3JbXsq5CE1MNdxyl
+6. CoinDCX 主持人解讀 BTC 隔夜漲近10%與量子恐懼｜熱度：讚26｜一手｜來源地：國外・平台：IG｜原始日期 12/23 台北 https://www.instagram.com/reel/DhSOGLrBJ_O/
+7. 用戶更新 BTC 約 $47,225 行情｜熱度：未公開｜一手｜來源地：國外・平台：Threads｜原始日期 12/23 台北｜作者 bitmomo.id https://www.threads.com/@bitmomo.id/post/DhStjltkmer
+8. 用戶影片稱 BTC 創2月以來最佳單日、漲逾7%破 $48,000｜熱度：未公開｜一手｜來源地：國外・平台：FB｜原始日期 12/23 台北｜作者 Global Economy https://www.facebook.com/reel/2970903579941598/
+9. 用戶談 BTC 高 $49,588 後回落約 $47,235｜熱度：未公開｜一手｜來源地：國外・平台：IG｜原始日期 12/23 台北｜作者 hackmallory https://www.instagram.com/reel/DhSMrvvha9i/
+10. 用戶更新 BTC 約 $47,415 漲5.6%、$50,000 未破｜熱度：未公開｜一手｜來源地：國外・平台：FB｜原始日期 12/23 台北｜作者 Aliansi R.A.B.B.I.T https://www.facebook.com/permalink.php?story_fbid=pfbid02RoKDwahk61DzLiN7H15HSW3zUsXFQrCKidMoiU6HTLi34uRUsduQ8x3C4oBSafY4l&id=100063902162473
 
 ## D 先前持續延燒媒體文章（10，原始日期）10/10
 1. 每日回顧：BTC 漲 5.1% 至 $47,098、恐懼貪婪 10、韓國 Bitmax 擬賣全部 551.5 BTC 換 USDT。熱度：未公開｜二手｜12/23 15:00 台北｜Coinucation http://coinucation.com/news/daily-wrap-2026-12-23

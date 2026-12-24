@@ -1,5 +1,5 @@
 # 3C 每日熱門回報 2026-12-24
-時間窗 2026-12-23 22:00 至 2026-12-24 08:00 Asia/Taipei（全球）；主軸：OPPO A7 Ultra 今日 14:30 中國發表前 12,000mAh 規格全曝光、Galaxy S27 搭載 Exynos 2700 跑分曝光近 S27 Pro、傳聞 iPhone 18 降規引爆料者預言反彈。計數 A1 1/10、A2 10/10、A3 0/10、A4 0/10、B 10、C 10、D 10、E 16 家、F 3。補位步驟：A1 第一輪 social.search 台灣三組查詢（iPhone Samsung 手機開箱／筆電顯卡 3C 新品／手機降價優惠討論，since 2026-12-23）後窗內合格僅 1 則，其餘多零售廣告排除；第二輪改 social.search 全球英文一組（iPhone Samsung Galaxy unboxing／OPPO A7 Ultra／ASUS ROG laptop GPU／MacBook AirPods iPad）補 A2 與 C，A1 降標仍缺 9。Grok 線索檔 3C 段指 X・國外排除抽獎後不足、X・台灣當晚無，browser.search 查 site:x.com 手機與 iPhone Duo／Galaxy S27／OPPO 關鍵詞均核不到窗內原貼，A3／A4 照實標缺口、不拿國外充台灣、未開 grok.com。媒體整理社群熱門不收，熱度查不到寫未公開，傳聞一律標傳聞與可信度，留言層級不讀，所有時間已換算台北。
+時間窗 2026-12-23 22:00 至 2026-12-24 08:00 Asia/Taipei（全球）；主軸：OPPO A7 Ultra 今日 14:30 中國發表前 12,000mAh 規格全曝光、Galaxy S27 搭載 Exynos 2700 跑分曝光近 S27 Pro、傳聞 iPhone 18 降規引爆料者預言反彈。計數 A1 1/10、A2 10/10、A3 0/10、A4 0/10、B 10、C 10、D 10、E 16 家、F 3。補位步驟：A1 第一輪 social.search 台灣三組查詢（iPhone Samsung 手機開箱／筆電顯卡 3C 新品／手機降價優惠討論，since 2026-12-23）後窗內合格僅 1 則，其餘多零售廣告排除；第二輪改 social.search 全球英文一組（iPhone Samsung Galaxy unboxing／OPPO A7 Ultra／ASUS ROG laptop GPU／MacBook AirPods iPad）補 A2 與 C，A1 降標仍缺 9。Grok 線索檔 3C 段指 X・國外排除抽獎後不足、X・台灣當晚無，browser.search 查 site:x.com 手機與 iPhone Duo／Galaxy S27／OPPO 關鍵詞均核不到窗內原貼，A3／A4 照實標缺口、不拿國外充台灣、未開 grok.com。媒體整理社群熱門不收，熱度查不到寫未公開，傳聞一律標傳聞與可信度，留言層級不讀，所有時間已換算台北。【2026-12-24 下午新規則重出】A1/A2/C 已合併分身分工第一跑新查候選與今早版原貼，去重依互動熱度重排各取前10（A1 不足照實標缺口）；B/D/E/F 與 X 區保留今早版。選文規則：個人帳號不論身分粉絲只看貼文熱度，媒體/官方/品牌/節目與廣告業配抽獎排除，純搬運標轉發。
 
 ## 今天最重要的一件事
 OPPO A7 Ultra 今日 12/24 14:30 中國正式發表，官方已確認 12,000mAh（額定 11,640mAh）矽碳電池、IP69K、50MP 雙鏡、ColorOS 17 與五種容量，晶片與價格待發表公布（D10），台灣上市未公布；昨日預熱今日兌現。
@@ -9,23 +9,31 @@ OPPO A7 Ultra 今日 12/24 14:30 中國正式發表，官方已確認 12,000mAh�
 2. Galaxy S27（SM-S952N）Geekbench 曝光，Exynos 2700 單核 2,885／多核 10,745 近 S27 Pro https://www.gizmochina.com/2026/12/23/galaxy-s27-spotted-on-geekbench-with-scores-nearly-matching-the-s27-pro/
 3. 傳聞：爆料者預言 iPhone 18 降規將引反彈，傳 9GB RAM、平背玻璃、6.3 吋 120Hz 維持 https://www.macrumors.com/2026/12/23/leaker-predicts-iphone-18-downgrade-backlash/
 
-## A1 台灣當日社群（IG/Threads/FB 台灣，目標10，實際2/10缺8）
-缺口 9 則：窗內台灣貼文多為通路廣告、售物帖已排除，第二輪擴詞後仍只有下列合格原貼，來源地不明者不充台灣。
-1. 台灣用戶分享蝦皮訂單截圖，iPhone Duo 256GB 夜空色 NT$74,900｜熱度：未公開｜一手｜12/23 22:29 台北｜雨潔，蝦皮直營訂單、台灣可購 https://www.threads.com/@disi.saa/post/DhS2E-MGjDt
+## A1 台灣當日社群（IG/Threads/FB 台灣，目標10，分身大軍新查合併，整體非常弱）
+分身分工第一跑（大軍）新查 10 則與今早版 2 則合併依熱度取前10；最高僅45、數則地區未確認，台灣 3C 夜間窗非常弱，照實標示不硬湊。大軍查過 IG/Threads/FB，關鍵字含 iPhone、Samsung、手機拍照、筆電、MacBook、顯卡、電競主機、鍵盤滑鼠桌搭、AirPods、Apple Watch、iPad、Switch、PS5、相機、智慧家電、開箱、聖誕禮物、iOS更新警告及中華電信/台灣大哥大/遠傳/台北台中高雄等台灣線索。
+1. 用戶分享 iPhone 更新與帳號被盜警告經驗（地區未確認）｜熱度：45｜一手（分身新查）｜12/23 23:58 台北｜作者 SO YA https://www.facebook.com/YON.SO.YA/posts/pfbid0jPzcYAzfu4dG2sgYzQ1xTbh69yMq9r2vvfJ8xUYvyGcXsb3ZorqdrgoKb4e6HeMAl
+2. 用戶曬 Samsung Galaxy S25 Ultra（地區未確認）｜熱度：36｜一手（分身新查）｜12/24 00:23 台北｜作者 梁可心 https://www.facebook.com/ya.leng.35/posts/pfbid0bc5j4JGATzyEL2b2BoxXMMQEwBuh18525mkiA92SroF7UD9S96wwnL2fE1JE2tWHl
+3. 用戶生日禮物開箱含 AirPods Pro（地區未確認）｜熱度：13｜一手（分身新查）｜12/24 02:59 台北｜作者 沐沐 @tzu.141 https://www.instagram.com/p/DhTU-zbnxqF/
+4. 台灣用戶以約 NT$500 耳機對比 AirPods Pro｜熱度：13｜一手（分身新查）｜12/24 03:40 台北｜作者 周靄宏 https://www.facebook.com/reel/2077002816248840/
+5. 台灣用戶稱台灣 PS5 Slim 缺貨加價、改去日本博多買｜熱度：9｜一手（分身新查）｜12/24 00:08 台北｜作者 李培弘 @mike.li.712 https://www.instagram.com/p/DhTBcPBD1Zl/
+6. 用戶轉貼 iPhone 安全更新警告（轉發，地區未確認）｜熱度：4｜轉發（分身新查）｜12/24 07:54 台北｜作者 欣姐 @hsinloveretire https://www.threads.com/@hsinloveretire/post/DhT2sgckx4_
+7. 台灣用戶解析當晚 LINE Pay 打不開疑因 DNS 封鎖名單（TWNIC RPZ）誤擋 AWS CloudFront｜熱度：讚3｜一手｜12/23 台北｜作者 @dr.midnight_2400 https://www.threads.com/@dr.midnight_2400/post/DhS7RotEtYf
+8. 台灣導遊開箱 Dyson Purifier｜熱度：1｜一手（分身新查）｜12/24 02:18 台北｜作者 Johnny強尼 @travel.with.johnny_tw https://www.instagram.com/reel/DhTO_hSS-i6/
+9. 用戶分享電腦檔案複製進度（地區未確認）｜熱度：1｜一手（分身新查）｜12/23 23:03 台北｜作者 多喝水 @pomen_hua https://www.threads.com/@pomen_hua/post/DhS5-JmI1O5
+10. 台灣用戶尋找遺失的 AirPods（后里線索）｜熱度：未確認｜一手（分身新查）｜12/23 22:56 台北｜作者 AARON的異想世界 @likebudgie19 https://www.threads.com/@likebudgie19/post/DhS5Kf_EZoS
 
-2. 台灣用戶解析當晚 LINE Pay 打不開疑因 DNS 封鎖名單（TWNIC RPZ）誤擋 AWS CloudFront、20:00後陸續恢復，官方說明未見（Threads趨勢「DNS RPZ」574 posts）｜熱度：讚3｜一手（用戶解析）｜12/23 23:14 台北（連接器美西時間換算）｜作者 @dr.midnight_2400 https://www.threads.com/@dr.midnight_2400/post/DhS7RotEtYf
-
-## A2 全球當日社群（IG/Threads/FB 國外，目標10）
-1. 用戶開箱 iPhone Duo 自稱首支真實評測，聖誕提前入手分享｜熱度：130 讚｜一手｜12/24 00:23 台北｜Tino mossu，價格未公開 https://www.instagram.com/reel/DhTC-vyplxN/
-2. 用戶宣布正式成為 Samsung 用戶，開箱 Galaxy A57 5G｜熱度：80 讚｜一手｜12/24 03:35 台北｜Content Creator | UGC，價格未公開 https://www.instagram.com/reel/DhTY8u3s4zi/
-3. 用戶開箱 Samsung Galaxy F08，白盒近距離拆封｜熱度：76 讚、3 留言｜一手｜12/23 22:19 台北｜UnsealX，規格價格未公開 https://www.facebook.com/reel/2691923017949218/
-4. 用戶開箱藍色 iPhone，疑 iPhone 16 雙鏡頭機型｜熱度：61 讚｜一手｜12/24 05:46 台北｜Renária Amaral，價格未公開 https://www.instagram.com/reel/DhTnxq7pHP0/
-5. 用戶開箱白色 iPhone，明亮客廳拆封實拍｜熱度：42 讚｜一手｜12/24 02:50 台北｜unboxwithasi，型號價格未公開 https://www.instagram.com/reel/DhTT3R7ttd4/
-6. 用戶桌上擺滿多盒 iPhone 新機展示｜熱度：39 讚、5 留言｜一手｜12/23 23:56 台北｜Ťèñiñ Mõųśśå Kéïta，價格未公開 https://www.facebook.com/reel/1178438944779214/
-7. 用戶車內開箱兩盒封膜 iPhone，南非倉庫外取貨｜熱度：9 讚、2 留言｜一手｜12/24 00:59 台北｜Emran Hossain Munshi，價格未公開 https://www.facebook.com/reel/29236329566068176/
-8. 用戶展示三盒智慧型手機盒裝俯拍｜熱度：12 讚｜一手｜12/24 02:26 台北｜Mookie Gbgkennelz Angram，型號價格未公開 https://www.facebook.com/mookie.angram/posts/pfbid02MS4Geq7V34vFQjzwwmgMQ8pkUyAA5LMFpt295T3nozebk7mbA7LNzmamaJB9KMf8l
-9. 用戶開箱 Samsung Galaxy A08，淺色盒裝拆封｜熱度：未公開｜一手｜12/24 06:38 台北｜Ily Peraza Martin，價格未公開 https://www.facebook.com/reel/1259505186942757/
-10. 用戶開箱整新 iPhone，Cashify 包裝拆封紀錄｜熱度：未公開｜一手｜12/24 04:54 台北｜Rizu khan，價格未公開 https://www.instagram.com/p/DhTiJlWjHy9/
+## A2 全球當日社群（IG/Threads/FB 國外，目標10，分身大軍新查合併）
+分身新查 10 則熱度全高於今早版（最高130），合併後取分身前10；個人帳號不論身分只看熱度。
+1. 韓國用戶 iPhone 拍月亮崩潰、想換 Samsung Fold 8｜熱度：9933｜一手（分身新查）｜12/23 23:59 台北｜作者 앨리스 @ttalgitteok https://www.instagram.com/reel/DhTANUSh6e9/
+2. 用戶分享四款日常科技產品｜熱度：4564｜一手（分身新查）｜12/24 02:33 台北｜作者 Nick Linnen @nick.linnen https://www.instagram.com/reel/DhTRwnszpIA/
+3. 用戶聖誕收到 iPhone 第一天設定建議｜熱度：4407｜一手（認證創作者，分身新查）｜12/24 02:54 台北｜作者 Tyler @hitomidocameraroll https://www.instagram.com/reel/DhTT_U6TIh9/
+4. 用戶談 PS5 16GB RAM 為何跑得比很多 PC 好｜熱度：3980｜一手（分身新查）｜12/23 23:02 台北｜作者 Zach's Tech Turf @zachstechturf https://www.instagram.com/reel/DhS5sNuBixI/
+5. 用戶開箱 iPhone 18 Pro｜熱度：3224｜一手（認證創作者，分身新查）｜12/23 22:18 台北｜作者 Sharan Nair @thesharannair https://www.instagram.com/reel/DhS0oFryLyQ/
+6. 用戶聖誕開箱 iPhone 18 Pro Max｜熱度：2802｜一手（分身新查）｜12/24 01:41 台北｜作者 Kamsy Uzoma @kamsy.co https://www.instagram.com/reel/DhTLgy2IT7R/
+7. 用戶曬紅色 AirPods Max（身分地區未確認）｜熱度：約329｜一手（分身新查）｜12/24 07:34 台北｜作者 Barbiee.Mlbb https://www.facebook.com/permalink.php?story_fbid=pfbid02quCqGxx547LQR8MvESfDbGaby4T3CiXRigh4gmZp8vjezVXP9Y9eoRWjvcPMRiB6l&id=61586024788232
+8. 用戶展示高階開放式自組 PC｜熱度：240｜一手（分身新查）｜12/23 22:13 台北｜作者 Topher @cysetups https://www.instagram.com/reel/DhSz3jaxDlf/
+9. 用戶談 iOS 27.3.1 修三個漏洞｜熱度：214｜一手（分身新查）｜12/24 03:22 台北｜作者 Chip Hallett @hustlewithchip https://www.instagram.com/reel/DhTW0qjT5JE/
+10. 用戶警告更新 iOS 27.3.1｜熱度：212｜一手（認證創作者，分身新查）｜12/24 00:55 台北｜作者 Cathy Pedrayes @cathypedrayes https://www.instagram.com/reel/DhTGF-JxwGA/
 
 ## A3 X・國外當日社群（目標10，Grok篩後）
 缺口 10 則：Grok 線索指排除抽獎後真實討論不足、無可用候選；browser.search 查 site:x.com 手機／iPhone Duo／Galaxy S27／OPPO 均核不到窗內原貼，寧缺勿濫、不以媒體帳號或抽獎文充數。
@@ -46,18 +54,18 @@ OPPO A7 Ultra 今日 12/24 14:30 中國正式發表，官方已確認 12,000mAh�
 9. Minisforum AI X2 迷你電腦預告最高 128GB DDR5、雙 M.2、傳 AMD Medusa Point Zen 6，CES 2027 1/5 揭曉｜熱度：未公開｜二手（引 Minisforum 預告）｜12/24 00:58 台北（UTC 12/23 16:58）｜WittyWires，價格／台灣上市未公布 https://wittywires.com/activity/item/?id=75423
 10. Samsung CES 2027 廚房陣容預告，Bespoke AI 冰箱內建相機、感應爐 Boil Sensor 防溢鍋，1/5–7 拉斯維加斯展出｜熱度：未公開｜二手（引 Samsung 公布）｜12/24 00:46 台北（UTC 12/23 16:46）｜AI Tech News，北美市場、台灣上市未公布 https://aitechnews.digital/story/samsung-s-new-stove-will-watch-your-pot-so-it-doesn-t-boil-over-a3a5e952ff30/
 
-## C 先前持續延燒社群貼文（10，標來源地+平台+原始日期）
-註：以 12/23 白天原貼為主，延燒證據未確認者照實標；媒體官方與廣告帖已排除，小米台灣為官方帳號。
-1. 創作者開箱 iPhone Duo，折疊手感與雙 Apple 標誌展示｜熱度：430 讚、16 留言｜一手｜原始 12/23 09:00 台北｜Sam Fricker，價格未公開，延燒證據未確認｜來源：國外・Instagram https://www.instagram.com/reel/DhRZdgfOls1/
-2. 用戶在 Samsung 門市開箱新機分享｜熱度：150 讚、15 留言｜一手｜原始 12/23 20:56 台北｜Him Chhiv Lang，型號價格未公開，延燒證據未確認｜來源：國外・Facebook https://www.facebook.com/reel/1843418256873537/
-3. 用戶四年後換新手機，白色盒裝開箱分享｜熱度：95 讚、2 留言｜一手｜原始 12/23 18:48 台北｜serine，型號價格未公開，延燒證據未確認｜來源：國外・Instagram https://www.instagram.com/reel/DhScjsRT1QJ/
-4. 小米台灣官方展示 Xiaomi 18 Pro 系列 Leica 影像輪播｜熱度：56 讚｜一手（官方）｜原始 12/23 16:00 台北｜小米台灣，台灣已上市、價格見原貼，延燒證據未確認｜來源：台灣・Instagram https://www.instagram.com/p/DhSJgu0uIry/
-5. 台灣省錢情報站分享蝦皮半價 iPhone 活動資訊｜熱度：未公開｜二手｜原始 12/23 16:55 台北｜台灣省錢情報站，券量以平台為準，延燒證據未確認｜來源：台灣・Threads https://www.threads.com/@so.cheap_tw/post/DhSP4PwDr9-
-6. 台灣用戶分享 Galaxy Z Fold8 使用體驗｜熱度：未公開｜一手｜原始 12/23 20:55 台北｜謝儒淵，價格未公開，延燒證據未確認｜來源：台灣・Instagram https://www.instagram.com/p/DhSrXA9E6Ln/
-7. 用戶開箱 Samsung Galaxy A07｜熱度：25 讚｜一手｜原始 12/23 15:18 台北｜Taniah Dzikri Shope，價格未公開，延燒證據未確認｜來源：國外・Facebook https://www.facebook.com/reel/2191677094721031/
-8. 用戶開箱 Samsung Galaxy M47 5G 限量版黑盒｜熱度：13 讚、1 留言｜一手｜原始 12/23 15:42 台北｜Gadget Gen Unboxings，價格未公開，延燒證據未確認｜來源：國外・Facebook https://www.facebook.com/reel/2195139007769479/
-9. 用戶開箱包裹新機，剪開外箱拆泡棉紀錄｜熱度：13 讚、2 留言｜一手｜原始 12/23 18:05 台北｜Quenie Naro Gayo，型號價格未公開，延燒證據未確認｜來源：國外・Facebook https://www.facebook.com/reel/2372054836701197/
-10. 用戶展示白色 iPhone 盒裝於木地板｜熱度：28 讚｜一手｜原始 12/23 17:59 台北｜阿信，型號價格未公開，延燒證據未確認｜來源：來源地未明・Facebook https://www.facebook.com/a.xin.471597/posts/pfbid034qUfi4Lf7ikvdJ6KjLpcPaug3gtKxk5Q7CricHSWxA6opsebZyLrRJTW3Bz7Wr5Vl
+## C 先前持續延燒社群貼文（10，標來源地+平台+原始日期，分身大軍新查合併）
+分身新查 6 則與今早版合併依熱度取前10；小米台灣官方貼文依新規則（品牌官方排除）移除。
+1. 用戶 iOS 27.3.1 緊急更新警告延燒｜熱度：7653｜一手（分身新查）｜來源地：國外・平台：IG｜原始日期 12/23 09:08 台北｜作者 Caitlin Sarian @cybersecuritygirl https://www.instagram.com/reel/DhRaC7cBQWW/
+2. 台灣家長熱議孩子升國一需不需要手機｜熱度：約5450｜一手（分身新查）｜來源地：台灣・平台：Threads｜原始日期 12/23 12:53 台北｜作者 黃帆帆 @tin.tin_cut_shop_fan https://www.threads.com/@tin.tin_cut_shop_fan/post/DhR0JvjADZR
+3. 單顆耳機特寫照爆紅延燒（地區未確認）｜熱度：約3810｜一手（分身新查）｜來源地：未確認・平台：Threads｜原始日期 12/23 13:01 台北｜作者 只是ovo @ueuii_ovo https://www.threads.com/@ueuii_ovo/post/DhR1FXfkiKW
+4. 用戶談在台灣很少看到最新 iPhone 機型｜熱度：約2687｜一手（分身新查）｜來源地：台灣相關・平台：Threads｜原始日期 12/23 15:56 台北｜作者 helix @helixbiu https://www.threads.com/@helixbiu/post/DhSJF7cmPyo
+5. 攝影師禮物指南延燒｜熱度：約1708｜一手（分身新查）｜來源地：國外・平台：IG｜原始日期 12/23 09:32 台北｜作者 Tony Northrup @tonynorthrup https://www.instagram.com/reel/DhRcqOUvDsW/
+6. 創作者開箱 iPhone Duo 摺疊手機延燒｜熱度：約446｜一手（分身新查，今早版同則430讚）｜來源地：國外・平台：IG｜原始日期 12/23 09:00 台北｜作者 Sam Fricker @sam.fricker https://www.instagram.com/reel/DhRZdgfOls1/
+7. 用戶在 Samsung 門市開箱新機分享｜熱度：150讚 15留言｜一手｜來源地：國外・平台：FB｜原始日期 12/23 20:56 台北 https://www.facebook.com/reel/1843418256873537/
+8. 用戶四年後換新手機開箱分享｜熱度：95讚 2留言｜一手｜來源地：國外・平台：IG｜原始日期 12/23 18:48 台北 https://www.instagram.com/reel/DhScjsRT1QJ/
+9. 用戶展示白色 iPhone 盒裝於木地板｜熱度：28讚｜一手｜來源地：台灣・平台：FB｜原始日期 12/23 17:59 台北｜作者 阿信 https://www.facebook.com/a.xin.471597/posts/pfbid034qUfi4Lf7ikvdJ6KjLpcPaug3gtKxk5Q7CricHSWxA6opsebZyLrRJTW3Bz7Wr5Vl
+10. 用戶開箱 Samsung Galaxy A07｜熱度：25讚｜一手｜來源地：國外・平台：FB｜原始日期 12/23 15:18 台北 https://www.facebook.com/reel/2191677094721031/
 
 ## D 先前持續延燒媒體文章（10，原始日期）
 1. OPPO Reno17 5G／17 F 5G 印尼全球首發：8,000／7,000mAh、Snapdragon 7 Gen 4／Dimensity 7360 Max、三 50MP 鏡頭、80W 快充｜熱度：未公開｜二手（引 OPPO 發表）｜原始 12/23 16:36 台北（印度 14:06）｜Gadgets 360，印尼 IDR 12,999,000／8,999,000 起，台灣 12/28 時程待官方確認 https://www.gadgets360.com/mobiles/news/oppo-reno-17-5g-series-price-launch-specifications-features-12503227

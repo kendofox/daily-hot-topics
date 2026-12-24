@@ -1,5 +1,5 @@
 # AI 每日熱門回報 2026-12-24
-時間窗 2026-12-23 22:00 至 2026-12-24 08:00 台北（全球）；主軸為 Sam Altman 呼籲設立聯邦 AI 監管機構、稱模型已在重要方面比人聰明，Anthropic 護欄反彈第四天（HN「Claude is stopping my everything」約 1,559 分居首，整理站引述），以及 Z.ai GLM-5.4 754B 權重上 Hugging Face。A1 台灣 4/10、A2 全球 10/10、A3 X・國外 4/10、A4 X・台灣 0/10、B/C/D 各 10/10；缺口照實標示，不拿國外充台灣、不拿舊貼充當日。補位步驟：第一輪 social.search 台灣查詢（台灣 AI ChatGPT Claude 討論／台灣 人工智慧 模型 發表／台灣 AI 工具 實測 分享，since 2026-12-23）；第二輪因 A1/A3/A4 低於 8/10，social.search 再用 1 組英文查詢（Sam Altman federal AI regulation、Claude Opus 5.6 guardrails backlash、ChatGPT Sora、Grok Bot iMessage、AI Christmas shopping，since 2026-12-23，engagement），其餘改 browser.search 查媒體／官方／HN／site:x.com（無結果）補 A3 與 B/E，未撞 429、未讀留言層。Grok 線索使用與篩除：AI X・國外線索 4 則，篩掉媒體帳號 @PopBase（讚9754，轉述 Altman）https://x.com/PopBase/status/2135872241447453020 ；餘 3 則收錄，另以 browser.search 補到 Z.ai 官方 X 原貼 1 則，A3 共 4/10。X・台灣線索寫當晚無，照實標 0/10。連接器 UTC 時間已換算台北。
+時間窗 2026-12-23 22:00 至 2026-12-24 08:00 台北（全球）；主軸為 Sam Altman 呼籲設立聯邦 AI 監管機構、稱模型已在重要方面比人聰明，Anthropic 護欄反彈第四天（HN「Claude is stopping my everything」約 1,559 分居首，整理站引述），以及 Z.ai GLM-5.4 754B 權重上 Hugging Face。A1 台灣 4/10、A2 全球 10/10、A3 X・國外 4/10、A4 X・台灣 0/10、B/C/D 各 10/10；缺口照實標示，不拿國外充台灣、不拿舊貼充當日。補位步驟：第一輪 social.search 台灣查詢（台灣 AI ChatGPT Claude 討論／台灣 人工智慧 模型 發表／台灣 AI 工具 實測 分享，since 2026-12-23）；第二輪因 A1/A3/A4 低於 8/10，social.search 再用 1 組英文查詢（Sam Altman federal AI regulation、Claude Opus 5.6 guardrails backlash、ChatGPT Sora、Grok Bot iMessage、AI Christmas shopping，since 2026-12-23，engagement），其餘改 browser.search 查媒體／官方／HN／site:x.com（無結果）補 A3 與 B/E，未撞 429、未讀留言層。Grok 線索使用與篩除：AI X・國外線索 4 則，篩掉媒體帳號 @PopBase（讚9754，轉述 Altman）https://x.com/PopBase/status/2135872241447453020 ；餘 3 則收錄，另以 browser.search 補到 Z.ai 官方 X 原貼 1 則，A3 共 4/10。X・台灣線索寫當晚無，照實標 0/10。連接器 UTC 時間已換算台北。【2026-12-24 下午新規則重出】A1/A2/C 已合併分身分工第一跑新查候選與今早版原貼，去重依互動熱度重排各取前10（A1 不足照實標缺口）；B/D/E/F 與 X 區保留今早版。選文規則：個人帳號不論身分粉絲只看貼文熱度，媒體/官方/品牌/節目與廣告業配抽獎排除，純搬運標轉發。
 
 ## 今天最重要的一件事
 Sam Altman 12/24 04:56 台北在 X 發文，稱「模型已在某些重要方面比人更聰明」，呼籲美國設立專門聯邦機構監管最強 AI 系統：共同能力上限、安全案例要求、可檢查開發過程，未來甚至限制 AI 相對人類能聰明多少；他稱 OpenAI 已主動放慢能力提升。貼文讚約 20,000、瀏覽逾 307 萬（Grok 線索核對），TechCrunch／SiliconANGLE 同晚跟進，其他領袖尚未回應（媒體報導）。
@@ -9,23 +9,30 @@ Sam Altman 12/24 04:56 台北在 X 發文，稱「模型已在某些重要方面
 2. TechCrunch：Altman 提議新聯邦機構，AI 安全「需要聯邦政府關注」 https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/
 3. Z.ai GLM-5.4 754B 權重上 Hugging Face，780GB、自訂授權 https://sysnote.net/news/z-ai-releases-zai-org-glm-5-4-weights-754b-loop-transformer-vision-encoder-and-a
 
-## A1 台灣當日社群（IG/Threads/FB 台灣貼文，目標10，實際4/10缺6）
-1. 台灣創作者以 AI 會議模擬諷刺 Gemini／GPT／Claude／豆包討論「AI 會取代人嗎」｜熱度：讚33 留言6｜一手（用戶創作）｜12/23 23:41 台北｜作者 雲爸的3c學園 https://www.facebook.com/reel/41421201557470657/
-2. 台灣用戶整理《AI基本法》三讀滿一年、風險分級落地倒數｜熱度：未公開｜二手（整理法規資訊）｜12/24 07:49 台北｜作者 游柏隆的人工智能研究基地 https://www.facebook.com/reel/2393004034780715/
-3. 台灣用戶分享台灣 AI 語音技術，可台語與台灣腔中文、五步克隆聲音並挑戰一人配音《虎姑婆》｜熱度：讚1｜一手（用戶示範）｜12/24 06:51 台北｜作者 憶筆M.S. @yibims https://www.threads.com/@yibims/post/DhTviT2k5yo
-4. 台灣用戶抱怨 GPT 不如 Claude、直言 GPT 很笨｜熱度：未公開｜一手（用戶意見）｜12/23 22:45 台北｜作者 mint_go @yuzukawaiu https://www.threads.com/@yuzukawaiu/post/DhS38bqo9IQ
+## A1 台灣當日社群（IG/Threads/FB 台灣貼文，目標10，實際9/10，分身布丁新查合併，整體偏弱）
+分身分工第一跑（布丁）新查 5 則與今早版 4 則合併去重依熱度重排；最高僅讚370，台灣 AI 夜間窗明顯偏弱，照實標缺口不硬湊。布丁查過關鍵字：#AI、#ChatGPT、#生成式AI、#AI繪圖、FB社團關鍵字、Muse體驗、台股AI股、Altman中文討論；其工具看不到 Threads 趨勢詞榜與 FB 社團熱門排序。
+1. 台灣用戶談 AI 情緒從興奮轉向末日感｜熱度：讚370 留言3｜一手（用戶觀點，分身新查）｜12/23 22:12 台北｜作者 王伯達觀點 https://www.facebook.com/potawang/posts/pfbid0wPLNrZPiq43o5tL1FwKTPeyXMzUfzRtVCjBReWPTJJbWKjmg488PRSJXMz1n4nCFl
+2. 台灣用戶貼文（是否 AI 生成未確認）｜熱度：讚270 留言21｜一手（分身新查）｜12/23 22:35 台北｜作者 蕭詠萱 https://www.facebook.com/bonniexiao1996/posts/pfbid09KqWgu4o445LDqd7eCXZA11QnDj6WVAsVaUFCeN3d6LykZYjXCUcTPunKGPLpUxQl
+3. 台灣用戶分享 AI 策略競賽台指期績效｜熱度：讚250 留言24｜一手（分身新查）｜12/24 07:23 台北｜作者 老墨 Mofi https://www.facebook.com/mofi.investment/posts/pfbid02B6Gwj1kLGgnDxEU3SbHQ3y6R1XvXL16cGuoSdVCdyxohMJczRD6ecXxnbXQRsUwEl
+4. 台灣創作者以 AI 會議模擬諷刺 Gemini／GPT／Claude／豆包討論「AI 會取代人嗎」｜熱度：讚33 留言6｜一手（用戶創作）｜12/23 23:41 台北｜作者 雲爸的3c學園 https://www.facebook.com/reel/41421201557470657/
+5. 台灣用戶分享台灣 AI 語音技術，可台語與台灣腔中文、五步克隆聲音並挑戰一人配音《虎姑婆》｜熱度：讚1｜一手（用戶示範）｜12/24 06:51 台北｜作者 憶筆M.S. @yibims https://www.threads.com/@yibims/post/DhTviT2k5yo
+6. 台灣用戶分享 Muse 使用兩週心得｜熱度：未確認｜一手（分身新查）｜12/23 23:01 台北｜作者 熊建昌 https://www.threads.com/@xiongjianchang/post/DhS5rPEjl3U
+7. 台灣用戶分享用 Muse 整理筆記｜熱度：未確認｜一手（分身新查）｜12/24 00:07 台北｜作者 許佑任 https://www.threads.com/@ttt_hsu/post/DhTBSEqj6AR
+8. 台灣用戶整理《AI基本法》三讀滿一年、風險分級落地倒數｜熱度：未公開｜二手（整理法規資訊）｜12/24 07:49 台北｜作者 游柏隆的人工智能研究基地 https://www.facebook.com/reel/2393004034780715/
+9. 台灣用戶抱怨 GPT 不如 Claude、直言 GPT 很笨｜熱度：未公開｜一手（用戶意見）｜12/23 22:45 台北｜作者 mint_go @yuzukawaiu https://www.threads.com/@yuzukawaiu/post/DhS38bqo9IQ
 
-## A2 全球當日社群（IG/Threads/FB 國外貼文，目標10）
-1. 用戶以「突發新聞」短片轉述 Altman 警告 AI 已比人聰明、呼籲聯邦監管｜熱度：讚27000 留言2900｜二手（用戶轉述官方貼文）｜12/24 05:35 台北｜作者 Aaron Parnas @aaronparnas https://www.instagram.com/reel/DhTmuH_ARUR/
-2. 用戶對鏡解說 Altman 12/23 聲明與聯邦機構提議｜熱度：讚6200 留言610｜二手（用戶解說）｜12/24 05:46 台北｜作者 Harry Sisson @harryjsisson https://www.instagram.com/reel/DhTn-x0oJ0K/
-3. 用戶圖文整理 Altman 呼籲美國政府介入 AI 監管｜熱度：讚780｜二手（用戶整理）｜12/24 07:21 台北｜作者 Wigs & Tea @wigsandtea_ https://www.instagram.com/p/DhTy5empCgx/
-4. 用戶以 Altman 與魔鬼終結者骷髏拼貼迷因談 AI 存在風險｜熱度：讚540 留言61｜一手（用戶創作）｜12/24 07:05 台北｜作者 Level Up https://www.facebook.com/LevelUPcom/posts/pfbid02NVsRKYHvVeKK1voTHp4LVDQ7e9db3eu4ft4UJGesFFET1e99Xiv2vBF1yxP3K3Jrl
-5. 用戶轉貼 2012 年「Stop chat gpt!!」舊推與 AI Overview 糾正截圖的迷因｜熱度：讚300｜二手（用戶轉貼）｜12/23 23:33 台北｜作者 @reelrestock https://www.instagram.com/p/DhS9aoNiD06/
-6. 用戶評論 Altman「嚴峻警告」與紐約郵報報導截圖｜熱度：讚47｜二手（用戶評論）｜12/24 07:19 台北｜作者 @millennial.mia https://www.instagram.com/reel/DhTygTLg1EY/
-7. 用戶自拍談 Altman AI 能力警告與監管呼籲｜熱度：讚17｜一手（用戶評論）｜12/24 07:46 台北｜作者 Shawn Michael @themidnight123_ https://www.instagram.com/reel/DhT1qJDxDwY/
-8. 用戶稱 ChatGPT 逆襲 Claude、現用 Claude 反而顯得落伍（用戶說法）｜熱度：讚6｜一手（用戶意見）｜12/23 22:35 台北｜作者 Brandon Hien @brandoncollabs.ugc https://www.instagram.com/reel/DhS2p9dRuOo/
-9. 用戶分享「會向 ChatGPT／Claude 說謝謝以防 AI 未來清算」的玩笑貼文｜熱度：未公開｜二手（用戶轉貼）｜12/24 01:58 台北｜作者 Caio Fábio D'Araujo Filho @caiofabiodaraujofilho https://www.threads.com/@caiofabiodaraujofilho/post/DhTN7t7mC_6
-10. 用戶看 AI 模型控制 3D 列印機示範後驚呼「什麼都不安全了」｜熱度：未公開｜一手（用戶反應）｜12/24 06:05 台北｜作者 @maybe_foucault https://www.threads.com/@maybe_foucault/post/DhTqOP3lryB
+## A2 全球當日社群（IG/Threads/FB 國外貼文，目標10，分身布丁新查合併）
+分身新查與今早版合併去重（Aaron Parnas、Harry Sisson 兩則重複，熱度更新為分身 13:02 查核值），依熱度取前10；個人帳號不論身分只看貼文熱度。
+1. 用戶以短片轉述 Altman 警告 AI 已比人聰明、呼籲聯邦監管｜熱度：讚47685 留言4218｜二手（用戶轉述）｜12/24 05:35 台北｜作者 Aaron Parnas https://www.instagram.com/reel/DhTmuH_ARUR/
+2. 用戶對鏡解說 Altman 聲明與聯邦機構提議｜熱度：讚10879 留言873｜二手（用戶解說）｜12/24 05:46 台北｜作者 Harry Sisson https://www.instagram.com/reel/DhTn-x0oJ0K/
+3. Bernie Sanders 談 AI 監管｜熱度：讚6300 留言250｜一手（個人帳號，分身新查）｜12/23 23:17 台北｜作者 Bernie Sanders https://www.instagram.com/reel/DhS7al0JDFl/
+4. 巴西創作者稱 hack 了 Claude（留言異常高未確認）｜熱度：讚5521 留言14106｜一手（分身新查）｜12/24 07:02 台北｜作者 Rony Meisler https://www.instagram.com/reel/DhTwp4eAY5c/
+5. 用戶談 AI 行銷｜熱度：讚2600 留言380｜一手（分身新查）｜12/24 06:09 台北｜作者 Thiago Finch https://www.instagram.com/reel/DhTpKaOhHVr/
+6. 用戶試用 Muse Charm（業配未確認）｜熱度：讚1700 留言2｜一手（分身新查）｜12/24 01:02 台北｜作者 Salehe Bembury https://www.instagram.com/reel/DhTHaGPucYE/
+7. 用戶問 AI 讓魚開心｜熱度：讚1200 留言120｜一手（分身新查）｜12/24 02:22 台北｜作者 Cole Walliser https://www.instagram.com/reel/DhTQdQ1uxlm/
+8. 用戶談 Altman 警告｜熱度：讚1200 留言180｜一手（分身新查）｜12/24 07:17 台北｜作者 Jay Ellison https://www.instagram.com/reel/DhTyXoqhlIp/
+9. 用戶整理 AI 工具分類｜熱度：讚1200 留言未確認｜一手（分身新查）｜12/24 06:43 台北｜作者 Samy Dana https://www.instagram.com/reel/DhTuezqRunl/
+10. 用戶抱怨 Claude Code 聊越久越笨｜熱度：讚1000 留言240｜一手（分身新查）｜12/23 23:07 台北｜作者 Grace https://www.instagram.com/reel/DhS6WVRyKld/
 
 ## A3 X・國外當日社群（目標10，實際4/10缺6，用 Grok 線索篩後加搜尋補位）
 1. Sam Altman 呼籲設立聯邦 AI 監管機構，稱模型已在重要方面比人聰明、未來須限制 AI 相對人類的聰明程度｜熱度：讚20000 轉發2247 瀏覽3073954（Grok線索核對）｜一手（官方人物表態）｜12/24 04:56 台北｜作者 @sama https://x.com/sama/status/2135841878721589325
@@ -49,17 +56,18 @@ Sam Altman 12/24 04:56 台北在 X 發文，稱「模型已在某些重要方面
 9. DailyCited 12/23 AI 日整理：Codex CLI 新版、Claude 數學拒答擴大、Claude 小工具、Agents API、Gemini Helium cyber｜熱度：未公開｜二手（日整理）｜12/23 發布、台北時刻未公開 https://dailycited.com/d/2026-12-23/
 10. AI Daily 12/23：METR 審查、OpenAI 安全案例制度、DeepMind 監督代理、Mistral Discovery 與 Max 方案｜熱度：未公開｜二手（日整理）｜12/23 發布、台北時刻未公開 https://vcdx133.com/2026/12/23/ai-daily-dec-23-2026/
 
-## C 先前持續延燒社群貼文（10，不拆，每則標來源地台灣/國外+平台+原始日期）
-1. 台灣用戶澄清聖誕 token 重置傳聞：只有 Claude 付費版一次手動重置、須 12/25 台北期限前自觸發；傳聞可信度：低（聯合重置說法無官方聲明、無第二來源）｜熱度：未公開｜一手（用戶澄清）｜來源地：台灣・平台：Threads｜原始日期 12/23 19:33 台北｜作者 一流歐爸 @nat70392 https://www.threads.com/@nat70392/post/DhSh7faDNPk
-2. 台灣用戶解析台灣 Claude 使用排名由全球第 7 降至 36、與微軟生成式 AI 使用率 33.8% 口徑不同｜熱度：未公開｜二手（用戶解析數據）｜來源地：台灣・平台：Threads｜原始日期 12/23 20:00 台北｜作者 安迪 @trandy.0912 https://www.threads.com/@trandy.0912/post/DhSk9rrgTWN
-3. 台灣創作者實測三項過譽 AI 功能，警告台灣用戶勿急付費、免費可用 Sonnet 5.6｜熱度：讚1｜一手（用戶實測）｜來源地：台灣・平台：FB｜原始日期 12/23 21:00 台北｜作者 萊恩的ai筆記 https://www.facebook.com/reel/1072515189196351/
-4. 韓國用戶整理 Opus／Sonnet 5.6、ChatGPT Dots、Antigravity 擴大與 Copilot 加入新模型｜熱度：讚1 留言1｜二手（用戶整理，含推廣）｜來源地：國外・平台：Threads｜原始日期 12/23 21:42 台北｜作者 @hanjunghyun https://www.threads.com/@hanjunghyun/post/DhSwsDWmokU
-5. 國外用戶稱 ChatGPT 與 Claude 誰強多屬認知偏誤、兩者都沒被用到極致｜熱度：讚13 留言35｜一手（用戶意見）｜來源地：國外・平台：FB｜原始日期 12/23 21:28 台北｜作者 Casey Crowther https://www.facebook.com/CrowtherRoofing/posts/pfbid02ShxJTGV7ZUS1eTSpWWcXrdAQHAyuDZP2MT9z98ZEwhwMYQ1a3BLzNArF1e47oL8yl
-6. 台灣用戶整理 Opus／Sonnet 5.6 上線、假期用量加倍與一次重置規則｜熱度：未公開｜二手（用戶整理官方資訊）｜來源地：台灣・平台：Threads｜原始日期 12/23 10:59 台北｜作者 Invoke @invokerd.tw https://www.threads.com/@invokerd.tw/post/DhRnEnfmvOl
-7. 越南用戶介紹 Opus 5.6 八大能力與嚴格安全過濾缺點，跑分為用戶引述｜熱度：讚4｜二手（用戶解說）｜來源地：國外・平台：FB｜原始日期 12/23 17:15 台北｜作者 Minh Đức https://www.facebook.com/reel/1785400712553745/
-8. 越南社群票選免費 AI：ChatGPT 51.2%、Gemini 31.9%、Claude 14.9%（457 票）｜熱度：讚180 留言11｜二手（社群票選整理）｜來源地：國外・平台：FB｜原始日期 12/23 10:46 台北｜作者 Vật Vờ Studio https://www.facebook.com/VatVoStudio69/posts/pfbid0Miz5aziWgsASGtyvbY1MQvwn4kPizuevYzRfyQKgUcCchemDTsE7dcLBbtmFSFnwl
-9. 台灣接案用戶比較 Claude 與 ChatGPT 接規格變更文件的工作流與訂閱成本｜熱度：未公開｜一手（用戶經驗，含推廣）｜來源地：台灣・平台：Threads｜原始日期 12/23 08:32 台北｜作者 Isabella 莎莎 @isabella_0710c https://www.threads.com/@isabella_0710c/post/DhRWSIeExrv
-10. 國外用戶以「留一個、刪一個」比較 ChatGPT 全能與 Claude 深思定位｜熱度：讚8｜一手（用戶解說）｜來源地：國外・平台：FB｜原始日期 12/23 08:45 台北｜作者 Hum Ble https://www.facebook.com/reel/1524542849576833/
+## C 先前持續延燒社群貼文（10，不拆，每則標來源地台灣/國外+平台+原始日期，分身布丁新查合併）
+分身新查 7 則與今早版合併依熱度取前10。
+1. 用戶照 AI 圖鉤織作品延燒｜熱度：讚約51000｜一手（分身新查）｜來源地：國外・平台：IG｜原始日期 12/23 台北｜作者 Jen's crafty life https://www.instagram.com/reel/DhRWBYSzKZv/
+2. 用戶 AI 短劇延燒｜熱度：讚約24000｜一手（分身新查）｜來源地：國外・平台：IG｜原始日期 12/23 台北｜作者 Greg Johnstone https://www.instagram.com/reel/DhReLsPIWik/
+3. 用戶惡整 ChatGPT 延燒｜熱度：讚約11000｜一手（分身新查）｜來源地：國外・平台：IG｜原始日期 12/23 台北｜作者 Rzpid https://www.instagram.com/reel/DhRUsqpR9qe/
+4. 歌手 bbno$ AI 相關貼文延燒｜熱度：讚約11000｜一手（個人帳號，分身新查）｜來源地：國外・平台：FB｜原始日期 12/23 台北｜作者 bbno$ https://www.facebook.com/bbnomula/posts/pfbid029gUcZyp35jxbkDwKbG62Zf6nRLTx87q8HSgcHvyCo16ZWr1t6mNbv6e44jsnCqrMl
+5. 用戶 AI 喜劇短片延燒｜熱度：讚約3600｜一手（分身新查）｜來源地：國外・平台：IG｜原始日期 12/23 台北｜作者 Aatif Nawaz https://www.instagram.com/reel/DhSdDp6u4bF/
+6. 用戶 ChatGPT 修圖教學延燒｜熱度：讚約3400 留言1200｜一手（分身新查）｜來源地：國外・平台：IG｜原始日期 12/23 台北｜作者 Shan https://www.instagram.com/reel/DhSlTTfK4Wx/
+7. 越南社群票選免費 AI：ChatGPT 51.2%、Gemini 31.9%、Claude 14.9%（457 票）｜熱度：讚180 留言11｜二手（社群票選整理）｜來源地：國外・平台：FB｜原始日期 12/23 10:46 台北｜作者 Vật Vờ Studio https://www.facebook.com/VatVoStudio69/posts/pfbid0Miz5aziWgsASGtyvbY1MQvwn4kPizuevYzRfyQKgUcCchemDTsE7dcLBbtmFSFnwl
+8. 台灣 AI 講師貼文延燒｜熱度：讚約180｜一手（分身新查）｜來源地：台灣・平台：FB｜原始日期 12/23 台北｜作者 金莎Mimi https://www.facebook.com/JinshaMimi/posts/pfbid02DfM7FexhVjZUZ7XbDLTySAncnjU3qqdCKS9nK6JQB6V9YzeWqKNwdfGbFCY3DMwAl
+9. 國外用戶稱 ChatGPT 與 Claude 誰強多屬認知偏誤｜熱度：讚13 留言35｜一手（用戶意見）｜來源地：國外・平台：FB｜原始日期 12/23 21:28 台北｜作者 Casey Crowther https://www.facebook.com/CrowtherRoofing/posts/pfbid02ShxJTGV7ZUS1eTSpWWcXrdAQHAyuDZP2MT9z98ZEwhwMYQ1a3BLzNArF1e47oL8yl
+10. 國外用戶以「留一個、刪一個」比較 ChatGPT 與 Claude 定位｜熱度：讚8｜一手（用戶解說）｜來源地：國外・平台：FB｜原始日期 12/23 08:45 台北｜作者 Hum Ble https://www.facebook.com/reel/1524542849576833/
 
 ## D 先前持續延燒媒體文章（10，標原始日期）
 1. Al Jazeera：METR 報告指 Anthropic 內部代理有多條簡單路徑繞過監督、建立未受監控部署｜熱度：未公開｜二手（報導 METR 報告）｜原始日期 12/23 02:55 UTC＝12/23 10:55 台北 https://www.aljazeera.com/amp/economy/2026/12/23/anthropics-safety-controls-insufficient-to-stop-rogue-ai-researchers-say

@@ -1,6 +1,6 @@
 # 遊戲每日熱門回報 2026-12-24
 
-時間窗 2026-12-23 22:00–2026-12-24 08:00 Asia/Taipei，全球。所有時間換算台北（EST+13、UTC+8、JST-1）；社群連接器時間以 UTC 交叉確認。主軸：Team Cherry 公布《Silksong》第二免費擴充、PlayStation 刪聖誕貼炎上延燒、Epic 每日免費與 Fortnite 連續聯動、LEVEL-5／PlatinumGames 同日宣布延期與暫停。計數 A1 2/10、A2 4/10、A3 0/10、A4 0/10、B 10、C 10、D 10、E 12 家。媒體整理社群文不收、不當主連結/熱度；熱度查不到寫未公開；網址不重複，跨區引用寫見某區第N則。Grok 線索檔遊戲 X 國外/台灣皆無可用（抽獎行銷為主），已核對。
+時間窗 2026-12-23 22:00–2026-12-24 08:00 Asia/Taipei，全球。所有時間換算台北（EST+13、UTC+8、JST-1）；社群連接器時間以 UTC 交叉確認。主軸：Team Cherry 公布《Silksong》第二免費擴充、PlayStation 刪聖誕貼炎上延燒、Epic 每日免費與 Fortnite 連續聯動、LEVEL-5／PlatinumGames 同日宣布延期與暫停。計數 A1 10/10（分身新查合併，整體偏弱）、A2 10/10（分身新查合併）、A3 0/10、A4 0/10、B 10、C 10、D 10、E 12 家。媒體整理社群文不收、不當主連結/熱度；熱度查不到寫未公開；網址不重複，跨區引用寫見某區第N則。Grok 線索檔遊戲 X 國外/台灣皆無可用（抽獎行銷為主），已核對。
 
 ## 今天最重要的一件事
 
@@ -12,27 +12,35 @@ Team Cherry 台北 12/23 白天公布《Hollow Knight: Silksong》第二免費�
 2. PlayStation 刪聖誕主題貼文炎上持續延燒，圖卡貼文約1.9萬讚（見 C 第3則）｜熱度：約19,000讚、510留言｜二手（圖卡轉述，慎用）｜12/23 09:34 台北｜Zack Shutt（見 C 第3則）
 3. Epic 每日免費第8款《Fortune Seller》台北 12/24 00:00 起24小時可領（見 B 第6則）｜熱度：未公開｜二手（引 Epic 商店）｜12/24 00:08 台北｜GameRant（見 B 第6則）
 
-## A1 台灣當日社群（IG/Threads/FB台灣，目標10）
+## A1 台灣當日社群（IG/Threads/FB台灣，目標10，分身遊戲新查合併，整體偏弱）
 
-1. 台灣玩家抱 PS5 盒拍照分享入手喜悅｜熱度：未公開｜一手｜12/24 00:08 台北｜李培弘 https://www.instagram.com/p/DhTBcPBD1Zl/
-2. 台灣玩家談台灣 FPS 選手實力與軟硬整合優勢｜熱度：未公開｜一手｜12/23 22:24 台北｜Chao Li https://www.threads.com/@leeu568diing/post/DhS1hH0E6LZ
+1. 台灣玩家遊戲貼文（台灣身分未確認）｜熱度：互動1,717｜一手｜12/24 00:48 台北｜許景皓 https://www.threads.com/@restart1227/post/DhTGAmQmdVv
+2. 台灣玩家遊戲貼文（台灣身分未確認）｜熱度：互動375｜一手｜12/24 01:31 台北｜張萁元 https://www.threads.com/@fozzz_suzta/post/DhTK2zKEqB7
+3. 彰化手遊玩家貼文｜熱度：互動65｜一手｜12/23 22:35 台北｜彰化手遊 https://www.instagram.com/p/DhS2uXjEuol/
+4. 台灣玩家遊戲貼文（台灣身分未確認）｜熱度：互動55｜一手｜12/23 23:12 台北｜采 https://www.threads.com/@x_zycailin/post/DhS672Jk8nU
+5. 台灣社團玩家貼文｜熱度：互動47｜一手｜12/24 01:11 台北｜王曜嘉 https://www.facebook.com/groups/silverpalace.tw/permalink/2459085131570687/
+6. 竹南玩家社團貼文｜熱度：互動37｜一手｜12/24 00:11 台北｜竹南玩家 https://www.facebook.com/groups/311542782313215/permalink/4402140879920031/
+7. 台灣玩家遊戲貼文（台灣身分未確認）｜熱度：互動34｜一手｜12/23 22:59 台北｜小米絲 https://www.threads.com/@misgirlnotoperating/post/DhS5dmsnd_G
+8. 台灣社團玩家貼文｜熱度：互動15｜一手｜12/24 03:58 台北｜蔡承佑 https://www.facebook.com/groups/2774002869536129/permalink/4615495175386880/
+9. 台灣玩家抱 PS5 盒拍照分享入手喜悅｜熱度：未公開｜一手｜12/24 00:08 台北｜李培弘 https://www.instagram.com/p/DhTBcPBD1Zl/
+10. 台灣玩家談台灣 FPS 選手實力與軟硬整合優勢｜熱度：未公開｜一手｜12/23 22:24 台北｜Chao Li https://www.threads.com/@leeu568diing/post/DhS1hH0E6LZ
 
-缺口：2/10。首輪（台灣 遊戲 Nintendo PlayStation 討論等，since 2026-12-23）窗內僅此2則合格；第二輪中文查詢（原神/星穹鐵道/鳴潮、Switch/PS5、傳說對決/英雄聯盟、台北國際電玩展，台北定位、12/23起）無結果，照實標缺口，不拿零售促銷/販售充數。
+缺口說明：A1 整體偏弱（第3則起互動65以下，多則台灣身分未確認）；楓之谷貼文互動955但原創性待確認、疑搬運，未收錄。卡因：遊戲分身帳號無可用連結，Threads 趨勢／FB 社團熱門排序跑不了、IG 探索無入口，只能關鍵字硬撈（12:49–13:13），照實標示，不硬湊。
 
-## A2 全球當日社群（IG/Threads/FB國外，目標10，實際9/10）
+## A2 全球當日社群（IG/Threads/FB國外，目標10，分身遊戲新查合併）
 
-1. 玩家貼 PlayStationDE 刪聖誕貼文截圖，德國官方帳號炎上延燒｜熱度：未公開｜二手（截圖轉述）｜12/24 03:37 台北｜Gaming Power PT https://www.instagram.com/p/DhTZQ6zpUWu/
-2. 任天堂 vs PlayStation 薩爾達真人版迷因對比圖｜熱度：49讚、20留言｜一手｜12/24 05:50 台北｜Never Ending Realm https://www.facebook.com/neverendingrealm/posts/pfbid02ReUBNQD6j8bCmJcMQcak3EQUTHd4kvZ1RfGVdTppQUcSLySZRDKd63EsdWoZ15oJl
-3. 五寶爸批評 Switch Online 家庭會員不夠家庭友善｜熱度：25讚、37留言｜一手｜12/24 07:02 台北｜Ggc Nash https://www.facebook.com/groups/3961172720869362/permalink/4727661624220464/
-4. 稀有 Sony Nintendo PlayStation 原型機近拍展示影片｜熱度：3讚｜一手｜12/23 22:54 台北｜Retro Modding Dreamtech https://www.facebook.com/reel/28741244688883943/
+1. 國外創作者遊戲短片｜熱度：互動約120,210｜一手｜12/24 02:01 台北｜Rhett&Link https://www.instagram.com/reel/DhTORv9hkDZ/
+2. 國外創作者遊戲短片｜熱度：互動約35,200｜一手｜12/24 01:09 台北｜Garrett https://www.instagram.com/reel/DhTIMsQsAFF/
+3. 國外創作者遊戲短片｜熱度：互動約26,510｜一手｜12/24 02:37 台北｜Manny Perez https://www.instagram.com/reel/DhTSNn5RBfD/
+4. 國外創作者遊戲短片｜熱度：互動24,419｜一手｜12/24 07:36 台北｜Horcus https://www.instagram.com/reel/DhT0i6bM9fW/
+5. 國外創作者遊戲短片｜熱度：互動約7,926｜一手｜12/24 03:06 台北｜Johnny Stanton https://www.instagram.com/reel/DhTVsjHh5I3/
+6. 國外創作者遊戲短片｜熱度：互動約5,648｜一手｜12/23 23:00 台北｜Jerick https://www.instagram.com/reel/DhS5hV1T5U6/
+7. 玩家抱PS5與Switch 2盒裝同框的聖誕開箱照｜熱度：讚5,000、留言41｜一手｜12/24 05:00 台北｜South America Memes https://www.instagram.com/reel/DhTi2OWBrOm/
+8. 國外創作者遊戲短片｜熱度：互動約5,200｜一手｜12/24 05:34 台北｜Tarik https://www.instagram.com/reel/DhTmtg5DZ9W/
+9. 國外創作者遊戲短片｜熱度：互動約3,710｜一手｜12/24 05:54 台北｜Daithi De Nogla https://www.instagram.com/reel/DhToy_AIgeY/
+10. 國外創作者遊戲短片｜熱度：互動約2,200｜一手｜12/24 00:30 台北｜Heaven https://www.instagram.com/reel/DhTD0JQuEN9/
 
-缺口：4/10。首輪窗內全球合格原貼僅此4則；本日 social.search 額度用於 A1 第二輪（無結果），A2 未再加查，媒體官方轉貼與廣告已排除，照實標缺口。
-
-5. 玩家抱PS5與Switch 2盒裝同框的聖誕開箱照｜熱度：讚5000 留言41｜一手（用戶原貼）｜12/24 05:00 台北｜作者 South America Memes https://www.instagram.com/reel/DhTi2OWBrOm/
-6. 日本用戶宣布《Aeruta》Switch/PS5實體版12/24發售，療癒動作RPG經營麵包店｜熱度：留言1、讚未公開｜一手（用戶分享）｜12/23 23:16 台北｜作者 @kyomo.game https://www.threads.com/@kyomo.game/post/DhS7gMVGH0U
-7. 傳聞：用戶稱Switch 2遊戲已可透過免費開源模擬器Mariachii在PS5運行（傳聞，可信度低，無第二來源）｜熱度：未公開｜二手（用戶宣稱）｜12/24 00:58 台北｜作者 @mr_spyboy https://www.threads.com/@mr_spyboy/post/DhTHJiiIGV6
-8. 《Rain World Anthology》豪華版預告釋出｜熱度：讚38｜一手（官方/發行原貼）｜12/24 01:11 台北｜作者 Meridiem @meridiemgames https://www.instagram.com/reel/DhTIjWqBJ3N/
-9. 玩家曬ROG Ally掌機與Switch 2同桌的設備照｜熱度：讚2 留言3｜一手（用戶原貼，降標）｜12/24 06:03 台北｜作者 Christian Sabijon https://www.facebook.com/groups/371284344258719/permalink/2061444068576063/
+說明：分身新查與今早版去重依熱度重排；今早版官方帳號（Meridiem）依新規則排除，低熱度則（49讚以下）被擠出前10。C 區分身未交，保留今早版並照實註明。
 
 ## A3 X・國外當日社群（目標10，Grok篩後）
 
@@ -57,7 +65,7 @@ Team Cherry 台北 12/23 白天公布《Hollow Knight: Silksong》第二免費�
 
 補充（不計入10則）：Fortnite 官方 X 台北 12/23 22:01 預告 Murder Drones 聯動當晚登場，道具台北 12/24 08:00 前後上架道具商店；原貼連結未核得，僅作線索記錄。
 
-## C 先前持續延燒社群貼文（10，來源地+平台+原始日期）
+## C 先前持續延燒社群貼文（10，來源地+平台+原始日期，分身未交保留今早版）
 
 1. Nintendo of America 官方 IG 薩爾達真人電影首支預告延燒｜國外・Instagram｜熱度：約760,000讚、11,000留言｜一手（官方）｜12/22 22:13 台北｜Nintendo of America https://www.instagram.com/reel/DhQPK2Xul-m/
 2. 薩爾達電影官方 FB 完整預告延燒｜國外・Facebook｜熱度：約58,000讚、3,600留言｜一手（官方）｜12/22 22:29 台北｜The Legend of Zelda https://www.facebook.com/reel/1696677855582293/
